@@ -1,0 +1,836 @@
+{
+  "estimates": [
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.213,
+      "standard_error": 0.0318,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.12,
+      "standard_error": 0.0273,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.191,
+      "standard_error": 0.0298,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.226,
+      "standard_error": 0.0294,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.166,
+      "standard_error": 0.0218,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.137,
+      "standard_error": 0.0342,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.181,
+      "standard_error": 0.0312,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.089,
+      "standard_error": 0.0262,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.111,
+      "standard_error": 0.0326,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.126,
+      "standard_error": 0.0307,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.092,
+      "standard_error": 0.0236,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.065,
+      "standard_error": 0.0382,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.126,
+      "standard_error": 0.0394,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.091,
+      "standard_error": 0.026,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.178,
+      "standard_error": 0.0244,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.242,
+      "standard_error": 0.0361,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.172,
+      "standard_error": 0.0212,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.095,
+      "standard_error": 0.025,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.09,
+      "standard_error": 0.0391,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.064,
+      "standard_error": 0.0267,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.125,
+      "standard_error": 0.0255,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.175,
+      "standard_error": 0.038,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Low (<8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.109,
+      "standard_error": 0.0242,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (8 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.069,
+      "standard_error": 0.0256,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.26,
+      "standard_error": 0.0565,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (<=8 years schooling for 1993).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.283,
+      "standard_error": 0.0464,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": -0.144,
+      "standard_error": 0.048,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (<=8 years schooling for 1993).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.207,
+      "standard_error": 0.046,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.225,
+      "standard_error": 0.0562,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (<=8 years schooling for 1993). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.21,
+      "standard_error": 0.0538,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.002,
+      "standard_error": null,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: Elementary (<=8 years schooling for 1993). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.153,
+      "standard_error": 0.0528,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.134,
+      "standard_error": 0.0223,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Low and Elementary educational attainment groups were merged into 'Elementary or less' for 1978 and 1983 data. Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.111,
+      "standard_error": 0.0326,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.104,
+      "standard_error": 0.0221,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Low and Elementary educational attainment groups were merged into 'Elementary or less' for 1978 and 1983 data. Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.064,
+      "standard_error": 0.0376,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.078,
+      "standard_error": 0.0244,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Low and Elementary educational attainment groups were merged into 'Elementary or less' for 1978 and 1983 data. Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.124,
+      "standard_error": 0.0253,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.118,
+      "standard_error": 0.0241,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Low and Elementary educational attainment groups were merged into 'Elementary or less' for 1978 and 1983 data. Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.068,
+      "standard_error": 0.0262,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "t-values in parenthesis; significance levels: ***0.01, **0.05, *0.1. Variable definition: High (>12 years schooling). Includes occupation and industry dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.143,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to elementary or less education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Middle/elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.117,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to middle education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High/middle"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.11,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to elementary or less education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Middle/elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.066,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to middle education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High/middle"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to elementary or less education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Middle/elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.132,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to middle education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High/middle"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.125,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to elementary or less education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Middle/elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to middle education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High/middle"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.252,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to elementary or less education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Middle/elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.234,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to middle education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High/middle"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.002,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to elementary or less education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Middle/elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.165,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Derived from OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Percent increase in earnings compared to middle education. Derived from OLS coefficients.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High/middle"
+    }
+  ]
+}

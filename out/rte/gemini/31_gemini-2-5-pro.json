@@ -1,0 +1,964 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3724,
+      "standard_error": 0.008,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0696,
+      "standard_error": 0.015,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3224,
+      "standard_error": 0.011,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1263,
+      "standard_error": 0.011,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4034,
+      "standard_error": 0.008,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0763,
+      "standard_error": 0.016,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3607,
+      "standard_error": 0.012,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1432,
+      "standard_error": 0.012,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.5284,
+      "standard_error": 0.009,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1148,
+      "standard_error": 0.016,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3066,
+      "standard_error": 0.012,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1172,
+      "standard_error": 0.012,
+      "sample_size": 25973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4947,
+      "standard_error": 0.009,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.117,
+      "standard_error": 0.018,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4893,
+      "standard_error": 0.013,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.223,
+      "standard_error": 0.013,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.6308,
+      "standard_error": 0.016,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1537,
+      "standard_error": 0.022,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4331,
+      "standard_error": 0.025,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1925,
+      "standard_error": 0.02,
+      "sample_size": 26133,
+      "sample": "total",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3355,
+      "standard_error": 0.012,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0025,
+      "standard_error": 0.031,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.329,
+      "standard_error": 0.015,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1434,
+      "standard_error": 0.015,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3619,
+      "standard_error": 0.013,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0047,
+      "standard_error": 0.033,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3658,
+      "standard_error": 0.016,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1609,
+      "standard_error": 0.016,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.454,
+      "standard_error": 0.013,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0467,
+      "standard_error": 0.033,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3255,
+      "standard_error": 0.016,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1364,
+      "standard_error": 0.015,
+      "sample_size": 14015,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3838,
+      "standard_error": 0.014,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0012,
+      "standard_error": 0.033,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4127,
+      "standard_error": 0.017,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1952,
+      "standard_error": 0.016,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4831,
+      "standard_error": 0.021,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0475,
+      "standard_error": 0.034,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.358,
+      "standard_error": 0.039,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1564,
+      "standard_error": 0.032,
+      "sample_size": 14150,
+      "sample": "men only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.399,
+      "standard_error": 0.01,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0915,
+      "standard_error": 0.016,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3243,
+      "standard_error": 0.016,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0946,
+      "standard_error": 0.017,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4332,
+      "standard_error": 0.01,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1001,
+      "standard_error": 0.018,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3656,
+      "standard_error": 0.017,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1094,
+      "standard_error": 0.018,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.5798,
+      "standard_error": 0.011,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.142,
+      "standard_error": 0.019,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.282,
+      "standard_error": 0.019,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.0736,
+      "standard_error": 0.019,
+      "sample_size": 11958,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.503,
+      "standard_error": 0.012,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1289,
+      "standard_error": 0.019,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4571,
+      "standard_error": 0.02,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1509,
+      "standard_error": 0.019,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.6712,
+      "standard_error": 0.019,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1762,
+      "standard_error": 0.023,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.3871,
+      "standard_error": 0.029,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1213,
+      "standard_error": 0.025,
+      "sample_size": 11983,
+      "sample": "women only",
+      "estimation_method": "LIML",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "LIML - Limited Information Maximum Likelihood.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    }
+  ]
+}

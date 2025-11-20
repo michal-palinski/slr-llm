@@ -1,0 +1,196 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression without basic skills measure.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression including basic skills measure.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.007,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression without basic skills measure.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression including basic skills measure.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression without basic skills measure.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression including basic skills measure.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression with spline specification for basic skills. Knots for Czech Republic splines are -2.1 and -1.1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression with spline specification for basic skills. Knot for Hungarian splines is 1.95.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Regression with spline specification for basic skills. Knot for Slovenian splines is -2.9.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "Semi-parametric (10th order differencing)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Returns to years of education from the estimation of Eqn (2) using optimal 10th order differencing.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.057,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "Semi-parametric (10th order differencing)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Returns to years of education from the estimation of Eqn (2) using optimal 10th order differencing.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.061,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "Semi-parametric (10th order differencing)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Significance level: ***1%. Returns to years of education from the estimation of Eqn (2) using optimal 10th order differencing.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0769,
+      "standard_error": 0.0016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.08,
+      "standard_error": 0.0016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "extended model with exogenous factors",
+      "data_source": "Table 5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0509,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with parents' education as control variable; sample restricted to individuals living with parents (23% of sample)",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0589,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "extended model with exogenous factors and parents' education as control variable; sample restricted to individuals living with parents (23% of sample)",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.144,
+      "standard_error": 0.0113,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with parents' years of schooling as instrumental variable; sample restricted to individuals living with parents (23% of sample)",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1214,
+      "standard_error": 0.0108,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "extended IV model with exogenous factors and parents' years of schooling as instrumental variable; sample restricted to individuals living with parents (23% of sample)",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0636,
+      "standard_error": 0.0022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with spouses' education as control variable; sample restricted to married individuals (62% of sample)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0739,
+      "standard_error": 0.0022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "extended model with exogenous factors and spouses' education as control variable; sample restricted to married individuals (62% of sample)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1917,
+      "standard_error": 0.0064,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with spouses' years of schooling as instrumental variable; sample restricted to married individuals (62% of sample)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1479,
+      "standard_error": 0.0059,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "extended IV model with exogenous factors and spouses' years of schooling as instrumental variable; sample restricted to married individuals (62% of sample)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1507,
+      "standard_error": 0.0049,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with binary variable = 1 if individual finished education before 1990",
+      "data_source": "Table 5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1428,
+      "standard_error": 0.0051,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "extended IV model with exogenous factors and binary variable = 1 if individual finished education before 1990",
+      "data_source": "Table 5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0786,
+      "standard_error": 0.0017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0835,
+      "standard_error": 0.0019,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.084,
+      "standard_error": 0.0017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "extended model with exogenous factors",
+      "data_source": "Table 7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0886,
+      "standard_error": 0.0018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "extended model with exogenous factors",
+      "data_source": "Table 7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.08,
+      "standard_error": 0.0025,
+      "sample_size": 14192,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table A4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1,
+      "standard_error": 0.0022,
+      "sample_size": 15307,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table A4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0168,
+      "standard_error": 0.0062,
+      "sample_size": 1830,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "age group <25",
+      "data_source": "Table A5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0667,
+      "standard_error": 0.003,
+      "sample_size": 6014,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "age group 25-34",
+      "data_source": "Table A5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0917,
+      "standard_error": 0.0034,
+      "sample_size": 7632,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "age group 35-44",
+      "data_source": "Table A5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0868,
+      "standard_error": 0.0033,
+      "sample_size": 8545,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "age group 45-54",
+      "data_source": "Table A5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0873,
+      "standard_error": 0.0039,
+      "sample_size": 5478,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "age group 55-64",
+      "data_source": "Table A5",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0727,
+      "standard_error": 0.0038,
+      "sample_size": 7032,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Agriculture; Industry (A–E)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0542,
+      "standard_error": 0.0065,
+      "sample_size": 2454,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Construction (F)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0643,
+      "standard_error": 0.0046,
+      "sample_size": 4308,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Trade (G)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0336,
+      "standard_error": 0.0188,
+      "sample_size": 717,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Accommodation and food (I)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0628,
+      "standard_error": 0.0049,
+      "sample_size": 3259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Transport; Information and communication (H, J)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0878,
+      "standard_error": 0.0173,
+      "sample_size": 656,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Financial intermediation (K)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.0031,
+      "sample_size": 6539,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Business services (L–N)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0886,
+      "standard_error": 0.0041,
+      "sample_size": 4534,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "sector Public services (O–U)",
+      "data_source": "Table A6",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0726,
+      "standard_error": 0.0027,
+      "sample_size": 9592,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "region Riga",
+      "data_source": "Table A7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0902,
+      "standard_error": 0.0038,
+      "sample_size": 5067,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "region Pieriga",
+      "data_source": "Table A7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0744,
+      "standard_error": 0.0059,
+      "sample_size": 2741,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "region Vidzeme",
+      "data_source": "Table A7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0522,
+      "standard_error": 0.0047,
+      "sample_size": 3863,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "region Kurzeme",
+      "data_source": "Table A7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0686,
+      "standard_error": 0.0043,
+      "sample_size": 4137,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "region Zemgale",
+      "data_source": "Table A7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0743,
+      "standard_error": 0.0043,
+      "sample_size": 4099,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "region Latgale",
+      "data_source": "Table A7",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0809,
+      "standard_error": 0.0018,
+      "sample_size": 25353,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "citizens of Latvia",
+      "data_source": "Table A8",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0378,
+      "standard_error": 0.0045,
+      "sample_size": 4146,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "non-citizens of Latvia; other country citizens",
+      "data_source": "Table A8",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.079,
+      "standard_error": 0.0017,
+      "sample_size": 26132,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "born in Latvia",
+      "data_source": "Table A8",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0586,
+      "standard_error": 0.005,
+      "sample_size": 3367,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "born in other countries",
+      "data_source": "Table A8",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.069,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Chart 1",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.089,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Chart 1",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.093,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Chart 1",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.074,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Chart 1",
+      "coef_variable_name": "years of schooling"
+    }
+  ]
+}

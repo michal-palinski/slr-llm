@@ -1,0 +1,67 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 2389,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Full-time employed workers. Literacy score standardized within each country. Experience squared divided by 1000.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2014,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 55412,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled PIAAC specification includes country fixed effects and gives same weight to each country. Full-time salaried workers and self-employed.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_schooling"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 895,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Full-time salaried workers and self-employed. Literacy score standardized within each country. Experience squared divided by 1000.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_schooling"
+    }
+  ]
+}

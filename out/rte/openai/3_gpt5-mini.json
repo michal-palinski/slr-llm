@@ -1,0 +1,23 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": null,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 895,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience2 divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses. ***p < .01.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    }
+  ]
+}

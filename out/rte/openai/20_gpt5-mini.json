@@ -1,0 +1,2360 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "aCoefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1759,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Coefficient multiplied by 100. Following Krueger and Summers (1988) and Haisken-DeNew and Schmidt (1997), average industry effect weighted by employment share. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.056,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.042]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.051,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.017]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.035]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.096,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.032]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.038]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.057]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.052]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.067]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.12,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.030]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.050]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.040]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.069]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.033]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.29,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.042]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.36,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.051]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.046]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.029]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.053]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.047]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.051]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.040]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.040]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.56,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.046]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.042]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.027,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.058,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.098,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.025]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.036]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.035]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.062]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.091,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.023]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.049]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.22,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.056]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.24,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.059]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.01,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.004]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.058]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.025]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.038]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.028]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.047]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.44,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.049]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.056]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.56,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.047]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.53,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Per-year return reported in brackets [0.044]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.045]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.45,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Per-year return reported in brackets [0.038]. Industry and regional dummy variables included, though not reported. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.056,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.096,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.099,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.36,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.36,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.45,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.56,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.49,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Uncorrected column reproduced from Table 5a)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6a (Corrected column)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.098,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.089,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.22,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.22,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.24,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.43,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.37,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.35,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.35,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.44,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.39,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.47,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.45,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Uncorrected column reproduced from Table 5b)",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "ML",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Regional dummy variables included, though not reported. OLS estimates from Tables 5a and 5b. Maximum likelihood estimates of participation selection corrected coefficients. Coefficient multiplied by 100. *Statistically significant at the .10 level; **at the .05 level.",
+      "data_source": "Table 6b (Corrected column)",
+      "coef_variable_name": "Post-Graduate"
+    }
+  ]
+}

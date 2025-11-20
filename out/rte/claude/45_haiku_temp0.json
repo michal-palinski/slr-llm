@@ -1,0 +1,214 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0969,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "annual"
+      },
+      "sample": "total",
+      "comment": "Mincer rate of return for tertiary education; calculated as 43.62% divided by 4.5 years average length of tertiary education",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1676,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to tertiary education in 2006",
+      "data_source": "Introduction and Results section",
+      "coef_variable_name": "private_rate_of_return_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1282,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to tertiary education in 2008; lower than 2006 due to high unreasonable increase in earnings of employees with secondary education",
+      "data_source": "Introduction and Results section",
+      "coef_variable_name": "private_rate_of_return_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1391,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to tertiary education in 2010; expressed private ratio from increasing function of R",
+      "data_source": "Introduction and Results section",
+      "coef_variable_name": "private_rate_of_return_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to secondary education in 2006",
+      "data_source": "Results section",
+      "coef_variable_name": "private_rate_of_return_secondary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0612,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to secondary education in 2008",
+      "data_source": "Results section",
+      "coef_variable_name": "private_rate_of_return_secondary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0618,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to secondary education in 2010",
+      "data_source": "Results section",
+      "coef_variable_name": "private_rate_of_return_secondary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.405,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "annual"
+      },
+      "sample": "total",
+      "comment": "Dummy variable coefficient for higher education in Mincer earnings function; t-statistic = 24.801, p < 0.001",
+      "data_source": "Table 1",
+      "coef_variable_name": "D_higher_education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.043,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "annual"
+      },
+      "sample": "total",
+      "comment": "Dummy variable coefficient for secondary education in Mincer earnings function; t-statistic = 4.244, p < 0.001",
+      "data_source": "Table 1",
+      "coef_variable_name": "D_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0038,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Social rate of return to education in 2010; marginal effect from one additional year of schooling; estimated using production function and DEA method",
+      "data_source": "Conclusion section",
+      "coef_variable_name": "social_rate_of_return"
+    }
+  ]
+}

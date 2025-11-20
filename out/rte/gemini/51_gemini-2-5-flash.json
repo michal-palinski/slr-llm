@@ -1,0 +1,772 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.043,
+      "standard_error": 0.0009587514827201784,
+      "sample_size": 16700,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 1, Row (1)",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.037,
+      "standard_error": 0.0012366309826199865,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 1, Row (2)",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.051,
+      "standard_error": 0.001493390922396779,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 1, Row (3)",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.063,
+      "standard_error": 0.006383080040526849,
+      "sample_size": 16700,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (4)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.153,
+      "standard_error": 0.006657963446475204,
+      "sample_size": 16700,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (4)",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.4,
+      "standard_error": 0.009415960451977401,
+      "sample_size": 16700,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (4)",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.052,
+      "standard_error": 0.008934707903780068,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (5)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.121,
+      "standard_error": 0.009821428571428571,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (5)",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.313,
+      "standard_error": 0.01151582045621419,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (5)",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.059,
+      "standard_error": 0.00898021308980213,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (6)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.184,
+      "standard_error": 0.009100098911968347,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (6)",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.463,
+      "standard_error": 0.013808530002982345,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3, Panel 2, Row (6)",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.057,
+      "standard_error": 0.005491329479768786,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 1, Row (1)",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.045,
+      "standard_error": 0.007936507936507936,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 1, Row (2)",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": 0.007454739084132056,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 1, Row (3)",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.147,
+      "standard_error": 0.043108504398827,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (4)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.302,
+      "standard_error": 0.04395924308587918,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (4)",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.5,
+      "standard_error": 0.05165289256198347,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (4)",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.096,
+      "standard_error": 0.0676056338028169,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (5)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.239,
+      "standard_error": 0.07220543806646525,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (5)",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.387,
+      "standard_error": 0.07865853658536585,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (5)",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.192,
+      "standard_error": 0.05549132947976879,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (6)",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.366,
+      "standard_error": 0.05438335810099554,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (6)",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.613,
+      "standard_error": 0.06811111111111111,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5, Panel 2, Row (6)",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.146,
+      "standard_error": 0.041359773371104816,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6, Row (1)",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.318,
+      "standard_error": 0.04217506631300066,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6, Row (1)",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.531,
+      "standard_error": 0.049487418452935694,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6, Row (1)",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.142,
+      "standard_error": 0.04000000000000001,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Includes private sector dummy, self-employment dummy (PREMP), and private ownership dummy (PROWN) as control variables.",
+      "data_source": "Table 6, Row (2)",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.314,
+      "standard_error": 0.0409387222946545,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Includes private sector dummy, self-employment dummy (PREMP), and private ownership dummy (PROWN) as control variables.",
+      "data_source": "Table 6, Row (2)",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.51,
+      "standard_error": 0.04815863965997922,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Includes private sector dummy, self-employment dummy (PREMP), and private ownership dummy (PROWN) as control variables.",
+      "data_source": "Table 6, Row (2)",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.12,
+      "standard_error": 0.05607476635514018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for state sector only.",
+      "data_source": "Table 6, Row (3)",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.357,
+      "standard_error": 0.05425531914893617,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for state sector only.",
+      "data_source": "Table 6, Row (3)",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.537,
+      "standard_error": 0.06144164759725401,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for state sector only.",
+      "data_source": "Table 6, Row (3)",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.157,
+      "standard_error": 0.06205533596837945,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for privatized state sector only.",
+      "data_source": "Table 6, Row (4)",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.314,
+      "standard_error": 0.06610526315789474,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for privatized state sector only.",
+      "data_source": "Table 6, Row (4)",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.618,
+      "standard_error": 0.09035087719298246,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for privatized state sector only.",
+      "data_source": "Table 6, Row (4)",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.05,
+      "standard_error": 0.1018329938899801,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for new private sector only.",
+      "data_source": "Table 6, Row (5)",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.179,
+      "standard_error": 0.10914634146341463,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for new private sector only.",
+      "data_source": "Table 6, Row (5)",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.479,
+      "standard_error": 0.13195592286490357,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for new private sector only.",
+      "data_source": "Table 6, Row (5)",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.042,
+      "standard_error": 0.0967741935483871,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for new private sector only; includes self-employment dummy (PREMP) and private ownership dummy (PROWN) as control variables.",
+      "data_source": "Table 6, Row (6)",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.17,
+      "standard_error": 0.10303030303030303,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for new private sector only; includes self-employment dummy (PREMP) and private ownership dummy (PROWN) as control variables.",
+      "data_source": "Table 6, Row (6)",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.382,
+      "standard_error": 0.1256578947368421,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample for new private sector only; includes self-employment dummy (PREMP) and private ownership dummy (PROWN) as control variables.",
+      "data_source": "Table 6, Row (6)",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.22,
+      "standard_error": null,
+      "sample_size": 2793,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Wage premium for higher education relative to high school completion.",
+      "data_source": "Page 16, text (Gregory and Kohlhase, 1988)",
+      "coef_variable_name": "higher education vs. high school"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Statistically significant returns to schooling, data from 1986–1988.",
+      "data_source": "Page 16, text (Blau and Kahn, 1992)",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Statistically significant returns to schooling, data from 1986–1988.",
+      "data_source": "Page 16, text (Blau and Kahn, 1992)",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Returns to schooling for state and private employees, March 1992 data.",
+      "data_source": "Page 16, text (Kollo, 1993, Table A3.6)",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Page 17, text (Rutkowski, 1994)",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Page 17, text (Rutkowski, 1994)",
+      "coef_variable_name": "years of schooling"
+    }
+  ]
+}

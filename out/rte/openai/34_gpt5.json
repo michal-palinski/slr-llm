@@ -1,0 +1,1714 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0391,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1298,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0408,
+      "standard_error": 0.0067,
+      "standard_deviation": null,
+      "n_obs": 1298,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0478,
+      "standard_error": 0.0063,
+      "standard_deviation": null,
+      "n_obs": 1298,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0531,
+      "standard_error": 0.0078,
+      "standard_deviation": null,
+      "n_obs": 1298,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.0081,
+      "standard_deviation": null,
+      "n_obs": 1298,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0328,
+      "standard_error": 0.0079,
+      "standard_deviation": null,
+      "n_obs": 1296,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0287,
+      "standard_error": 0.0079,
+      "standard_deviation": null,
+      "n_obs": 1296,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0419,
+      "standard_error": 0.0089,
+      "standard_deviation": null,
+      "n_obs": 1296,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0492,
+      "standard_error": 0.0097,
+      "standard_deviation": null,
+      "n_obs": 1296,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0578,
+      "standard_error": 0.0092,
+      "standard_deviation": null,
+      "n_obs": 1296,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0455,
+      "standard_error": 0.0225,
+      "standard_deviation": null,
+      "n_obs": 1060,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.10; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0388,
+      "standard_error": 0.0123,
+      "standard_deviation": null,
+      "n_obs": 1060,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.25; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0376,
+      "standard_error": 0.0187,
+      "standard_deviation": null,
+      "n_obs": 1060,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.50; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0693,
+      "standard_error": 0.0174,
+      "standard_deviation": null,
+      "n_obs": 1060,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.75; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0607,
+      "standard_error": 0.0248,
+      "standard_deviation": null,
+      "n_obs": 1060,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.90; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0498,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1187,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0516,
+      "standard_error": 0.0042,
+      "standard_deviation": null,
+      "n_obs": 1187,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0631,
+      "standard_error": 0.0049,
+      "standard_deviation": null,
+      "n_obs": 1187,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.0058,
+      "standard_deviation": null,
+      "n_obs": 1187,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0736,
+      "standard_error": 0.0097,
+      "standard_deviation": null,
+      "n_obs": 1187,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0683,
+      "standard_error": 0.0153,
+      "standard_deviation": null,
+      "n_obs": 1186,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0488,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1186,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0684,
+      "standard_error": 0.0136,
+      "standard_deviation": null,
+      "n_obs": 1186,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0706,
+      "standard_error": 0.0143,
+      "standard_deviation": null,
+      "n_obs": 1186,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0816,
+      "standard_error": 0.0244,
+      "standard_deviation": null,
+      "n_obs": 1186,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0645,
+      "standard_error": 0.0123,
+      "standard_deviation": null,
+      "n_obs": 548,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.10; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0615,
+      "standard_error": 0.0072,
+      "standard_deviation": null,
+      "n_obs": 548,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.25; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0718,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 548,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.50; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0954,
+      "standard_error": 0.0174,
+      "standard_deviation": null,
+      "n_obs": 548,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.75; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1515,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 548,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.90; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.093,
+      "standard_error": 0.0048,
+      "standard_deviation": null,
+      "n_obs": 21373,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0787,
+      "standard_error": 0.0036,
+      "standard_deviation": null,
+      "n_obs": 21373,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0673,
+      "standard_error": 0.0028,
+      "standard_deviation": null,
+      "n_obs": 21373,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0624,
+      "standard_error": 0.0031,
+      "standard_deviation": null,
+      "n_obs": 21373,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0593,
+      "standard_error": 0.0038,
+      "standard_deviation": null,
+      "n_obs": 21373,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1198,
+      "standard_error": 0.0069,
+      "standard_deviation": null,
+      "n_obs": 19486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0884,
+      "standard_error": 0.0049,
+      "standard_deviation": null,
+      "n_obs": 19486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0742,
+      "standard_error": 0.0037,
+      "standard_deviation": null,
+      "n_obs": 19486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0654,
+      "standard_error": 0.0045,
+      "standard_deviation": null,
+      "n_obs": 19486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0599,
+      "standard_error": 0.0051,
+      "standard_deviation": null,
+      "n_obs": 19486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0931,
+      "standard_error": 0.0235,
+      "standard_deviation": null,
+      "n_obs": 7442,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.10; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0821,
+      "standard_error": 0.0129,
+      "standard_deviation": null,
+      "n_obs": 7442,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.25; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0781,
+      "standard_error": 0.0079,
+      "standard_deviation": null,
+      "n_obs": 7442,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.50; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0488,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 7442,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.75; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.0008,
+      "standard_error": 0.0132,
+      "standard_deviation": null,
+      "n_obs": 7442,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.90; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0896,
+      "standard_error": 0.0036,
+      "standard_deviation": null,
+      "n_obs": 23965,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0895,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": 23965,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0831,
+      "standard_error": 0.0026,
+      "standard_deviation": null,
+      "n_obs": 23965,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0724,
+      "standard_error": 0.0027,
+      "standard_deviation": null,
+      "n_obs": 23965,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0667,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 23965,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0599,
+      "standard_error": 0.0087,
+      "standard_deviation": null,
+      "n_obs": 23711,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0628,
+      "standard_error": 0.0069,
+      "standard_deviation": null,
+      "n_obs": 23711,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0553,
+      "standard_error": 0.0069,
+      "standard_deviation": null,
+      "n_obs": 23711,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0481,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 23711,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0445,
+      "standard_error": 0.0098,
+      "standard_deviation": null,
+      "n_obs": 23711,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.0181,
+      "standard_deviation": null,
+      "n_obs": 6592,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.10; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0854,
+      "standard_error": 0.0123,
+      "standard_deviation": null,
+      "n_obs": 6592,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.25; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0963,
+      "standard_error": 0.0093,
+      "standard_deviation": null,
+      "n_obs": 6592,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.50; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.131,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": 6592,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.75; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0905,
+      "standard_error": 0.03,
+      "standard_deviation": null,
+      "n_obs": 6592,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.90; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0512,
+      "standard_error": 0.0157,
+      "standard_deviation": null,
+      "n_obs": 1466,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0558,
+      "standard_error": 0.0079,
+      "standard_deviation": null,
+      "n_obs": 1466,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0624,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": 1466,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0541,
+      "standard_error": 0.0097,
+      "standard_deviation": null,
+      "n_obs": 1466,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0598,
+      "standard_error": 0.0242,
+      "standard_deviation": null,
+      "n_obs": 1466,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Unadjusted quantile regression at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0769,
+      "standard_error": 0.0327,
+      "standard_deviation": null,
+      "n_obs": 455,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0792,
+      "standard_error": 0.0315,
+      "standard_deviation": null,
+      "n_obs": 455,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0706,
+      "standard_error": 0.0274,
+      "standard_deviation": null,
+      "n_obs": 455,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0678,
+      "standard_error": 0.0312,
+      "standard_deviation": null,
+      "n_obs": 455,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.0207,
+      "standard_error": 0.0644,
+      "standard_deviation": null,
+      "n_obs": 455,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0387,
+      "standard_error": 0.0377,
+      "standard_deviation": null,
+      "n_obs": 1394,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.10; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.0251,
+      "standard_deviation": null,
+      "n_obs": 1394,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.25; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0487,
+      "standard_error": 0.0242,
+      "standard_deviation": null,
+      "n_obs": 1394,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.50; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0781,
+      "standard_error": 0.0404,
+      "standard_deviation": null,
+      "n_obs": 1394,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.75; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0969,
+      "standard_error": 0.0312,
+      "standard_deviation": null,
+      "n_obs": 1394,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.90; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0715,
+      "standard_error": 0.0146,
+      "standard_deviation": null,
+      "n_obs": 984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0853,
+      "standard_error": 0.0138,
+      "standard_deviation": null,
+      "n_obs": 984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1049,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1034,
+      "standard_error": 0.0123,
+      "standard_deviation": null,
+      "n_obs": 984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.131,
+      "standard_error": 0.0222,
+      "standard_deviation": null,
+      "n_obs": 984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Unadjusted quantile regression at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0072,
+      "standard_error": 0.1208,
+      "standard_deviation": null,
+      "n_obs": 136,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.10; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1016,
+      "standard_error": 0.0358,
+      "standard_deviation": null,
+      "n_obs": 136,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.25; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0693,
+      "standard_error": 0.0194,
+      "standard_deviation": null,
+      "n_obs": 136,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.50; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1203,
+      "standard_error": 0.0174,
+      "standard_deviation": null,
+      "n_obs": 136,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.75; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1697,
+      "standard_error": 0.0597,
+      "standard_deviation": null,
+      "n_obs": 136,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "QR with sample selection correction (Buchinsky/Newey power series) at θ=0.90; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.0449,
+      "standard_deviation": null,
+      "n_obs": 925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.10; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0502,
+      "standard_error": 0.0338,
+      "standard_deviation": null,
+      "n_obs": 925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.25; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1568,
+      "standard_error": 0.0233,
+      "standard_deviation": null,
+      "n_obs": 925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.50; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1042,
+      "standard_error": 0.0118,
+      "standard_deviation": null,
+      "n_obs": 925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.75; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": "QR",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1162,
+      "standard_error": 0.023,
+      "standard_deviation": null,
+      "n_obs": 925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Endogeneity-adjusted QR via Lee (2007) control function at θ=0.90; instrument: spouse's education; bootstrapped SE.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    }
+  ]
+}

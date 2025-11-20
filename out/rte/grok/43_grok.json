@@ -1,0 +1,100 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.085,
+      "standard_error": null,
+      "sample_size": 4772,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.08,
+      "standard_error": null,
+      "sample_size": 2815,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": 1957,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2010,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": 3487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2010,
+      "coefficient": 0.078,
+      "standard_error": null,
+      "sample_size": 1921,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2010,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": 1566,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0683,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost. Return rate calculated as proportion of additional net income to high school graduates lifetime earnings.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0609,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0544,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0872,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0927,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0879,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3416,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3046,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.272,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.436,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4635,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4397,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0843,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0768,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0821,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0704,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1026,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1021,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Yearly return to university education with opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4213,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3842,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4103,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3519,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5129,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5308,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5104,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": "secondary school education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Return rate to university education without opportunity cost, alternative calculation.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_education"
+    }
+  ]
+}

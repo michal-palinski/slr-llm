@@ -1,0 +1,1516 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.056,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.134,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.212,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.333,
+      "standard_error": 0.028,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.429,
+      "standard_error": 0.032,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.568,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.036,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.082,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.09,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.041,
+      "standard_error": 0.061,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.106,
+      "standard_error": 0.032,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.144,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.152,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.174,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.128,
+      "standard_error": 0.06,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.181,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.224,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.246,
+      "standard_error": 0.03,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.262,
+      "standard_error": 0.026,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.227,
+      "standard_error": 0.06,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.392,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.37,
+      "standard_error": 0.03,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.032,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.313,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.402,
+      "standard_error": 0.053,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.431,
+      "standard_error": 0.035,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.439,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.451,
+      "standard_error": 0.076,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.555,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.545,
+      "standard_error": 0.043,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.528,
+      "standard_error": 0.048,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.533,
+      "standard_error": 0.06,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.665,
+      "standard_error": 0.141,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.128,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": 0.045,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.405,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.667,
+      "standard_error": 0.066,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.127,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.09,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.035,
+      "standard_error": 0.031,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.03,
+      "standard_error": 0.042,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.068,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.24,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.204,
+      "standard_error": 0.047,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.138,
+      "standard_error": 0.032,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.113,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.131,
+      "standard_error": 0.079,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.303,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.244,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.219,
+      "standard_error": 0.031,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.196,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.211,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.442,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.378,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": 0.036,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.292,
+      "standard_error": 0.053,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.331,
+      "standard_error": 0.084,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.509,
+      "standard_error": 0.079,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.457,
+      "standard_error": 0.059,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.41,
+      "standard_error": 0.042,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.396,
+      "standard_error": 0.06,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.462,
+      "standard_error": 0.093,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.741,
+      "standard_error": 0.08,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.647,
+      "standard_error": 0.066,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.637,
+      "standard_error": 0.06,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.692,
+      "standard_error": 0.082,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.748,
+      "standard_error": 0.116,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": "Unfinished Primary",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate"
+    }
+  ]
+}

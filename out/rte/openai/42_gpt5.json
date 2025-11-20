@@ -1,0 +1,1334 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional regression with controls (industry dummies, Prague indicator, gross/net earnings dummy, child benefits dummy); education measured as actual years of schooling (net of grade repetition).",
+      "data_source": "Table A3 (Education in years, All (2))",
+      "coef_variable_name": "education_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional regression with controls (industry dummies, Prague indicator, gross/net earnings dummy, child benefits dummy); education measured as actual years of schooling (net of grade repetition).",
+      "data_source": "Table A3 (Education in years, All (2))",
+      "coef_variable_name": "education_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional regression by ownership category: State (SOEs and public administration). Controls include industry dummies, Prague indicator, gross/net earnings dummy, child benefits dummy. Education measured as actual years of schooling.",
+      "data_source": "Table A3 (Education in years, State)",
+      "coef_variable_name": "education_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional regression by ownership category: Privatized firms. Controls include industry dummies, Prague indicator, gross/net earnings dummy, child benefits dummy. Education measured as actual years of schooling.",
+      "data_source": "Table A3 (Education in years, Privatized)",
+      "coef_variable_name": "education_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional regression by ownership category: De novo private firms. Controls include industry dummies, Prague indicator, gross/net earnings dummy, child benefits dummy. Education measured as actual years of schooling.",
+      "data_source": "Table A3 (Education in years, DeNovo)",
+      "coef_variable_name": "education_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0635,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Apprentices (2 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "apprentices_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0773,
+      "standard_error": 0.037,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Apprentices (3 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "apprentices_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1265,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1346,
+      "standard_error": 0.081,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2826,
+      "standard_error": 0.045,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for University relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0939,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Apprentices (2 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "apprentices_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1122,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Apprentices (3 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "apprentices_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2943,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3508,
+      "standard_error": 0.107,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5439,
+      "standard_error": 0.059,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Education entered as attainment levels with controls. Coefficient for University relative to junior high school.",
+      "data_source": "Table A4 (All (2))",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.129,
+      "standard_error": 0.121,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector (SOEs and public administration). Coefficient for Apprentices (2 years) relative to junior high school.",
+      "data_source": "Table A4 (State)",
+      "coef_variable_name": "apprentices_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0968,
+      "standard_error": 0.105,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector (SOEs and public administration). Coefficient for Apprentices (3 years) relative to junior high school.",
+      "data_source": "Table A4 (State)",
+      "coef_variable_name": "apprentices_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3232,
+      "standard_error": 0.105,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector (SOEs and public administration). Coefficient for Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (State)",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4011,
+      "standard_error": 0.142,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector (SOEs and public administration). Coefficient for Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (State)",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4758,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector (SOEs and public administration). Coefficient for University relative to junior high school.",
+      "data_source": "Table A4 (State)",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1143,
+      "standard_error": 0.065,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Privatized firms. Coefficient for Apprentices (2 years) relative to junior high school.",
+      "data_source": "Table A4 (Privatized)",
+      "coef_variable_name": "apprentices_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1559,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Privatized firms. Coefficient for Apprentices (3 years) relative to junior high school.",
+      "data_source": "Table A4 (Privatized)",
+      "coef_variable_name": "apprentices_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3266,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Privatized firms. Coefficient for Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (Privatized)",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2656,
+      "standard_error": 0.164,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Privatized firms. Coefficient for Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (Privatized)",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.6734,
+      "standard_error": 0.072,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Privatized firms. Coefficient for University relative to junior high school.",
+      "data_source": "Table A4 (Privatized)",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": 0.137,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "De novo private firms. Coefficient for Apprentices (2 years) relative to junior high school.",
+      "data_source": "Table A4 (DeNovo)",
+      "coef_variable_name": "apprentices_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.065,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "De novo private firms. Coefficient for Apprentices (3 years) relative to junior high school.",
+      "data_source": "Table A4 (DeNovo)",
+      "coef_variable_name": "apprentices_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.249,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "De novo private firms. Coefficient for Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (DeNovo)",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.342,
+      "standard_error": 0.309,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "De novo private firms. Coefficient for Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table A4 (DeNovo)",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.599,
+      "standard_error": 0.133,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "De novo private firms. Coefficient for University relative to junior high school.",
+      "data_source": "Table A4 (DeNovo)",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification including years of education and degree dummies; cross-sectional regression with controls.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification including years of education and degree dummies; cross-sectional regression with controls.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; State sector (SOEs and public administration).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.002,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Privatized firms.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; De novo private firms.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.052,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Apprentices (1–2 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_1_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.06,
+      "standard_error": 0.043,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Apprentices (3–4 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_3_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Vocational high school (4 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.108,
+      "standard_error": 0.088,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Academic high school (4 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.229,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; University dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.058,
+      "standard_error": 0.061,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Apprentices (1–2 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_1_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.056,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Apprentices (3–4 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_3_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.209,
+      "standard_error": 0.062,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Vocational high school (4 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.271,
+      "standard_error": 0.112,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Academic high school (4 years) dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": 0.093,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; University dummy relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": 0.119,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; State sector. Apprentices (1–2 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_1_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.001,
+      "standard_error": 0.106,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; State sector. Apprentices (3–4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_3_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.176,
+      "standard_error": 0.113,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; State sector. Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.247,
+      "standard_error": 0.137,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; State sector. Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.144,
+      "standard_error": 0.155,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; State sector. University relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": 0.071,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Privatized firms. Apprentices (1–2 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_1_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": 0.067,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Privatized firms. Apprentices (3–4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_3_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.318,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Privatized firms. Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.257,
+      "standard_error": 0.17,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Privatized firms. Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.655,
+      "standard_error": 0.132,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; Privatized firms. University relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": 0.142,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; De novo private firms. Apprentices (1–2 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_1_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": 0.129,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; De novo private firms. Apprentices (3–4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentices_3_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": 0.143,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; De novo private firms. Vocational high school (4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.343,
+      "standard_error": 0.316,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; De novo private firms. Academic high school (4 years) relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_high_school_4y"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.601,
+      "standard_error": 0.199,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification; De novo private firms. University relative to junior high school.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Imputed years of education from highest degree; cross-sectional regression with controls.",
+      "data_source": "Table 7",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Imputed years of education from highest degree; cross-sectional regression with controls.",
+      "data_source": "Table 7",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient on additional years of schooling above the highest completed degree; cross-sectional regression with controls.",
+      "data_source": "Table 7",
+      "coef_variable_name": "additional_years_above_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient on additional years of schooling above the highest completed degree; cross-sectional regression with controls.",
+      "data_source": "Table 7",
+      "coef_variable_name": "additional_years_above_degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Figure reported from prior study; Mincer-type cross-sectional earnings function; source (6) in Table 2.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Figure reported from prior study; Mincer-type cross-sectional earnings function; source (6) in Table 2.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": null,
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Figure reported from prior study; Mincer-type cross-sectional earnings function; source (2) in Table 2.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": null,
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Figure reported from prior study; Mincer-type cross-sectional earnings function; source (2) in Table 2.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": null,
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Figure reported from prior study; Mincer-type cross-sectional earnings function; source (7) in Table 2.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": null,
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Figure reported from prior study; Mincer-type cross-sectional earnings function; source (7) in Table 2.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    }
+  ]
+}

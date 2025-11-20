@@ -1,0 +1,992 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0494,
+      "standard_error": 0.0028,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Basic equation; dependent variable is log net hourly wage; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0513,
+      "standard_error": 0.0027,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Basic equation; dependent variable is log net hourly wage; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0373,
+      "standard_error": 0.0072,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation includes credential dummies, experience, tenure, and additional controls; DV is log net hourly wage; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0336,
+      "standard_error": 0.0078,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation includes credential dummies, experience, tenure, and additional controls; DV is log net hourly wage; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0372,
+      "standard_error": 0.0072,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); includes credential dummies and controls; DV is log net hourly wage; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0334,
+      "standard_error": 0.0078,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); includes credential dummies and controls; DV is log net hourly wage; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0139,
+      "standard_error": 0.0428,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0943,
+      "standard_error": 0.0538,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0348,
+      "standard_error": 0.0342,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0249,
+      "standard_error": 0.0359,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0991,
+      "standard_error": 0.0327,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1177,
+      "standard_error": 0.0295,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0867,
+      "standard_error": 0.038,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0887,
+      "standard_error": 0.0334,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1659,
+      "standard_error": 0.0764,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.032,
+      "standard_error": 0.0683,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0136,
+      "standard_error": 0.0428,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0924,
+      "standard_error": 0.0535,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0343,
+      "standard_error": 0.0342,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0257,
+      "standard_error": 0.0358,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0991,
+      "standard_error": 0.0327,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1183,
+      "standard_error": 0.0294,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0871,
+      "standard_error": 0.038,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0893,
+      "standard_error": 0.0333,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1651,
+      "standard_error": 0.0763,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0322,
+      "standard_error": 0.0683,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 1996.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0624,
+      "standard_error": 0.0021,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Basic equation; dependent variable is log net hourly wage; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0781,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Basic equation; dependent variable is log net hourly wage; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0266,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation includes credential dummies, experience, tenure, and additional controls; DV is log net hourly wage; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation includes credential dummies, experience, tenure, and additional controls; DV is log net hourly wage; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0275,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); includes credential dummies and controls; DV is log net hourly wage; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); includes credential dummies and controls; DV is log net hourly wage; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0725,
+      "standard_error": 0.038,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1019,
+      "standard_error": 0.0458,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0596,
+      "standard_error": 0.026,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0088,
+      "standard_error": 0.0273,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1852,
+      "standard_error": 0.0252,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1402,
+      "standard_error": 0.0224,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1318,
+      "standard_error": 0.0266,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1041,
+      "standard_error": 0.0229,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0818,
+      "standard_error": 0.0578,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0689,
+      "standard_error": 0.0584,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation; education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0737,
+      "standard_error": 0.0381,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1007,
+      "standard_error": 0.0458,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0539,
+      "standard_error": 0.026,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0074,
+      "standard_error": 0.0274,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1803,
+      "standard_error": 0.0253,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1422,
+      "standard_error": 0.0224,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1315,
+      "standard_error": 0.0267,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1021,
+      "standard_error": 0.0229,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0816,
+      "standard_error": 0.0579,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.07,
+      "standard_error": 0.0585,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented—experience only (excludes tenure); education-level dummy relative to omitted base group; LFS 2004 (H1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    }
+  ]
+}

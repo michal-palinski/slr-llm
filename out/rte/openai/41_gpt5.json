@@ -1,0 +1,2132 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls: potential experience and its square; Prague and 1-digit industry dummies. 1989 and 1996 also include dummies for inclusion of child benefits and for gross vs net reporting.",
+      "data_source": "Table 1 Panel A",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls: potential experience and its square; Prague and 1-digit industry dummies. 1989 and 1996 also include dummies for inclusion of child benefits and for gross vs net reporting.",
+      "data_source": "Table 1 Panel A",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls: potential experience and its square; Prague and 1-digit industry dummies.",
+      "data_source": "Table 1 Panel A",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.197,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.103,
+      "standard_error": 0.042,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.365,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.156,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.384,
+      "standard_error": 0.028,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.368,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.645,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.124,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.315,
+      "standard_error": 0.03,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.359,
+      "standard_error": 0.037,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.61,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Controls as in Table 1; level premiums relative to junior high school.",
+      "data_source": "Table 1 Panel B",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: privatized firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: de novo private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: large private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: small private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.196,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: privatized firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.204,
+      "standard_error": 0.047,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: de novo private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.457,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: privatized firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.394,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: de novo private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.352,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.413,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: privatized firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.341,
+      "standard_error": 0.066,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: de novo private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.616,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.801,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: privatized firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.781,
+      "standard_error": 0.089,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: de novo private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.206,
+      "standard_error": 0.048,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": 0.048,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: large private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.184,
+      "standard_error": 0.064,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: small private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.425,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.242,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: large private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.245,
+      "standard_error": 0.069,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: small private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.388,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.297,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: large private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.369,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: small private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.649,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: state sector. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.703,
+      "standard_error": 0.089,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: large private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.61,
+      "standard_error": 0.087,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Subsample: small private firms. Controls as in Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification includes both years of education and degree dummies; controls as in Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification includes both years of education and degree dummies; controls as in Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.021,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification includes both years of education and degree dummies; controls as in Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.039,
+      "standard_error": 0.036,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.165,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.076,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.08,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.091,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.286,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.229,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.451,
+      "standard_error": 0.074,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.07,
+      "standard_error": 0.041,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.237,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.284,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.444,
+      "standard_error": 0.096,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; controls as in Table 3.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.012,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: privatized firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: de novo private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.018,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: large private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.004,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: small private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.145,
+      "standard_error": 0.063,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": 0.065,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: privatized firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.098,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: de novo private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.376,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": 0.085,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: privatized firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.232,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: de novo private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.278,
+      "standard_error": 0.081,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.456,
+      "standard_error": 0.094,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: privatized firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": 0.087,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: de novo private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.459,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.899,
+      "standard_error": 0.18,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: privatized firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.47,
+      "standard_error": 0.149,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: de novo private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.118,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.016,
+      "standard_error": 0.085,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: large private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: small private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.29,
+      "standard_error": 0.069,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": 0.108,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: large private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: small private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": 0.072,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.225,
+      "standard_error": 0.121,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: large private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.355,
+      "standard_error": 0.106,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: small private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.361,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: state sector. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.561,
+      "standard_error": 0.2,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: large private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.575,
+      "standard_error": 0.191,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Sheepskin specification; subsample: small private firms. Controls as in Table 3.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Imputed years based on highest degree; controls as in Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Imputed years based on highest degree; controls as in Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Imputed years based on highest degree; controls as in Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.025,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Additional years = years of study beyond the highest completed degree; controls as in Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Additional years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.026,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Additional years = years of study beyond the highest completed degree; controls as in Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Additional years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.013,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Additional years = years of study beyond the highest completed degree; controls as in Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Additional years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Returns to years of education obtained before 1991; controls as in Table 1.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Returns to years of education obtained after 1991; controls as in Table 1.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "State sector; returns to years of education obtained before 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "State sector; returns to years of education obtained after 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Privatized firms; returns to years of education obtained before 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Privatized firms; returns to years of education obtained after 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "De novo private firms; returns to years of education obtained before 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "De novo private firms; returns to years of education obtained after 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Returns to years of education obtained before 1991; controls as in Table 1.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Returns to years of education obtained after 1991; controls as in Table 1.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "State sector; returns to years of education obtained before 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "State sector; returns to years of education obtained after 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Large private firms; returns to years of education obtained before 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Large private firms; returns to years of education obtained after 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Small private firms; returns to years of education obtained before 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Small private firms; returns to years of education obtained after 1991.",
+      "data_source": "Table 6",
+      "coef_variable_name": "After 1991"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 9237,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Baseline Mincer earnings regression pooled over 1989–1992; controls include experience and its square plus year dummies; SEs clustered at the person level; no firm fixed effects.",
+      "data_source": "Table 2 (Model 1)",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.019,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3998,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Baseline Mincer earnings regression for 1989–1990; controls include experience and its square plus a year dummy; SEs clustered at the person level; no firm fixed effects.",
+      "data_source": "Table 2 (Model 2a)",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 5239,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Baseline Mincer earnings regression for 1991–1992; controls include experience and its square plus a year dummy; SEs clustered at the person level; no firm fixed effects.",
+      "data_source": "Table 2 (Model 2b)",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3998,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincer specification for 1989–1990 without firm fixed effects; additional controls: gender, marital status, salary (fixed-pay) dummy, profit per worker, state ownership, market share, log firm size, and year dummy; SEs clustered at the person level.",
+      "data_source": "Table 3 (Model 3a)",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 5239,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincer specification for 1991–1992 without firm fixed effects; additional controls: gender, marital status, salary (fixed-pay) dummy, profit per worker, state ownership, market share, log firm size, and year dummy; SEs clustered at the person level.",
+      "data_source": "Table 3 (Model 3b)",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.018,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3998,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincer specification for 1989–1990 with firm fixed effects; additional controls: gender, marital status, salary (fixed-pay) dummy, profit per worker, state ownership, market share, log firm size, and year dummy; SEs clustered at the person level.",
+      "data_source": "Table 4 (Model 4a)",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 5239,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincer specification for 1991–1992 with firm fixed effects; additional controls: gender, marital status, salary (fixed-pay) dummy, profit per worker, state ownership, market share, log firm size, and year dummy; SEs clustered at the person level.",
+      "data_source": "Table 4 (Model 4b)",
+      "coef_variable_name": "Education (years)"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 25456,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All full-time workers aged 18-65 with non-zero earnings",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14975,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All full-time workers aged 18-65 with non-zero earnings",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 16661,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All full-time workers aged 18-65 with non-zero earnings; Public and private sectors",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 16042,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All full-time workers aged 18-65 with non-zero earnings; Public and private sectors combined",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    }
+  ]
+}

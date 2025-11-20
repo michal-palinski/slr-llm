@@ -1,0 +1,232 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Basic skills excluded.",
+      "data_source": "Table 2, column (1)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Includes basic skills (1 SD measure) as a linear covariate.",
+      "data_source": "Table 2, column (2)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Basic skills excluded.",
+      "data_source": "Table 2, column (1)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Includes basic skills (1 SD measure) as a linear covariate.",
+      "data_source": "Table 2, column (2)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Basic skills excluded.",
+      "data_source": "Table 2, column (1)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Includes basic skills (1 SD measure) as a linear covariate.",
+      "data_source": "Table 2, column (2)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "OLS with basic skills modeled via linear splines (knots at −2.1 and −1.1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "OLS with basic skills modeled via a linear spline (knot at 1.95).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "OLS with basic skills modeled via a linear spline (knot at −2.9).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Return from differenced model underlying partially linear estimator (10th-order optimal differencing).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Return from differenced model underlying partially linear estimator (10th-order optimal differencing).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Return from differenced model underlying partially linear estimator (10th-order optimal differencing).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

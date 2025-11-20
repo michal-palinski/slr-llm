@@ -1,0 +1,260 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1993,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2004,
+      "coefficient": 0.265,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2003,
+      "coefficient": 0.1,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2004,
+      "coefficient": 0.168,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.207,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.085,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2004,
+      "coefficient": 0.102,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": null,
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return to higher education. Source: Psacharopoulos (2009, p. 6)",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Cited from Vujčić and Šošić (2007). Paper states the rate is approximately 5% for both men and women.",
+      "data_source": "Page 2",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Cited from Vujčić and Šošić (2007). Paper states the rate is approximately 5% for both men and women.",
+      "data_source": "Page 2",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.085,
+      "standard_error": null,
+      "sample_size": 4772,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "*significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.08,
+      "standard_error": null,
+      "sample_size": 2815,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "*significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": 1957,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "*significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2010,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": 3487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "*significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2010,
+      "coefficient": 0.078,
+      "standard_error": null,
+      "sample_size": 1921,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "*significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2010,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": 1566,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "*significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

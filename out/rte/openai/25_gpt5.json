@@ -1,0 +1,1030 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.801,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2516,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 1 (without occupation controls). Estonian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.189,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2516,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 1 (without occupation controls). Estonian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.73,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1208,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 1 (without occupation controls). Estonian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.165,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1208,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 1 (without occupation controls). Estonian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.859,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1308,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 1 (without occupation controls). Estonian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.206,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1308,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 1 (without occupation controls). Estonian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.686,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4962,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 1 (without occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. Latvian results refer to gross monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.141,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4962,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 1 (without occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. Latvian results refer to gross monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.583,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2546,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 1 (without occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. Latvian results refer to gross monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.116,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2546,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 1 (without occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. Latvian results refer to gross monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.816,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2416,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 1 (without occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. Latvian results refer to gross monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.187,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2416,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 1 (without occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. Latvian results refer to gross monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.805,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2440,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 1 (without occupation controls). Lithuanian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.135,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2440,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 1 (without occupation controls). Lithuanian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.765,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1181,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 1 (without occupation controls). Lithuanian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.121,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1181,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 1 (without occupation controls). Lithuanian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.851,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1259,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 1 (without occupation controls). Lithuanian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.166,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1259,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 1 (without occupation controls). Lithuanian results refer to net monthly wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.362,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2516,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 2 (with occupation controls). All differentials significant at 1% unless noted.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.093,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2516,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 2 (with occupation controls). All differentials significant at 1% unless noted.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1208,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 2 (with occupation controls). Secondary coefficient 0.099 is significant at 5% (marked **).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.099,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1208,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 2 (with occupation controls). Marked ** in table (significant at 5%).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.341,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1308,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 2 (with occupation controls). Secondary coefficient 0.066 is significant at 10% (marked *).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1308,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 2 (with occupation controls). Marked * in table (significant at 10%).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.382,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4962,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 2 (with occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. All differentials significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.088,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4962,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 2 (with occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. All differentials significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2546,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 2 (with occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. All differentials significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2546,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 2 (with occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. All differentials significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.409,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2416,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 2 (with occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. All differentials significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.081,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2416,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 2 (with occupation controls). Latvian LFS reports wages in intervals; interval regression (ML) applied. All differentials significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.413,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2400,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 2 (with occupation controls). All differentials significant at 1% unless noted.",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2400,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Model 2 (with occupation controls). Marked ** in table (significant at 5%).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.423,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1153,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 2 (with occupation controls). All differentials significant at 1% unless noted. Secondary coefficient 0.062 marked ** (5%).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1153,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Model 2 (with occupation controls). Marked ** in table (significant at 5%).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.364,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1247,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 2 (with occupation controls). Secondary coefficient 0.050 is not significant (marked #).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1247,
+      "reference_category": "less than secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Model 2 (with occupation controls). Marked # in table (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.644,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Split-sample estimate for Estonians. Difference in returns between Estonians and non-Estonians is significant at 1%.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.318,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 740,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Split-sample estimate for non-Estonians. Difference in returns between Estonians and non-Estonians is significant at 1%.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.622,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2516,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Pooled sample with interaction terms: effect for Estonians.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.341,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2516,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Pooled sample with interaction terms: effect for non-Estonians.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.492,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3124,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Split-sample estimate for Latvians. Differences between Latvians and non-Latvians are not statistically significant.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.458,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1838,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Split-sample estimate for non-Latvians. Differences between Latvians and non-Latvians are not statistically significant.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.492,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4962,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Pooled sample with interaction terms: effect for Latvians.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.458,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4962,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Pooled sample with interaction terms: effect for non-Latvians.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.588,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2098,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Split-sample estimate for Lithuanians. Differences between Lithuanians and non-Lithuanians are not statistically significant.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.561,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 444,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Split-sample estimate for non-Lithuanians. Differences between Lithuanians and non-Lithuanians are not statistically significant.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.611,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Pooled sample with interaction terms: effect for Lithuanians.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.557,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Pooled sample with interaction terms: effect for non-Lithuanians.",
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.504,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1778,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Workplace in urban area.",
+      "data_source": "Table 3",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.569,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 738,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Workplace in rural area.",
+      "data_source": "Table 3",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.451,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3743,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Workplace in urban area. Latvian LFS reports wages in intervals; interval regression (ML) applied.",
+      "data_source": "Table 3",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "ML",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.691,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1219,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Workplace in rural area. Latvian LFS reports wages in intervals; interval regression (ML) applied.",
+      "data_source": "Table 3",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.578,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2175,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Workplace in urban area.",
+      "data_source": "Table 3",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.874,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 367,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "No occupation controls. Workplace in rural area.",
+      "data_source": "Table 3",
+      "coef_variable_name": null
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.277,
+      "standard_error": 0.088,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University education, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.255,
+      "standard_error": 0.097,
+      "standard_deviation": null,
+      "n_obs": 550,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University education, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.102,
+      "standard_deviation": null,
+      "n_obs": 473,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University education, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": 0.076,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specialized secondary education, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.106,
+      "standard_error": 0.094,
+      "standard_deviation": null,
+      "n_obs": 550,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Specialized secondary education, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.263,
+      "standard_error": 0.128,
+      "standard_deviation": null,
+      "n_obs": 473,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Specialized secondary education, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.065,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school with general secondary degree, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.115,
+      "standard_error": 0.112,
+      "standard_deviation": null,
+      "n_obs": 550,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school with general secondary degree, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.023,
+      "standard_error": 0.108,
+      "standard_deviation": null,
+      "n_obs": 473,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school with general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.042,
+      "standard_error": 0.101,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school without general secondary degree, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.098,
+      "standard_error": 0.138,
+      "standard_deviation": null,
+      "n_obs": 550,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school without general secondary degree, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.121,
+      "standard_error": 0.144,
+      "standard_deviation": null,
+      "n_obs": 473,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school without general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.196,
+      "standard_error": 0.085,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Incomplete secondary education, pooled sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.311,
+      "standard_error": 0.116,
+      "standard_deviation": null,
+      "n_obs": 550,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete secondary education, female sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.179,
+      "standard_error": 0.124,
+      "standard_deviation": null,
+      "n_obs": 473,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete secondary education, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.355,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": 890,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University education, pooled sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.423,
+      "standard_error": 0.113,
+      "standard_deviation": null,
+      "n_obs": 475,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University education, female sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": 415,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University education, male sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.144,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": 890,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specialized secondary education, pooled sample; statistically significant at 10% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.213,
+      "standard_error": 0.106,
+      "standard_deviation": null,
+      "n_obs": 475,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Specialized secondary education, female sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.282,
+      "standard_error": 0.113,
+      "standard_deviation": null,
+      "n_obs": 415,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Specialized secondary education, male sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.088,
+      "standard_deviation": null,
+      "n_obs": 890,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school with general secondary degree, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.018,
+      "standard_error": 0.126,
+      "standard_deviation": null,
+      "n_obs": 475,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school with general secondary degree, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.079,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 415,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school with general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.171,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": 890,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school without general secondary degree, pooled sample; statistically significant at 10% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.191,
+      "standard_error": 0.151,
+      "standard_deviation": null,
+      "n_obs": 475,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school without general secondary degree, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.07,
+      "standard_error": 0.136,
+      "standard_deviation": null,
+      "n_obs": 415,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school without general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.053,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": 890,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Incomplete secondary education, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.079,
+      "standard_error": 0.113,
+      "standard_deviation": null,
+      "n_obs": 475,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete secondary education, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.101,
+      "standard_error": 0.101,
+      "standard_deviation": null,
+      "n_obs": 415,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete secondary education, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.435,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 1943,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University education, pooled sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.589,
+      "standard_error": 0.073,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University education, female sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.34,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": 892,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University education, male sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.052,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": 1943,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specialized secondary education, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.173,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Specialized secondary education, female sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.18,
+      "standard_error": 0.08,
+      "standard_deviation": null,
+      "n_obs": 892,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Specialized secondary education, male sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.162,
+      "standard_error": 0.063,
+      "standard_deviation": null,
+      "n_obs": 1943,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school with general secondary degree, pooled sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.218,
+      "standard_error": 0.091,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school with general secondary degree, female sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.05,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": 892,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school with general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.039,
+      "standard_error": 0.081,
+      "standard_deviation": null,
+      "n_obs": 1943,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school without general secondary degree, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.112,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school without general secondary degree, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.034,
+      "standard_error": 0.106,
+      "standard_deviation": null,
+      "n_obs": 892,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school without general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.019,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": 1943,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Incomplete secondary education, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.051,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete secondary education, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.063,
+      "standard_error": 0.069,
+      "standard_deviation": null,
+      "n_obs": 892,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete secondary education, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.499,
+      "standard_error": 0.041,
+      "standard_deviation": null,
+      "n_obs": 2643,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University education, pooled sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.555,
+      "standard_error": 0.053,
+      "standard_deviation": null,
+      "n_obs": 1395,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University education, female sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.522,
+      "standard_error": 0.059,
+      "standard_deviation": null,
+      "n_obs": 1248,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University education, male sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.128,
+      "standard_error": 0.039,
+      "standard_deviation": null,
+      "n_obs": 2643,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specialized secondary education, pooled sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.199,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 1395,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Specialized secondary education, female sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.232,
+      "standard_error": 0.059,
+      "standard_deviation": null,
+      "n_obs": 1248,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Specialized secondary education, male sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.106,
+      "standard_error": 0.043,
+      "standard_deviation": null,
+      "n_obs": 2643,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school with general secondary degree, pooled sample; statistically significant at 1% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.106,
+      "standard_error": 0.06,
+      "standard_deviation": null,
+      "n_obs": 1395,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school with general secondary degree, female sample; statistically significant at 10% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.083,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 1248,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school with general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational with secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.09,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 2643,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational school without general secondary degree, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.08,
+      "standard_deviation": null,
+      "n_obs": 1395,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational school without general secondary degree, female sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.075,
+      "standard_deviation": null,
+      "n_obs": 1248,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational school without general secondary degree, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational w/o secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.023,
+      "standard_error": 0.041,
+      "standard_deviation": null,
+      "n_obs": 2643,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Incomplete secondary education, pooled sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.121,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 1395,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete secondary education, female sample; statistically significant at 5% level",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.023,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": 1248,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete secondary education, male sample",
+      "data_source": "Table 4",
+      "coef_variable_name": "Incomplete secondary"
+    }
+  ]
+}

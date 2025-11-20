@@ -1,0 +1,935 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Heteroskedasticity-robust (White) standard errors; monthly nominal earnings typically reported net of taxes.",
+      "data_source": "Table 3 (Panel A) / Table A3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Heteroskedasticity-robust (White) standard errors; monthly nominal earnings typically reported net of taxes.",
+      "data_source": "Table 3 (Panel A) / Table A3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-section for state sector; heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel A) / Table A3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-section for privatized firms; heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel A) / Table A3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-section for de novo private firms; heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel A) / Table A3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0004,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 1285,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Annual change in return to a year of schooling during communism (1955–1991); time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_trend"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0093,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 2107,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Annual change in return to a year of schooling during transition (1991–1996); time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_trend"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0098,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 483,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Annual change in return to a year of schooling during transition for state sector (1991–1996); time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_trend"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0104,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1045,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Annual change in return to a year of schooling during transition for privatized firms (1991–1996); time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_trend"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0077,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 579,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Annual change in return to a year of schooling during transition for de novo firms (1991–1996); time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_trend"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.017,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1285,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Base return to a year of schooling as of January 1991 (communism period) from time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_base_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.022,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 2107,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Base return to a year of schooling as of January 1991 (transition specification) from time-varying-coefficients model. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_base_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 483,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Base return to a year of schooling as of January 1991, state sector (time-varying model). Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_base_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 1045,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Base return to a year of schooling as of January 1991, privatized firms (time-varying model). Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_base_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 579,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Base return to a year of schooling as of January 1991, de novo firms (time-varying model). Heteroskedasticity-robust SEs.",
+      "data_source": "Table 3 (Panel B) / Table A6",
+      "coef_variable_name": "years_of_schooling_base_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (2 years) relative to junior high school; cross-sectional 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_2yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.094,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (2 years) relative to junior high school; cross-sectional 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_2yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.129,
+      "standard_error": 0.121,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (2 years) relative to junior high school; state sector, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_2yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.114,
+      "standard_error": 0.065,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (2 years) relative to junior high school; privatized firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_2yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": 0.137,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (2 years) relative to junior high school; de novo firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_2yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.077,
+      "standard_error": 0.037,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (3 years) relative to junior high school; cross-sectional 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_3yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (3 years) relative to junior high school; cross-sectional 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_3yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.097,
+      "standard_error": 0.105,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (3 years) relative to junior high school; state sector, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_3yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.156,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (3 years) relative to junior high school; privatized firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_3yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.065,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship (3 years) relative to junior high school; de novo firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "apprenticeship_3yr"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.127,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) relative to junior high school; cross-sectional 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "vocational_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.294,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) relative to junior high school; cross-sectional 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "vocational_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.323,
+      "standard_error": 0.105,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) relative to junior high school; state sector, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "vocational_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) relative to junior high school; privatized firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "vocational_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.249,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) relative to junior high school; de novo firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "vocational_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.135,
+      "standard_error": 0.081,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) relative to junior high school; cross-sectional 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "academic_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.351,
+      "standard_error": 0.107,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) relative to junior high school; cross-sectional 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "academic_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.401,
+      "standard_error": 0.142,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) relative to junior high school; state sector, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "academic_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.266,
+      "standard_error": 0.164,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) relative to junior high school; privatized firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "academic_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.342,
+      "standard_error": 0.309,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) relative to junior high school; de novo firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "academic_high_school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.283,
+      "standard_error": 0.045,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University relative to junior high school; cross-sectional 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.544,
+      "standard_error": 0.059,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University relative to junior high school; cross-sectional 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.476,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University relative to junior high school; state sector, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.673,
+      "standard_error": 0.072,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University relative to junior high school; privatized firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.599,
+      "standard_error": 0.133,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University relative to junior high school; de novo firms, 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 4 (Panel A) / Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient on years of education from specification including degree dummies (sheepskin test); 1989 cross-section. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient on years of education from specification including degree dummies (sheepskin test); 1996 cross-section. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification: coefficient on years of schooling for state sector (1996). Heteroskedasticity-robust SEs.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.002,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification: coefficient on years of schooling for privatized firms (1996). Heteroskedasticity-robust SEs.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin specification: coefficient on years of schooling for de novo firms (1996). Reported as 0.000 in table. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Return using years imputed from highest attainment (imputed years); 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 7",
+      "coef_variable_name": "imputed_years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient on additional years of schooling above highest degree (does not lead to a degree); 1989. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 7",
+      "coef_variable_name": "additional_years_above_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Return using years imputed from highest attainment (imputed years); 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 7",
+      "coef_variable_name": "imputed_years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 1639,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Coefficient on additional years of schooling above highest degree (does not lead to a degree); 1996. Heteroskedasticity-robust SEs.",
+      "data_source": "Table 7",
+      "coef_variable_name": "additional_years_above_degree"
+    }
+  ]
+}

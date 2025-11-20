@@ -1,0 +1,1258 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0401,
+      "standard_error": 0.0043,
+      "standard_deviation": null,
+      "n_obs": 7343,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample of rounds 6-8 (1995-99). Standard errors corrected for clustering.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0567,
+      "standard_error": 0.0253,
+      "standard_deviation": null,
+      "n_obs": 7324,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample of rounds 6-8 (1995-99). Standard errors corrected for clustering.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0136,
+      "standard_error": 0.0287,
+      "standard_deviation": null,
+      "n_obs": 7324,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample of rounds 6-8 (1995-99). Standard errors corrected for clustering.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1085,
+      "standard_error": 0.0277,
+      "standard_deviation": null,
+      "n_obs": 7324,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample of rounds 6-8 (1995-99). Standard errors corrected for clustering.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2842,
+      "standard_error": 0.0293,
+      "standard_deviation": null,
+      "n_obs": 7324,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample of rounds 6-8 (1995-99). Standard errors corrected for clustering.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1088,
+      "standard_error": 0.0999,
+      "standard_deviation": null,
+      "n_obs": 7324,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample of rounds 6-8 (1995-99). Standard errors corrected for clustering.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Graduate"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0491,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3876,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0327,
+      "standard_error": 0.0061,
+      "standard_deviation": null,
+      "n_obs": 3467,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0367,
+      "standard_error": 0.0046,
+      "standard_deviation": null,
+      "n_obs": 6143,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Urban workers only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0629,
+      "standard_error": 0.0115,
+      "standard_deviation": null,
+      "n_obs": 1200,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Rural workers only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0425,
+      "standard_error": 0.0048,
+      "standard_deviation": null,
+      "n_obs": 5107,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State-owned firms only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0419,
+      "standard_error": 0.0081,
+      "standard_deviation": null,
+      "n_obs": 2236,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private firms only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0232,
+      "standard_error": 0.0049,
+      "standard_deviation": null,
+      "n_obs": 5878,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.0066,
+      "standard_deviation": null,
+      "n_obs": 3233,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0098,
+      "standard_error": 0.0074,
+      "standard_deviation": null,
+      "n_obs": 2645,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0206,
+      "standard_error": 0.0053,
+      "standard_deviation": null,
+      "n_obs": 4925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Urban workers only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0381,
+      "standard_error": 0.0138,
+      "standard_deviation": null,
+      "n_obs": 953,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Rural workers only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0227,
+      "standard_error": 0.0054,
+      "standard_deviation": null,
+      "n_obs": 4384,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. State-owned firms only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0213,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 2003,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Private firms only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0042,
+      "standard_error": 0.0093,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Moscow and St Petersburg region only. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0415,
+      "standard_error": 0.0152,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Northern and North Western region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0358,
+      "standard_error": 0.0095,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Central and Central Black-Earth region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0589,
+      "standard_error": 0.0108,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Volga-Vyatski and Volga Basin region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0448,
+      "standard_error": 0.0127,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "North Caucasian region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0511,
+      "standard_error": 0.0101,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ural region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0596,
+      "standard_error": 0.0208,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Western Siberian region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0785,
+      "standard_error": 0.0154,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Eastern Siberian and Far Eastern region. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0336,
+      "standard_error": 0.0034,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 1 (1992). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0567,
+      "standard_error": 0.0043,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 2 (1993). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0632,
+      "standard_error": 0.0037,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 3 (1994). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0328,
+      "standard_error": 0.0044,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 4 (1995). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0572,
+      "standard_error": 0.0057,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 5 (1996). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.0058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 6 (1997). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0347,
+      "standard_error": 0.0067,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 7 (1998). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0498,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 8 (1999). Not controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0213,
+      "standard_error": 0.0036,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 1 (1992). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0469,
+      "standard_error": 0.0045,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 2 (1993). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0516,
+      "standard_error": 0.0038,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 3 (1994). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": 0.0078,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 5 (1996). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0152,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 6 (1997). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0213,
+      "standard_error": 0.0077,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 7 (1998). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0299,
+      "standard_error": 0.0076,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Round 8 (1999). Controlling for job characteristics.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "IV",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.0047,
+      "standard_error": 0.0909,
+      "standard_deviation": null,
+      "n_obs": 7343,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Instrumented using lgsc11 and lgsc8 (policy experiments from 1950s-1960s). Pooled sample of rounds 6-8 (1995-99). Hausman-Wu test p-value: 0.2499. Overidentifying restrictions test p-value: 0.9536.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0402,
+      "standard_error": 0.0018,
+      "standard_deviation": null,
+      "n_obs": 8011,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected OLS (Heckman). Lambda = -0.2642 (SE 0.0354). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 9",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0674,
+      "standard_error": 0.0093,
+      "standard_deviation": null,
+      "n_obs": 8011,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected OLS (Heckman). Lambda = -0.2508 (SE 0.0495). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 9",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0596,
+      "standard_error": 0.0175,
+      "standard_deviation": null,
+      "n_obs": 8011,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected OLS (Heckman). Lambda = -0.2508 (SE 0.0495). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 9",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0499,
+      "standard_error": 0.0136,
+      "standard_deviation": null,
+      "n_obs": 8011,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected OLS (Heckman). Lambda = -0.2508 (SE 0.0495). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 9",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2496,
+      "standard_error": 0.0197,
+      "standard_deviation": null,
+      "n_obs": 8011,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected OLS (Heckman). Lambda = -0.2508 (SE 0.0495). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 9",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1431,
+      "standard_error": 0.0551,
+      "standard_deviation": null,
+      "n_obs": 8011,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected OLS (Heckman). Lambda = -0.2508 (SE 0.0495). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 9",
+      "coef_variable_name": "Graduate"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0592,
+      "standard_error": 0.0038,
+      "standard_deviation": null,
+      "n_obs": 4132,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0263,
+      "standard_error": 0.0029,
+      "standard_deviation": null,
+      "n_obs": 3879,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": 0.0181,
+      "standard_deviation": null,
+      "n_obs": 4132,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0223,
+      "standard_error": 0.0292,
+      "standard_deviation": null,
+      "n_obs": 4132,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1109,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 4132,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3185,
+      "standard_error": 0.0338,
+      "standard_deviation": null,
+      "n_obs": 4132,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0251,
+      "standard_error": 0.1125,
+      "standard_deviation": null,
+      "n_obs": 4132,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Graduate"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0703,
+      "standard_error": 0.0158,
+      "standard_deviation": null,
+      "n_obs": 3879,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0771,
+      "standard_error": 0.0229,
+      "standard_deviation": null,
+      "n_obs": 3879,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0015,
+      "standard_error": 0.0267,
+      "standard_deviation": null,
+      "n_obs": 3879,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.211,
+      "standard_error": 0.0768,
+      "standard_deviation": null,
+      "n_obs": 3879,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "ML",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.2175,
+      "standard_error": 0.0768,
+      "standard_deviation": null,
+      "n_obs": 3879,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Selection-corrected OLS (Heckman). Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table 10",
+      "coef_variable_name": "Graduate"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 6351,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table A2",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0032,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 6363,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0622,
+      "standard_error": 0.0252,
+      "standard_deviation": null,
+      "n_obs": 6363,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table A2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2283,
+      "standard_error": 0.0288,
+      "standard_deviation": null,
+      "n_obs": 6363,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table A2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0785,
+      "standard_error": 0.0891,
+      "standard_deviation": null,
+      "n_obs": 6363,
+      "reference_category": "Primary/Incomplete secondary",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Extended specification with job characteristics. Pooled sample of rounds 6-8 (1995-99).",
+      "data_source": "Table A2",
+      "coef_variable_name": "Graduate"
+    }
+  ]
+}

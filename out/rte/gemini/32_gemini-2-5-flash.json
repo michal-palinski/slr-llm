@@ -1,0 +1,548 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.014,
+      "standard_error": null,
+      "sample_size": 36646,
+      "sample": "men only",
+      "estimation_method": "Accounting method",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Returns to tertiary education (as part of secondary education) up to the age of 36.",
+      "data_source": "Table 5",
+      "coef_variable_name": "tertiary education IRR"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "sample_size": 36017,
+      "sample": "women only",
+      "estimation_method": "Accounting method",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Returns to tertiary education (as part of secondary education) up to the age of 36.",
+      "data_source": "Table 5",
+      "coef_variable_name": "tertiary education IRR"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.0188,
+      "standard_error": null,
+      "sample_size": 72663,
+      "sample": "total",
+      "estimation_method": "Accounting method",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Returns to tertiary education (as part of secondary education) up to the age of 36.",
+      "data_source": "Table 5",
+      "coef_variable_name": "tertiary education IRR"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.0903,
+      "standard_error": null,
+      "sample_size": 36646,
+      "sample": "men only",
+      "estimation_method": "Accounting method",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Returns to tertiary education (as part of secondary education) for the entire professional career.",
+      "data_source": "Table 6",
+      "coef_variable_name": "tertiary education IRR"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.1028,
+      "standard_error": null,
+      "sample_size": 36017,
+      "sample": "women only",
+      "estimation_method": "Accounting method",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Returns to tertiary education (as part of secondary education) for the entire professional career.",
+      "data_source": "Table 6",
+      "coef_variable_name": "tertiary education IRR"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.0928,
+      "standard_error": null,
+      "sample_size": 72663,
+      "sample": "total",
+      "estimation_method": "Accounting method",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Returns to tertiary education (as part of secondary education) for the entire professional career.",
+      "data_source": "Table 6",
+      "coef_variable_name": "tertiary education IRR"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.0576,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (Pooled)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.3698,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (Pooled)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.1238,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2001)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.1,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2001)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": -0.2021,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2002)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.252,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2002)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": -0.4081,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2003)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.5479,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2003)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": -0.0906,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2004)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.4939,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2004)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1179,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2005)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.4833,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2005)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.0665,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2006)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.336,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2006)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.1191,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2007)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.397,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2007)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.0114,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2008)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.5009,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2008)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.0518,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2009)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.6447,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2009)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": -0.0136,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2010)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.2021,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2010)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.0447,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2011)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.3589,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2011)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.0949,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2012)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.2499,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2012)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.0005,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "men only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2013)",
+      "coef_variable_name": "tertiary education dummy"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.2922,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "women only",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "p-values are reported in square brackets under estimates. Significance levels are denoted by: ** p < 0,01, * p < 0,05. Parameters for Voivodeships have been omitted for the sake of brevity.",
+      "data_source": "Table A2 (2013)",
+      "coef_variable_name": "tertiary education dummy"
+    }
+  ]
+}

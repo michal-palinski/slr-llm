@@ -1,0 +1,324 @@
+{
+  "estimates": [
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.044,
+      "standard_error": 0.00833,
+      "sample_size": 15884,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.163,
+      "standard_error": 0.00694,
+      "sample_size": 15884,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.319,
+      "standard_error": 0.00798,
+      "sample_size": 15884,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.52,
+      "standard_error": 0.01201,
+      "sample_size": 15884,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.715,
+      "standard_error": 0.01157,
+      "sample_size": 15884,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.107,
+      "standard_error": 0.01734,
+      "sample_size": 10822,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.201,
+      "standard_error": 0.01457,
+      "sample_size": 10822,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.406,
+      "standard_error": 0.0165,
+      "sample_size": 10822,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.677,
+      "standard_error": 0.02444,
+      "sample_size": 10822,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.943,
+      "standard_error": 0.02272,
+      "sample_size": 10822,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.079,
+      "standard_error": 0.00782,
+      "sample_size": 14590,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.164,
+      "standard_error": 0.00824,
+      "sample_size": 14590,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.37,
+      "standard_error": 0.00824,
+      "sample_size": 14590,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.569,
+      "standard_error": 0.01118,
+      "sample_size": 14590,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1987,
+      "coefficient": 0.768,
+      "standard_error": 0.01295,
+      "sample_size": 14590,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.112,
+      "standard_error": 0.01818,
+      "sample_size": 10376,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.183,
+      "standard_error": 0.01906,
+      "sample_size": 10376,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.465,
+      "standard_error": 0.01867,
+      "sample_size": 10376,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.685,
+      "standard_error": 0.02404,
+      "sample_size": 10376,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1991,
+      "coefficient": 0.94,
+      "standard_error": 0.0267,
+      "sample_size": 10376,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    }
+  ]
+}

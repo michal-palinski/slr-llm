@@ -1,0 +1,1676 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1985,
+      "estimation_type": "return to additional year of schooling",
+      "coef ficient": 0.028,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 4111,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3776,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3497,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3332,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.093,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3169,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3341,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 4191,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3528,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2946,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2812,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3289,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3413,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3275,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.094,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3139,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3284,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2932,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2802,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2916,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3278,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian specification including tenure, ownership, and employer size",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1985,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.094,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1985,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 4220,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without age restrictions (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3964,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without age restrictions (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3676,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without age restrictions (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3537,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without age restrictions (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without age restrictions (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.089,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3531,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without age restrictions (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3469,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3298,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3159,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3310,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 2445,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is monthly wages actually received in the last month",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 2326,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is monthly wages actually received in the last month",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 2649,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is monthly wages actually received in the last month",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 2906,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is monthly wages actually received in the last month",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3061,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of hourly wage rate",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3281,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of hourly wage rate",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3090,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of hourly wage rate",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.101,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3297,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of hourly wage rate",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1985,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.032,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 3982,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3679,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3477,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.093,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3132,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1985,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.023,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes district fixed effects",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes district fixed effects",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes district fixed effects",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes district fixed effects",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes district fixed effects",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes district fixed effects",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification without survey weights",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 4192,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Without age restriction (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3564,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Without age restriction (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3073,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Without age restriction (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2945,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Without age restriction (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.035,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3099,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Without age restriction (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3494,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Without age restriction (includes ages above 59)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2914,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 2779,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2890,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3245,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uses Schooling (actual years) instead of adjusted years",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is monthly wages actually received in the last month",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2968,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of hourly wage rate",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2570,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is wages actually received over the last six months",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 3764,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "IV using parents' background, age and age squared as instruments",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 3193,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "IV using parents' background, age and age squared as instruments",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 2722,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "IV using parents' background, age and age squared as instruments",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.103,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 2604,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "IV using parents' background, age and age squared as instruments",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.112,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 2731,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "IV using parents' background, age and age squared as instruments",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.121,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 3058,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "IV using parents' background, age and age squared as instruments",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3766,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes parents' background as controls",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3196,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes parents' background as controls",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2736,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes parents' background as controls",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2615,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes parents' background as controls",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2746,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes parents' background as controls",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3061,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes parents' background as controls",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "wage differentials model",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.439,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary-school graduates",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mean of the actual university wage premium over secondary-school diploma",
+      "data_source": "Table 5",
+      "coef_variable_name": "Actual university wage premium"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "wage differentials model",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.271,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary-school graduates",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mean of the actual university wage premium over secondary-school diploma",
+      "data_source": "Table 5",
+      "coef_variable_name": "Actual university wage premium"
+    }
+  ]
+}

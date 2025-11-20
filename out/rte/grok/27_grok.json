@@ -1,0 +1,404 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.052,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2a, basic specification",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.049,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2a, basic balanced",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.024,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2a, richer specification",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.057,
+      "standard_error": null,
+      "sample_size": 1778,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "specific sample: individuals with at least secondary education who did not acquire new degrees after 2003",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": 745,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "specific sample: individuals with at least secondary education who did not acquire new degrees after 2003",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.059,
+      "standard_error": null,
+      "sample_size": 1033,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "specific sample: individuals with at least secondary education who did not acquire new degrees after 2003",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": 1857,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "specific sample: individuals with at least secondary education who did not acquire new degrees after 2003",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": 795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "specific sample: individuals with at least secondary education who did not acquire new degrees after 2003",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.074,
+      "standard_error": null,
+      "sample_size": 1062,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "specific sample: individuals with at least secondary education who did not acquire new degrees after 2003",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.108,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "agriculture sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "industry sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.032,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "services sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.078,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "social sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.051,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "agriculture sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "industry sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.069,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "services sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "social sector",
+      "data_source": "Table 5",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "good match",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.085,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "under-education",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.241,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "over-education",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.085,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "right level but wrong field",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.06,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "good match",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.492,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "under-education",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.208,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "over-education",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "right level but wrong field",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted Years of Education"
+    }
+  ]
+}

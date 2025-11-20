@@ -1,0 +1,118 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.006067899,
+      "standard_deviation": null,
+      "n_obs": 900,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "t-statistic reported in table (5.11). Dependent variable: log of monthly wages. Years of education constructed as noted in Appendix (see paper).",
+      "data_source": "Table 3A (May 1991, human capital specification with years of education)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.0063461538,
+      "standard_deviation": null,
+      "n_obs": 2984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "t-statistic reported in table (10.4). Dependent variable: log of monthly wages. Years of education constructed as noted in Appendix (see paper).",
+      "data_source": "Table 3A (April-June 1993, human capital specification with years of education)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.0072163793,
+      "standard_deviation": null,
+      "n_obs": 2198,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "t-statistic reported in table (9.28). Dependent variable: log of monthly wages. Years of education constructed as noted in Appendix (see paper).",
+      "data_source": "Table 3A (April-June 1994, human capital specification with years of education)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.0061798575,
+      "standard_deviation": null,
+      "n_obs": 819,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "t-statistic reported in table (8.74). Dependent variable: log of monthly wages. Years of education constructed as noted in Appendix (see paper).",
+      "data_source": "Table 3B (May 1991, human capital specification with years of education)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.0056060606,
+      "standard_deviation": null,
+      "n_obs": 3702,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "t-statistic reported in table (13.2). Dependent variable: log of monthly wages. Years of education constructed as noted in Appendix (see paper).",
+      "data_source": "Table 3B (April-June 1993, human capital specification with years of education)",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.0062745098,
+      "standard_deviation": null,
+      "n_obs": 2718,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "t-statistic reported in table (15.3). Dependent variable: log of monthly wages. Years of education constructed as noted in Appendix (see paper).",
+      "data_source": "Table 3B (April-June 1994, human capital specification with years of education)",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

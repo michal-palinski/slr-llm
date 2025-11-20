@@ -1,0 +1,148 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2 column 1",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.007,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2 column 1",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2 column 1",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2 column 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2 column 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2 column 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "semi-parametric",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.057,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "semi-parametric",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.061,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "semi-parametric",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

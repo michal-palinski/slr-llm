@@ -1,0 +1,251 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.012,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 1: ß1 = 0.012, t = 5.645, Sig. = 0.000. Source: estimated by authors, OLS. Based on Labour Force Survey 2010 (6148 respondents).",
+      "data_source": "Table 1",
+      "coef_variable_name": "ß1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.405,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 1: Dhigher education = 0.405, t = 24.801, Sig. = 0.000. Source: estimated by authors, OLS.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Dhigher education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.043,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 1: Dsecondary education = 0.043, t = 4.244, Sig. = 0.000022. Source: estimated by authors, OLS.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Dsecondary education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4362,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Authors estimated that the rate of return of higher (tertiary) education was equal to 43.62% (authors' Mincer-based result). For one year of tertiary education authors report ~9.69% (43.62% divided by average 4.5 years).",
+      "data_source": "text",
+      "coef_variable_name": "rate_of_return_higher_education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0969,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Authors report that one year of tertiary education is approximately 9.69% (derived by dividing 43.62% by average tertiary length 4.5 years).",
+      "data_source": "text",
+      "coef_variable_name": "mincer_return_per_year_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2006,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1676,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Text: The private rate of return in 2006 was equal to 16.76% (authors' estimated private rate of return to tertiary education).",
+      "data_source": "text",
+      "coef_variable_name": "private_rate_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2008,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1282,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Text: The private rate of return in 2008 was equal to 12.82% (authors' estimated private rate of return to tertiary education).",
+      "data_source": "text",
+      "coef_variable_name": "private_rate_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1391,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Text: The private rate of return in 2010 was reported as 13.91% (authors' estimated private rate of return to tertiary education). Based on Labour Force Survey 2010 (6148 respondents).",
+      "data_source": "text",
+      "coef_variable_name": "private_rate_tertiary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2006,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Text: Private rate of return to investments in secondary education reported as 4.01% in 2006 (authors' model).",
+      "data_source": "text",
+      "coef_variable_name": "private_rate_secondary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2008,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0612,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Text: Private rate of return to investments in secondary education reported as 6.12% in 2008 (authors' model).",
+      "data_source": "text",
+      "coef_variable_name": "private_rate_secondary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0618,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Text: Private rate of return to investments in secondary education reported as 6.18% in 2010 (authors' model). Based on Labour Force Survey 2010 (6148 respondents).",
+      "data_source": "text",
+      "coef_variable_name": "private_rate_secondary"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0038,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Text: Authors report that in 2010 the social rate of return rs for education was 0.38%, equal to the marginal effect from one additional year of schooling.",
+      "data_source": "text",
+      "coef_variable_name": "social_rate_of_return"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.06,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Text: Authors report that one additional year of schooling in the technical progress function (variable λ) is estimated to be around -6% (negative effect during crisis).",
+      "data_source": "text",
+      "coef_variable_name": "lambda"
+    }
+  ]
+}

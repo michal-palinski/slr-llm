@@ -1,0 +1,80 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.405,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Coefficient for Dhigher education from Mincer earnings regression using net wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Dhigher education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.043,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Coefficient for Dsecondary education from Mincer earnings regression using net wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Dsecondary education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4362,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Reported in text: rate of return of higher education equals 43.62%, interpreted as the wage premium of tertiary over secondary (derived from regression coefficients).",
+      "data_source": "Text (p.53)",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0969,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Reported in text: per-year return for tertiary education approximated by dividing the 43.62% tertiary-vs-secondary premium by average 4.5 years of tertiary schooling.",
+      "data_source": "Text (p.53)",
+      "coef_variable_name": null
+    }
+  ]
+}

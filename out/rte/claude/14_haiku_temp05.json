@@ -1,0 +1,5317 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.035,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.035,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.076,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.087,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.076,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.104,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.109,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.111,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.095,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.104,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.107,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.106,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.106,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.014,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.029,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.095,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.117,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.099,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.089,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.098,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.113,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.093,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.089,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic balanced specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Richer specification",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled pre-transition period (1986-1990), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled pre-transition period (1986-1990), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled pre-transition period (1986-1990), richer specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), richer specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), richer specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.0086,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0785,
+      "standard_error": 0.0029,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0547,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0789,
+      "standard_error": 0.0058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.0,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled early transition period (1991-1996), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled late transition period (1997-2002), basic balanced specification",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "10th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pre-transition, quantile regression at 0.1",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "10th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Early transition, quantile regression at 0.1",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "10th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Late transition, quantile regression at 0.1",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "50th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pre-transition, quantile regression at 0.5",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "50th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Early transition, quantile regression at 0.5",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "50th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Late transition, quantile regression at 0.5",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "90th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pre-transition, quantile regression at 0.9",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "90th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Early transition, quantile regression at 0.9",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "90th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Late transition, quantile regression at 0.9",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "50th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Early transition, quantile regression at 0.5",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "QR"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "50th percentile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Late transition, quantile regression at 0.5",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "public sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector, early transition, basic specification",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "private sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Public sector, early transition, basic specification",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.111,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "public sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector, late transition, basic specification",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "private sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Public sector, late transition, basic specification",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.175,
+      "standard_error": 0.035,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.252,
+      "standard_error": 0.552,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.139,
+      "standard_error": 0.043,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.586,
+      "standard_error": 0.274,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.164,
+      "standard_error": 0.064,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.961,
+      "standard_error": 0.509,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.204,
+      "standard_error": 0.042,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.747,
+      "standard_error": 0.305,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.252,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.015,
+      "standard_error": 0.494,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.253,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.56,
+      "standard_error": 0.888,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.234,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 2.105,
+      "standard_error": 1.191,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, early transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.321,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, late transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.457,
+      "standard_error": 0.386,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, late transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.06,
+      "standard_error": 0.037,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, late transition, richer specification",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.175,
+      "standard_error": 0.309,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "No High School Completed",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Some College or More, late transition, instrumental variable",
+      "data_source": "Table 5",
+      "coef_variable_name": "college_education"
+    }
+  ]
+}

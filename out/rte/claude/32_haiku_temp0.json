@@ -1,0 +1,403 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2956,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5146,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2013",
+      "data_source": "Table A2, column (14)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2568,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5581,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2012",
+      "data_source": "Table A2, column (13)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2154,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5540,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2011",
+      "data_source": "Table A2, column (12)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1623,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5449,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2010",
+      "data_source": "Table A2, column (11)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2009,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2105,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2767,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2009",
+      "data_source": "Table A2, column (10)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2008,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2506,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2815,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2008",
+      "data_source": "Table A2, column (9)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2007,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2571,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2823,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2007",
+      "data_source": "Table A2, column (8)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2006,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2189,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2912,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2006",
+      "data_source": "Table A2, column (7)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1367,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2993,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2005",
+      "data_source": "Table A2, column (6)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3172,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2004",
+      "data_source": "Table A2, column (5)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1987,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3350,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2003",
+      "data_source": "Table A2, column (4)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1293,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3390,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2002",
+      "data_source": "Table A2, column (3)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1553,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3310,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium from Heckman selection model, pooled specification for 2001",
+      "data_source": "Table A2, column (2)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0928,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 72663,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Internal rate of return to tertiary education for entire professional career, generation born 1977",
+      "data_source": "Table 6",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0903,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 36646,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return to tertiary education for entire professional career, men born 1977",
+      "data_source": "Table 6",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 36017,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return to tertiary education for entire professional career, women born 1977",
+      "data_source": "Table 6",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0188,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 72663,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Internal rate of return to tertiary education up to age 36, generation born 1977",
+      "data_source": "Table 5",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.014,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 36646,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return to tertiary education up to age 36, men born 1977",
+      "data_source": "Table 5",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 36017,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return to tertiary education up to age 36, women born 1977",
+      "data_source": "Table 5",
+      "coef_variable_name": "IRR"
+    }
+  ]
+}

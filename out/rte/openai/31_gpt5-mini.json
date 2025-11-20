@@ -1,0 +1,1144 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3724,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0696,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3224,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1263,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3355,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0025,
+      "standard_error": 0.031,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.329,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1434,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.399,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0915,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3243,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0946,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4034,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0763,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3607,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1432,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3619,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0047,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3658,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1609,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4332,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1001,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3656,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1094,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5284,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1148,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3066,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1172,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.454,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0467,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3255,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1364,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5798,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.142,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.282,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0736,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4947,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.117,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4893,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.223,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3838,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0012,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4127,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1952,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.503,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1289,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4571,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1509,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.6308,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1537,
+      "standard_error": 0.022,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4331,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1925,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": 40742,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4831,
+      "standard_error": 0.021,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0475,
+      "standard_error": 0.034,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.358,
+      "standard_error": 0.039,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1564,
+      "standard_error": 0.032,
+      "standard_deviation": null,
+      "n_obs": 19999,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.6712,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1762,
+      "standard_error": 0.023,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-sec."
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3871,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "LIML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1213,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 20743,
+      "reference_category": "primary or no education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    }
+  ]
+}

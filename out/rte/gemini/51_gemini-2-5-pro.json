@@ -1,0 +1,804 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.043,
+      "standard_error": 0.00096,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 44.85. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.037,
+      "standard_error": 0.00124,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 29.92. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.051,
+      "standard_error": 0.00149,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 34.15. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.063,
+      "standard_error": 0.00638,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 9.87. Omitted category is primary school completion. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.153,
+      "standard_error": 0.00666,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 22.98. Omitted category is primary school completion. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.4,
+      "standard_error": 0.00942,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 42.48. Omitted category is primary school completion. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.052,
+      "standard_error": 0.00893,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 5.82. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.121,
+      "standard_error": 0.00982,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 12.32. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.313,
+      "standard_error": 0.01152,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 27.18. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.059,
+      "standard_error": 0.00898,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 6.57. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.184,
+      "standard_error": 0.0091,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 20.22. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.463,
+      "standard_error": 0.01381,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 33.53. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.057,
+      "standard_error": 0.00549,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 10.38. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 5",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.045,
+      "standard_error": 0.00794,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 5.67. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": 0.00745,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 9.39. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.147,
+      "standard_error": 0.04311,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 3.41. Omitted category is primary school completion. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.302,
+      "standard_error": 0.04396,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 6.87. Omitted category is primary school completion. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.5,
+      "standard_error": 0.05165,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 9.68. Omitted category is primary school completion. The regression controls for potential experience (quadratic) and a gender dummy (female).",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.096,
+      "standard_error": 0.06761,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 1.42. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.239,
+      "standard_error": 0.07221,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 3.31. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.387,
+      "standard_error": 0.07866,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 4.92. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.192,
+      "standard_error": 0.05549,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 3.46. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.366,
+      "standard_error": 0.05438,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 6.73. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.613,
+      "standard_error": 0.06811,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistic in parentheses in original table is 9.00. Omitted category is primary school completion. The regression controls for potential experience (quadratic).",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimate for the privatized state sector. From text, regression results available from author.",
+      "data_source": "Page 307",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimate for the state sector. From text, regression results available from author.",
+      "data_source": "Page 307",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimate for the new private sector. From text, regression results available from author.",
+      "data_source": "Page 307",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.146,
+      "standard_error": 0.04136,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Economy-wide sample, specification from row (1). t-statistic in parentheses in original table is 3.53. Omitted category is primary school completion. Controls include Exp, Exp^2, Female, Private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.318,
+      "standard_error": 0.04217,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Economy-wide sample, specification from row (1). t-statistic in parentheses in original table is 7.54. Omitted category is primary school completion. Controls include Exp, Exp^2, Female, Private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.531,
+      "standard_error": 0.04949,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Economy-wide sample, specification from row (1). t-statistic in parentheses in original table is 10.73. Omitted category is primary school completion. Controls include Exp, Exp^2, Female, Private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.142,
+      "standard_error": 0.04,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Economy-wide sample, specification from row (2). t-statistic in parentheses in original table is 3.55. Omitted category is primary school completion. Controls include Exp, Exp^2, Female, PREMP, PROWN.",
+      "data_source": "Table 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.314,
+      "standard_error": 0.04094,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Economy-wide sample, specification from row (2). t-statistic in parentheses in original table is 7.67. Omitted category is primary school completion. Controls include Exp, Exp^2, Female, PREMP, PROWN.",
+      "data_source": "Table 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.51,
+      "standard_error": 0.04816,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Economy-wide sample, specification from row (2). t-statistic in parentheses in original table is 10.59. Omitted category is primary school completion. Controls include Exp, Exp^2, Female, PREMP, PROWN.",
+      "data_source": "Table 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.12,
+      "standard_error": 0.05607,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State sector sample. t-statistic in parentheses in original table is 2.14. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.357,
+      "standard_error": 0.05425,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State sector sample. t-statistic in parentheses in original table is 6.58. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.537,
+      "standard_error": 0.06144,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State sector sample. t-statistic in parentheses in original table is 8.74. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.157,
+      "standard_error": 0.06206,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of former state enterprises that have been privatized (StPriv). t-statistic in parentheses in original table is 2.53. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.314,
+      "standard_error": 0.06611,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of former state enterprises that have been privatized (StPriv). t-statistic in parentheses in original table is 4.75. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.618,
+      "standard_error": 0.09035,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of former state enterprises that have been privatized (StPriv). t-statistic in parentheses in original table is 6.84. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.05,
+      "standard_error": 0.10183,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of new private enterprises, specification from row (5). t-statistic in parentheses in original table is 0.491. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.179,
+      "standard_error": 0.10915,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of new private enterprises, specification from row (5). t-statistic in parentheses in original table is 1.64. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.479,
+      "standard_error": 0.13196,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of new private enterprises, specification from row (5). t-statistic in parentheses in original table is 3.63. Omitted category is primary school completion.",
+      "data_source": "Table 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.042,
+      "standard_error": 0.09677,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of new private enterprises, specification from row (6). t-statistic in parentheses in original table is 0.434. Omitted category is primary school completion. This specification includes PROWN dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.17,
+      "standard_error": 0.10303,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of new private enterprises, specification from row (6). t-statistic in parentheses in original table is 1.65. Omitted category is primary school completion. This specification includes PROWN dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.382,
+      "standard_error": 0.12566,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample of new private enterprises, specification from row (6). t-statistic in parentheses in original table is 3.04. Omitted category is primary school completion. This specification includes PROWN dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.047,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Estimate from Blau and Kahn's (1992) analysis of ISSP data for 1986-1988. The paper states the coefficient is statistically significant. The estimate comes from a basic human capital earnings function.",
+      "data_source": "Page 310",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Estimate from Blau and Kahn's (1992) analysis of ISSP data for 1986-1988. The paper states the coefficient is statistically significant. The estimate comes from a basic human capital earnings function.",
+      "data_source": "Page 310",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Estimate from Kollo (1993), Table A3.6, analysis of March 1992 Hungarian Household Panel (HHP) data. Returns are for state and private employees.",
+      "data_source": "Page 310",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Estimate from Rutkowski (1994). Sample is for both sexes combined.",
+      "data_source": "Page 311",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Estimate from Rutkowski (1994).",
+      "data_source": "Page 311",
+      "coef_variable_name": "years_of_schooling"
+    }
+  ]
+}

@@ -1,0 +1,1124 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.137,
+      "standard_error": 0.013,
+      "sample_size": 44742,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.137,
+      "standard_error": 0.013,
+      "sample_size": 44742,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.137,
+      "standard_error": 0.013,
+      "sample_size": 44742,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.137,
+      "standard_error": 0.013,
+      "sample_size": 44742,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.137,
+      "standard_error": 0.013,
+      "sample_size": 44742,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.137,
+      "standard_error": 0.013,
+      "sample_size": 44742,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.045,
+      "standard_error": 0.052,
+      "sample_size": 758,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample of full-time wageworkers between the ages of 25 and 65. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.012,
+      "sample_size": 50006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.012,
+      "sample_size": 50006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.012,
+      "sample_size": 50006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.012,
+      "sample_size": 50006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.012,
+      "sample_size": 50006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.012,
+      "sample_size": 50006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.049,
+      "standard_error": 0.059,
+      "sample_size": 835,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample of full-time wageworkers and self-employed. Coefficient on literacy reflects returns to literacy skills for the baseline category comprising entry-age workers (i.e. 25-34 year-olds). All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardized within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 3, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.011,
+      "sample_size": 55412,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.011,
+      "sample_size": 55412,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.011,
+      "sample_size": 55412,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.011,
+      "sample_size": 55412,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.011,
+      "sample_size": 55412,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.011,
+      "sample_size": 55412,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.024,
+      "sample_size": 895,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.011,
+      "sample_size": 24983,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.011,
+      "sample_size": 24983,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.011,
+      "sample_size": 24983,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.011,
+      "sample_size": 24983,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.011,
+      "sample_size": 24983,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.011,
+      "sample_size": 24983,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.054,
+      "standard_error": 0.04,
+      "sample_size": 421,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Top panel reports returns to literacy skills for prime-age wage workers with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Top Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.164,
+      "standard_error": 0.009,
+      "sample_size": 49978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.164,
+      "standard_error": 0.009,
+      "sample_size": 49978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.164,
+      "standard_error": 0.009,
+      "sample_size": 49978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.164,
+      "standard_error": 0.009,
+      "sample_size": 49978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.164,
+      "standard_error": 0.009,
+      "sample_size": 49978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.164,
+      "standard_error": 0.009,
+      "sample_size": 49978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.074,
+      "standard_error": 0.028,
+      "sample_size": 814,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Second panel reports the returns to literacy skills for wage workers in all ages with log hourly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Second Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.188,
+      "standard_error": 0.012,
+      "sample_size": 28152,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.188,
+      "standard_error": 0.012,
+      "sample_size": 28152,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.188,
+      "standard_error": 0.012,
+      "sample_size": 28152,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.188,
+      "standard_error": 0.012,
+      "sample_size": 28152,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.188,
+      "standard_error": 0.012,
+      "sample_size": 28152,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.188,
+      "standard_error": 0.012,
+      "sample_size": 28152,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.033,
+      "sample_size": 467,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Third panel reports the returns to literacy skills for all prime-age full-time employed with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Third Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.009,
+      "sample_size": 66552,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.009,
+      "sample_size": 66552,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.009,
+      "sample_size": 66552,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.009,
+      "sample_size": 66552,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.009,
+      "sample_size": 66552,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.009,
+      "sample_size": 66552,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.066,
+      "standard_error": 0.025,
+      "sample_size": 978,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Bottom panel reports returns to literacy skills for all employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. All regressions include gender, and a quadratic polynomial of experience as controls. Literacy score standardised within each country. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country.",
+      "data_source": "Table 5, Bottom Panel",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.039,
+      "standard_error": 0.023,
+      "sample_size": 895,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 55391,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "sample_size": 895,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable is log monthly earnings. Sample of full-time salaried workers and self-employed. Literacy score standardised within each country. Experience² divided by 1000. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.0151,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.0151,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Lithuania",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.0151,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.0151,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovakia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.0151,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log monthly earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.0151,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.068,
+      "standard_error": 0.0254,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Heckman selection model estimates. 'Wage' row coefficients of literacy skills in the wage equation. Dependent variable is log monthly earnings. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children. Literacy score standardised within each country. All estimations control for gender and a quadratic polynomial in work experience. Pooled specification uses log earnings in PPP, includes country fixed effects and gives same weight to each country. Robust standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    }
+  ]
+}

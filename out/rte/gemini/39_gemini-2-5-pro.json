@@ -1,0 +1,495 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Chase (1997)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Clark (2000) (according to Vecernik)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.057,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Clark (2000) (according to Vecernik)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.053,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Clark (2000) (according to Vecernik)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.067,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Clark (2000) (according to Vecernik)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Rutkowski (1996)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Rutkowski (1996)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Campos and Jolliffe (2004)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.113,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Campos and Jolliffe (2004)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Human Development Report, Slovenia (1998)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.033,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Human Development Report, Slovenia (1998)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.055,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Human Development Report, Slovenia (1998)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Human Development Report, Slovenia (1998)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.032,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Cheidvasser and Benítez-Silva (2007). Year reported as 1992-99.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Cheidvasser and Benítez-Silva (2007). Year reported as 1992-99.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "Source: Cheidvasser and Benítez-Silva (2007). Year reported as 1992-99.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0494,
+      "standard_error": 0.0028,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Basic equations specification. Includes controls for experience and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0513,
+      "standard_error": 0.0027,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Basic equations specification. Includes controls for experience and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0373,
+      "standard_error": 0.0072,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented equations specification. Includes controls for educational credentials, experience, and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0336,
+      "standard_error": 0.0078,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented equations specification. Includes controls for educational credentials, experience, and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0372,
+      "standard_error": 0.0072,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented-experience only specification. Includes controls for educational credentials and experience (no tenure).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0334,
+      "standard_error": 0.0078,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented-experience only specification. Includes controls for educational credentials and experience (no tenure).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0624,
+      "standard_error": 0.0021,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Basic equations specification. Includes controls for experience and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0781,
+      "standard_error": 0.002,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Basic equations specification. Includes controls for experience and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0266,
+      "standard_error": 0.0064,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented equations specification. Includes controls for educational credentials, experience, and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented equations specification. Includes controls for educational credentials, experience, and tenure.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0275,
+      "standard_error": 0.0064,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented-experience only specification. Includes controls for educational credentials and experience (no tenure).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Augmented-experience only specification. Includes controls for educational credentials and experience (no tenure).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

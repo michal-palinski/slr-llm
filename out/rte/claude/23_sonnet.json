@@ -1,0 +1,80 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 5424,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mincer earnings regression, includes experience, experience squared, education, and female. Region and year dummies also included.",
+      "data_source": "Table 8, Specification 2",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.025,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 4482,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Full controls including tenure, occupation, computer use, marital status, firm size, sector, region, and year dummies. Pooled sample.",
+      "data_source": "Table 10, Pooled",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 868,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Full controls including tenure, occupation, computer use, marital status, firm size, sector, region, and year dummies. 1997 cross-section.",
+      "data_source": "Table 10, 1997",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.011,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 718,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Full controls including tenure, occupation, computer use, marital status, firm size, sector, region, and year dummies. 2002 cross-section.",
+      "data_source": "Table 10, 2002",
+      "coef_variable_name": "Education"
+    }
+  ]
+}

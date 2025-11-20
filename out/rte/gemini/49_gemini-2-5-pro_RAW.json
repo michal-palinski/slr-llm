@@ -1,0 +1,6978 @@
+```json
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.039,
+      "standard_error": 0.044,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.136,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.032,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.051,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.035,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.046,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.572,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.041,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.051,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.078,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.007,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.077,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.085,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.031,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.053,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.065,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.059,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.043,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.079,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.068,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.082,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.139,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.043,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.095,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.08,
+      "standard_error": 0.026,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.021,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.092,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.003,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.082,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.091,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.025,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2008,
+      "coefficient": 0.113,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.078,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.089,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.094,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2009,
+      "coefficient": 0.112,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.086,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.103,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.095,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.105,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.1,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2010,
+      "coefficient": 0.119,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.097,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.091,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.115,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.096,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.121,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.303,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.046,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2011,
+      "coefficient": 0.139,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.078,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.12,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.091,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.003,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.073,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.099,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.282,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.039,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2012,
+      "coefficient": 0.115,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.094,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.101,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.098,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.055,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2011,
+      "coefficient": 0.108,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 2011,
+      "coefficient": 0.119,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2011,
+      "coefficient": 0.092,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2011,
+      "coefficient": 0.152,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2012,
+      "coefficient": 0.116,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 2012,
+      "coefficient": 0.131,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2012,
+      "coefficient": 0.117,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2012,
+      "coefficient": 0.153,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2005,
+      "coefficient": 0.113,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2005,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2005,
+      "coefficient": 0.111,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2006,
+      "coefficient": 0.117,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2006,
+      "coefficient": 0.114,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2006,
+      "coefficient": 0.114,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2007,
+      "coefficient": 0.116,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2008,
+      "coefficient": 0.098,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2009,
+      "coefficient": 0.094,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2009,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2009,
+      "coefficient": 0.089,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2009,
+      "coefficient": 0.1,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2010,
+      "coefficient": 0.096,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2010,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2010,
+      "coefficient": 0.101,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2011,
+      "coefficient": 0.107,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2012,
+      "coefficient": 0.105,
+      "standard_error": 0.018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2012,
+      "coefficient": 0.102,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2012,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.075,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.095,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.118,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2004,
+      "coefficient": 0.071,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": 0.077,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": 0.1,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": 0.077,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.068,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.056,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.071,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.142,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.023,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2006,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.059,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.071,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.036,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.047,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.106,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.055,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2007,
+      "coefficient": 0.073,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2008,
+      "coefficient": 0.057,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2008,
+      "coefficient": 0.015,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2008,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2008,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2008,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2008,
+      "coefficient": 0.1,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2009,
+      "coefficient": 0.057,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2009,
+      "coefficient": 0.008,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2009,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2009,
+      "coefficient": 0.012,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2009,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2009,
+      "coefficient": 0.091,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2010,
+      "coefficient": 0.069,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2010,
+      "coefficient": 0.037,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2010,
+      "coefficient": 0.073,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2010,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2010,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2010,
+      "coefficient": 0.104,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2011,
+      "coefficient": 0.076,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2011,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2011,
+      "coefficient": 0.079,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2011,
+      "coefficient": 0.087,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2011,
+      "coefficient": 0.102,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2012,
+      "coefficient": 0.065,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 2012,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2012,
+      "coefficient": 0.073,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2012,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2004,
+      "coefficient": 0.119,
+      "standard_error": 0.027,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2004,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2004,
+      "coefficient": 0.133,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2004,
+      "coefficient": 0.133,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.133,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.094,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.16,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.111,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.17,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.165,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.161,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.147,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.211,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.165,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.077,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.093,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.182,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2006,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2007,
+      "coefficient": 0.141,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2007,
+      "coefficient": 0.154,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2007,
+      "coefficient": 0.161,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2007,
+      "coefficient": 0.16,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2008,
+      "coefficient": 0.139,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2008,
+      "coefficient": 0.151,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2008,
+      "coefficient": 0.165,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2008,
+      "coefficient": 0.154,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2009,
+      "coefficient": 0.141,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2009,
+      "coefficient": 0.147,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2009,
+      "coefficient": 0.169,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2009,
+      "coefficient": 0.143,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2010,
+      "coefficient": 0.137,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2010,
+      "coefficient": 0.146,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2010,
+      "coefficient": 0.16,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2010,
+      "coefficient": 0.15,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2011,
+      "coefficient": 0.126,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2011,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2011,
+      "coefficient": 0.143,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2011,
+      "coefficient": 0.134,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2012,
+      "coefficient": 0.132,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2012,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2012,
+      "coefficient": 0.14,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2012,
+      "coefficient": 0.14,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2004,
+      "coefficient": 0.065,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2004,
+      "coefficient": 0.099,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2004,
+      "coefficient": 0.116,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2004,
+      "coefficient": 0.103,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.074,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.232,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.043,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.152,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.074,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.478,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.036,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2005,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.102,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.087,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.108,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.112,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.097,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.088,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.089,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.091,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.043,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.1,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.035,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.113,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.025,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.123,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.023,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.148,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.109,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.122,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.115,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.119,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.12,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.098,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.137,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.141,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.119,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.518,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.126,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.488,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.146,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.135,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.116,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.039,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.116,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.029,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.125,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.114,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.116,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.047,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.128,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.128,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.139,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": 0.122,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": 0.098,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": 0.105,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": 0.119,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2006,
+      "coefficient": 0.129,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2006,
+      "coefficient": 0.102,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2006,
+      "coefficient": 0.115,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2006,
+      "coefficient": 0.12,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2007,
+      "coefficient": 0.109,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2007,
+      "coefficient": 0.08,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2007,
+      "coefficient": 0.085,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2007,
+      "coefficient": 0.119,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2008,
+      "coefficient": 0.099,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2008,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2008,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2008,
+      "coefficient": 0.112,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2009,
+      "coefficient": 0.104,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2009,
+      "coefficient": 0.02,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2009,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2009,
+      "coefficient": 0.011,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2009,
+      "coefficient": 0.126,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2010,
+      "coefficient": 0.124,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2010,
+      "coefficient": 0.01,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2010,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2010,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2011,
+      "coefficient": 0.142,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2011,
+      "coefficient": 0.033,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2011,
+      "coefficient": 0.14,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2012,
+      "coefficient": 0.129,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2012,
+      "coefficient": 0.109,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2012,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2012,
+      "coefficient": 0.144,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.114,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.136,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.068,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.147,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.152,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.118,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.14,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.148,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.164,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.116,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.136,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.056,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.15,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.06,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.156,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.107,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.046,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.123,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.159,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.046,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.138,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.144,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.101,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.125,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.034,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.136,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.146,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.108,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.126,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.041,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.132,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.152,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.107,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.035,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.127,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.036,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.129,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.155,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.105,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.031,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.123,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.032,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.037,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.156,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 1994,
+      "coefficient": 0.058,
+      "standard_error": 0.03,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2007,
+      "coefficient": 0.136,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2007,
+      "coefficient": 0.145,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2007,
+      "coefficient": 0.136,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2007,
+      "coefficient": 0.167,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2008,
+      "coefficient": 0.126,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2008,
+      "coefficient": 0.132,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2008,
+      "coefficient": 0.131,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2008,
+      "coefficient": 0.147,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.125,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.137,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.135,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.152,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2010,
+      "coefficient": 0.111,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2010,
+      "coefficient": 0.12,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2010,
+      "coefficient": 0.124,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2010,
+      "coefficient": 0.129,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2011,
+      "coefficient": 0.106,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2011,
+      "coefficient": 0.112,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2011,
+      "coefficient": 0.12,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2011,
+      "coefficient": 0.117,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2012,
+      "coefficient": 0.103,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2012,
+      "coefficient": 0.112,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2012,
+      "coefficient": 0.115,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Romania",
+      "year": 2012,
+      "coefficient": 0.119,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1994,
+      "coefficient": 0.038,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1994,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1994,
+      "coefficient": 0.037,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1995,
+      "coefficient": 0.04,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1995,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1996,
+      "coefficient": 0.076,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1996,
+      "coefficient": 0.305,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1996,
+      "coefficient": 0.252,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1999,
+      "coefficient": 0.039,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1999,
+      "coefficient": 0.279,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 1999,
+      "coefficient": 0.345,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2000,
+      "coefficient": 0.037,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2000,
+      "coefficient": 0.23,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2000,
+      "coefficient": 0.164,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2001,
+      "coefficient": 0.015,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2001,
+      "coefficient": 0.126,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2001,
+      "coefficient": 0.031,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2002,
+      "coefficient": 0.002,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2002,
+      "coefficient": 0.227,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2003,
+      "coefficient": 0.032,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2004,
+      "coefficient": 0.039,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2004,
+      "coefficient": 0.162,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2004,
+      "coefficient": 0.201,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2005,
+      "coefficient": 0.022,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2005,
+      "coefficient": 0.106,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2005,
+      "coefficient": 0.098,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2006,
+      "coefficient": 0.038,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2007,
+      "coefficient": 0.048,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2007,
+      "coefficient": 0.009,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2008,
+      "coefficient": 0.057,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2009,
+      "coefficient": 0.026,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2009,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2009,
+      "coefficient": 0.06,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Russian Federation",
+      "year": 2009,
+      "coefficient": 0.071,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.117,
+      "standard_error": 0.027,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.377,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.14,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.397,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.059,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.127,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.348,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.071,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2008,
+      "coefficient": 0.161,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2003,
+      "coefficient": 0.092,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2003,
+      "coefficient": 0.102,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2003,
+      "coefficient": 0.103,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2003,
+      "coefficient": 0.103,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2005,
+      "coefficient": 0.083,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2006,
+      "coefficient": 0.089,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2006,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2006,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.096,
+      "standard_error": 0.018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.096,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.094,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2008,
+      "coefficient": 0.086,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Annex Table 1",
+      

@@ -1,0 +1,270 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4772,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistics reported in parentheses; * significant at 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2815,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "t-statistics reported in parentheses; * significant at 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1957,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "t-statistics reported in parentheses; * significant at 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3487,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistics reported in parentheses; * significant at 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1921,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "t-statistics reported in parentheses; * significant at 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1566,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "t-statistics reported in parentheses; * significant at 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": null,
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.065,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.265,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": null,
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": null,
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.168,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.207,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.085,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": null,
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": null,
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Source: Psacharopoulos (2009, p. 6).",
+      "data_source": "Table 1",
+      "coef_variable_name": null
+    }
+  ]
+}

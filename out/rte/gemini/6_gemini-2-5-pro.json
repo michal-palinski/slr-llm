@@ -1,0 +1,180 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": 0.001245,
+      "sample_size": 25456,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Estimated using Household Budget Survey (HBS) data which covers only workers employed in the public sector. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.07,
+      "standard_error": 0.002274,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Estimated using Household Budget Survey (HBS) data which covers only workers employed in the public sector. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.079,
+      "standard_error": 0.001345,
+      "sample_size": 14975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.08,
+      "standard_error": 0.001357,
+      "sample_size": 14975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Public sector workers only. Based on a model with private sector interactions. Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": 14975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Private sector workers only. Coefficient calculated as the sum of 'Years of schooling' (0.080) and 'Private*Years of schooling' (0.006). Based on a model with private sector interactions. Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.07,
+      "standard_error": 0.00127,
+      "sample_size": 16661,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.067,
+      "standard_error": 0.001325,
+      "sample_size": 16661,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Public sector workers only. Based on a model with private sector interactions. Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": 16661,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Private sector workers only. Coefficient calculated as the sum of 'Years of schooling' (0.067) and 'Private*Years of schooling' (0.009). Based on a model with private sector interactions. Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.078,
+      "standard_error": 0.00124,
+      "sample_size": 16042,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.075,
+      "standard_error": 0.001314,
+      "sample_size": 16042,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Public sector workers only. Based on a model with private sector interactions. Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": 16042,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Private sector workers only. Coefficient calculated as the sum of 'Years of schooling' (0.075) and 'Private*Years of schooling' (0.008). Based on a model with private sector interactions. Estimated using Labor Force Survey (LFS) data. LFS covers workers employed in both the public and private sectors. The sample consists of full-time workers aged 18-65 with non-zero earnings. Absolute values of t statistics are shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    }
+  ]
+}

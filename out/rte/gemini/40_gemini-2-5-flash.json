@@ -1,0 +1,164 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 43564,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Early career—between fifteen and thirty-five years old",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": 65925,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Mid-career—over thirty-five and up to fifty",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": 39453,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Late career—older than fifty",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 47209,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Early career—between fifteen and thirty-five years old",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 64293,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Mid-career—over thirty-five and up to fifty",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 46973,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Late career—older than fifty",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Mid-career employees with tertiary education, specification with human capital factors only",
+      "data_source": "Table 7, 'Human capital factors' column",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Mid-career employees with tertiary education, specification with human capital and gender factors",
+      "data_source": "Table 7, 'Gender' column",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Mid-career employees with tertiary education, specification with human capital, gender, and trade union factors",
+      "data_source": "Table 7, 'Job characteristics: trade unions' column",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Mid-career employees with tertiary education, specification with human capital, gender, and all job characteristics factors",
+      "data_source": "Table 7, 'Job characteristics factors' column",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

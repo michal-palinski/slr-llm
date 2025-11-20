@@ -1,0 +1,1666 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.024,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1989,
+      "coefficient": 0.044,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 0.077,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1989,
+      "coefficient": 0.028,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1996,
+      "coefficient": 0.062,
+      "standard_error": 0.007,
+      "sample": "total",
+      "sample_size": null,
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.031,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient applies to the period 1991-1994.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.067,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1996,
+      "coefficient": 0.12,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.027,
+      "standard_error": 0.004,
+      "sample_size": 7700,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": 8551,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "sample_size": 384,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimate for State ownership.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "sample_size": 504,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimate for Privatized ownership.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "sample_size": 604,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimate for DeNovo ownership.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.022,
+      "standard_error": 0.007,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model, representing return in 1991 for all ownership types in Transition.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model, representing return in 1991 for State ownership.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.027,
+      "standard_error": 0.012,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model, representing return in 1991 for Privatized ownership.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": 0.012,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model, representing return in 1991 for DeNovo ownership.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.083,
+      "standard_error": 0.051,
+      "sample_size": 1955,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.073,
+      "standard_error": 0.037,
+      "sample_size": 1955,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.137,
+      "standard_error": 0.035,
+      "sample_size": 1955,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.135,
+      "standard_error": 0.034,
+      "sample_size": 1955,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.283,
+      "standard_error": 0.065,
+      "sample_size": 1955,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.129,
+      "standard_error": 0.054,
+      "sample_size": 1627,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.294,
+      "standard_error": 0.048,
+      "sample_size": 1627,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.343,
+      "standard_error": 0.047,
+      "sample_size": 1627,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.476,
+      "standard_error": 0.044,
+      "sample_size": 1627,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.673,
+      "standard_error": 0.115,
+      "sample_size": 1627,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.121,
+      "standard_error": 0.065,
+      "sample_size": 794,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.192,
+      "standard_error": 0.055,
+      "sample_size": 794,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.323,
+      "standard_error": 0.06,
+      "sample_size": 794,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.37,
+      "standard_error": 0.059,
+      "sample_size": 794,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.47,
+      "standard_error": 0.147,
+      "sample_size": 794,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.059,
+      "sample_size": 504,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.156,
+      "standard_error": 0.057,
+      "sample_size": 504,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.249,
+      "standard_error": 0.061,
+      "sample_size": 504,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.266,
+      "standard_error": 0.062,
+      "sample_size": 504,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.599,
+      "standard_error": 0.075,
+      "sample_size": 504,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.137,
+      "standard_error": 0.101,
+      "sample_size": 604,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.063,
+      "sample_size": 604,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.342,
+      "standard_error": 0.089,
+      "sample_size": 604,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.589,
+      "standard_error": 0.133,
+      "sample_size": 604,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.813,
+      "standard_error": 0.113,
+      "sample_size": 604,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.057,
+      "standard_error": 0.0101,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Communism period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.069,
+      "standard_error": 0.0099,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Communism period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.056,
+      "standard_error": 0.008,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Communism period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.058,
+      "standard_error": 0.011,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Communism period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.179,
+      "standard_error": 0.007,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Communism period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.1,
+      "standard_error": 0.078,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.098,
+      "standard_error": 0.069,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.091,
+      "standard_error": 0.076,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.094,
+      "standard_error": 0.094,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.268,
+      "standard_error": 0.025,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, All sample.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.167,
+      "standard_error": 0.151,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, State ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.093,
+      "standard_error": 0.095,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, State ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.099,
+      "standard_error": 0.063,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, State ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.292,
+      "standard_error": 0.099,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, State ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.33,
+      "standard_error": 0.041,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, State ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.153,
+      "standard_error": 0.156,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, Privatized ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.118,
+      "standard_error": 0.118,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, Privatized ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.042,
+      "standard_error": 0.022,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, Privatized ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.059,
+      "standard_error": 0.056,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, Privatized ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.405,
+      "standard_error": 0.026,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, Privatized ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.164,
+      "standard_error": 0.062,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, DeNovo ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.087,
+      "standard_error": 0.08,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, DeNovo ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprentice (3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.032,
+      "standard_error": 0.032,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, DeNovo ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.013,
+      "standard_error": 0.053,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, DeNovo ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.316,
+      "standard_error": 0.025,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Base coefficient for time-varying model for Transition period, DeNovo ownership.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.006,
+      "standard_error": 0.007,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.052,
+      "standard_error": 0.054,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (1-2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.06,
+      "standard_error": 0.043,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (3-4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.1,
+      "standard_error": 0.052,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.108,
+      "standard_error": 0.088,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.229,
+      "standard_error": 0.078,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.02,
+      "standard_error": 0.009,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.061,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (1-2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": 0.055,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (3-4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.209,
+      "standard_error": 0.062,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.271,
+      "standard_error": 0.112,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.367,
+      "standard_error": 0.093,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.042,
+      "standard_error": 0.016,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.057,
+      "standard_error": 0.119,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (1-2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.001,
+      "standard_error": 0.106,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (3-4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.176,
+      "standard_error": 0.113,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.247,
+      "standard_error": 0.137,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.144,
+      "standard_error": 0.155,
+      "sample_size": 784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For State ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.002,
+      "standard_error": 0.013,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.11,
+      "standard_error": 0.071,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (1-2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.15,
+      "standard_error": 0.067,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (3-4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.318,
+      "standard_error": 0.077,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.257,
+      "standard_error": 0.17,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.655,
+      "standard_error": 0.132,
+      "sample_size": 413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For Privatized ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.0,
+      "standard_error": 0.018,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.101,
+      "standard_error": 0.142,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (1-2 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.066,
+      "standard_error": 0.129,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Apprentices (3-4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.25,
+      "standard_error": 0.143,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.343,
+      "standard_error": 0.316,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Academic HS (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.601,
+      "standard_error": 0.199,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For DeNovo ownership, Transition period.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.033,
+      "standard_error": 0.004,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period, specification (1).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.032,
+      "standard_error": 0.004,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period, specification (2).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.02,
+      "standard_error": 0.008,
+      "sample_size": 1285,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Communism period, specification (2).",
+      "data_source": "Table 7",
+      "coef_variable_name": "An additional year of schooling above any degree"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.066,
+      "standard_error": 0.006,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period, specification (3).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period, specification (4).",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "sample_size": 2107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "For All sample, Transition period, specification (4).",
+      "data_source": "Table 7",
+      "coef_variable_name": "An additional year of schooling above any degree"
+    }
+  ]
+}

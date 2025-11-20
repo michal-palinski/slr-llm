@@ -1,0 +1,2037 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0834,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3378,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 1 (primary job, after taxes), log monthly wages; robust variance estimator used",
+      "data_source": "Table III",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3498,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 2 (includes secondary jobs and goods), log monthly wages; robust variance estimator used",
+      "data_source": "Table III",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0959,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3610,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 3 (total monthly income incl. wages, bonuses, profits, pensions), log monthly; robust variance estimator used",
+      "data_source": "Table III",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0621,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2649,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 1 (primary job, after taxes), log monthly wages; robust variance estimator used",
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0647,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2788,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 2 (includes secondary jobs and goods), log monthly wages; robust variance estimator used",
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0514,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3010,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 3 (total monthly income incl. wages, bonuses, profits, pensions), log monthly; robust variance estimator used",
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0663,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2006,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 1 (primary job, after taxes), log monthly wages; robust variance estimator used",
+      "data_source": "Table V",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0862,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2224,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 2 (includes secondary jobs and goods), log monthly wages; robust variance estimator used",
+      "data_source": "Table V",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0778,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2254,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 3 (total monthly income incl. wages, bonuses, profits, pensions), log monthly; robust variance estimator used",
+      "data_source": "Table V",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1186,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1473,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 1 (primary job, after taxes), log monthly wages; robust variance estimator used",
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1212,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1635,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 2 (includes secondary jobs and goods), log monthly wages; robust variance estimator used",
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1301,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1655,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wage definition: Wages 3 (total monthly income incl. wages, bonuses, profits, pensions), log monthly; robust variance estimator used",
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0412,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3021,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Heckman selection correction applied; inverse Mills ratio included in wage equation. Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0376,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2304,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Heckman selection correction applied; inverse Mills ratio included in wage equation. Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1087,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1671,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Heckman selection correction applied; inverse Mills ratio included in wage equation. Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2393,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0891,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 755,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0516,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1853,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0796,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 796,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0563,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1479,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0994,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 527,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1166,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1214,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1702,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 441,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector only; Wage definition: Wages 1 (primary job, after taxes).",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0068,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0199,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0309,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0825,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1017,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0866,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0509,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0608,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0587,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0667,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1378,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1496,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1754,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0916,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0951,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0737,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 1",
+      "data_source": "Table X",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0695,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 2",
+      "data_source": "Table X",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0602,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 3",
+      "data_source": "Table X",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0041,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0066,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0099,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0121,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2)*: PTU (within-firm apprenticeships); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0041,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2)*: PTU (within-firm apprenticeships); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2)*: PTU (within-firm apprenticeships); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0466,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0442,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0711,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0293,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3)*: TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0315,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3)*: TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0335,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3)*: TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.151,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1529,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0896,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.078,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4)*: UNI (university); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0801,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4)*: UNI (university); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0559,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4)*: UNI (university); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1073,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 1",
+      "data_source": "Table XI",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 2",
+      "data_source": "Table XI",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.2539,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 3",
+      "data_source": "Table XI",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0003,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.001,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0008,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0046,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0338,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0659,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0881,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1024,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0258,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0417,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0681,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0458,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1286,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1438,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1027,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0765,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0984,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0926,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1539,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 1",
+      "data_source": "Table XII",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 2",
+      "data_source": "Table XII",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1365,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 3",
+      "data_source": "Table XII",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0113,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0075,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0067,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L1): TRAIN (professional courses); per-year return relative to compulsory base under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TRAIN"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0525,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0217,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0255,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L2): PTU (within-firm apprenticeships); augmented return between education levels under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "PTU"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1744,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1825,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); augmented return between education levels under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.078,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0764,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0785,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L3): TECH (technical/medical schools); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "TECH"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1297,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1333,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1249,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); augmented return between education levels under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0986,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0991,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.097,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "compulsory (elementary) education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L4): UNI (university); per-year return for direct choice after compulsory under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "UNI"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1452,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 1",
+      "data_source": "Table XIII",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.134,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 2",
+      "data_source": "Table XIII",
+      "coef_variable_name": "POST"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1252,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "R(L5): POST (post-graduate); augmented return between education levels under Wages 3",
+      "data_source": "Table XIII",
+      "coef_variable_name": "POST"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 25456,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mincerian earnings function; t-statistic = 40.15",
+      "data_source": "Table 6, Column 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6513,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Household Budget Survey data; t-statistic = 30.78",
+      "data_source": "Table 6, Column 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14975,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Labour Force Survey data; t-statistic = 58.72",
+      "data_source": "Table 6, Column 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14975,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Labour Force Survey data with private sector interactions; t-statistic = 58.94",
+      "data_source": "Table 6, Column 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15954,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Labour Force Survey data; t-statistic = 57.35",
+      "data_source": "Table 6, Column 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15954,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Labour Force Survey data with private sector interactions; t-statistic = 57.00",
+      "data_source": "Table 6, Column 6",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14975,
+      "reference_category": "public sector",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector interaction term; t-statistic = 3.04; differential return to schooling in private sector",
+      "data_source": "Table 6, Column 4",
+      "coef_variable_name": "Private years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.007,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15954,
+      "reference_category": "public sector",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector interaction term; t-statistic = 4.09; differential return to schooling in private sector",
+      "data_source": "Table 6, Column 6",
+      "coef_variable_name": "Private years of schooling"
+    }
+  ]
+}

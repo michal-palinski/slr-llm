@@ -1,0 +1,270 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 65925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mid-career employees (age 35-49)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 64293,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mid-career employees (age 35-49)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 43564,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Early career employees (age 15-34)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 47209,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Early career employees (age 15-34)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 39453,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Late career employees (age 50+)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 46973,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Late career employees (age 50+)",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Mid-career male workers; derived from Table 6 showing 2% per year for men",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Mid-career male workers; derived from Table 6 showing 3% per year for men",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Mid-career female workers; derived from Table 6 showing 4% per year for women",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Mid-career female workers; derived from Table 6 showing 5% per year for women",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15637,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mid-career employees with tertiary education; human capital factors only",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15637,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mid-career employees with tertiary education; including gender",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15637,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mid-career employees with tertiary education; including trade unions",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15637,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mid-career employees with tertiary education; including all job characteristics",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

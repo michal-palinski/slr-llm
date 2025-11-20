@@ -1,0 +1,384 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.014,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return up to age 36 (short-term horizon; data through 2013).",
+      "data_source": "Table 5",
+      "coef_variable_name": "internal_rate_of_return"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return up to age 36 (short-term horizon; data through 2013).",
+      "data_source": "Table 5",
+      "coef_variable_name": "internal_rate_of_return"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0188,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Internal rate of return up to age 36 (short-term horizon; data through 2013).",
+      "data_source": "Table 5",
+      "coef_variable_name": "internal_rate_of_return"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0903,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return for entire professional career (projection beyond 2013).",
+      "data_source": "Table 6",
+      "coef_variable_name": "internal_rate_of_return"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return for entire professional career (projection beyond 2013).",
+      "data_source": "Table 6",
+      "coef_variable_name": "internal_rate_of_return"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0928,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Internal rate of return for entire professional career (projection beyond 2013).",
+      "data_source": "Table 6",
+      "coef_variable_name": "internal_rate_of_return"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": null,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2274,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 18619,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1553,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1001,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1293,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1045,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1987,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1006,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1367,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1103,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2006,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2189,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1103,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2007,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2571,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1106,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2008,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2506,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1430,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2009,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2105,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1405,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1623,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1145,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2154,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2505,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2568,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2505,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2956,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2214,
+      "reference_category": "secondary education level",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Heckman selection wage model; dependent variable: log net yearly income.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    }
+  ]
+}

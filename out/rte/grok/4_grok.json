@@ -1,0 +1,52 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": 0.001246,
+      "sample_size": 25456,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.07,
+      "standard_error": 0.002274,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.079,
+      "standard_error": 0.001346,
+      "sample_size": 14975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    }
+  ]
+}

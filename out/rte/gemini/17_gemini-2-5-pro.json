@@ -1,0 +1,804 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0373,
+      "standard_error": null,
+      "sample_size": 5663,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0526,
+      "standard_error": null,
+      "sample_size": 5663,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.098,
+      "standard_error": null,
+      "sample_size": 2843,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.124,
+      "standard_error": null,
+      "sample_size": 2843,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0573,
+      "standard_error": null,
+      "sample_size": 2333,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0926,
+      "standard_error": null,
+      "sample_size": 2333,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": 1921,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0834,
+      "standard_error": null,
+      "sample_size": 1921,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": 1736,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Data from Social Stratification Survey in Eastern Europe-1993 [SSS].",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.0695,
+      "standard_error": null,
+      "sample_size": 1288,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Data from Social Stratification Survey in Eastern Europe-1993 [SSS].",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.0998,
+      "standard_error": null,
+      "sample_size": 13963,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data from Polish Labour Force Surveys [PLFS].",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.0926,
+      "standard_error": null,
+      "sample_size": 23231,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.0944,
+      "standard_error": null,
+      "sample_size": 15615,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.0989,
+      "standard_error": null,
+      "sample_size": 15546,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.0962,
+      "standard_error": null,
+      "sample_size": 15788,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.1044,
+      "standard_error": null,
+      "sample_size": 3249,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro).",
+      "data_source": "Table 2",
+      "coef_variable_name": "High School"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.1415,
+      "standard_error": null,
+      "sample_size": 3249,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro).",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.0998,
+      "standard_error": null,
+      "sample_size": 3196,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro).",
+      "data_source": "Table 2",
+      "coef_variable_name": "High School"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.1655,
+      "standard_error": null,
+      "sample_size": 3196,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro).",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.0129,
+      "standard_error": null,
+      "sample_size": 2111,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.0535,
+      "standard_error": null,
+      "sample_size": 3016,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.0276,
+      "standard_error": null,
+      "sample_size": 1023,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 0.0488,
+      "standard_error": null,
+      "sample_size": 1857,
+      "sample": "total",
+      "estimation_method": "OLS (basic Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0296,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0411,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.0714,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.0926,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0344,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0554,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0276,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0611,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.0478,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. Data from Social Stratification Survey (SSS). Note: The reference category was primary schooling (8 years or less). It is assumed that a university qualification takes, on average, 5 years to complete. The estimated university coefficients, after exponentiation, are divided by 9 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.0296,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. Data from Hungarian Household Panel Survey (HHPS). Note: The reference category was primary schooling (8 years or less). The high school category corresponds to 12 years of schooling. Thus, the relevant high school coefficients, after exponentiation, are divided by 4 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. Data from Hungarian Household Panel Survey (HHPS). Note: The reference category was primary schooling (8 years or less). It is assumed that a university qualification takes, on average, 5 years to complete. The estimated university coefficients, after exponentiation, are divided by 9 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 0.0611,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. Data from Hungarian Household Panel Survey (HHPS). Note: The reference category was primary schooling (8 years or less). The high school category corresponds to 12 years of schooling. Thus, the relevant high school coefficients, after exponentiation, are divided by 4 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 0.0667,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. Data from Hungarian Household Panel Survey (HHPS). Note: The reference category was primary schooling (8 years or less). It is assumed that a university qualification takes, on average, 5 years to complete. The estimated university coefficients, after exponentiation, are divided by 9 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.0825,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries. Data from Social Stratification Survey (SSS).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.0807,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries, hours, ownership, unemployed, disability. Data from Polish Labour Force Survey (PLFS).",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.0742,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.0732,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.0751,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.0742,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro). Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.098,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro). Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.0516,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro). Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.0989,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Data is for the Federal Republic of Yugoslavia (Serbia and Montenegro). Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.0149,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.0373,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.0227,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 0.0411,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (augmented Mincerian)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Controls in addition to age and education variables: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    }
+  ]
+}

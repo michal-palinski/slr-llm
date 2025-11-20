@@ -1,0 +1,151 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2956,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5146,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Tertiary education wage premium. Heckman selection model with correction for non-random selection into employment. Pooled estimate across years 2001-2013.",
+      "data_source": "Table A2, column (14)",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "internal rate of return",
+      "coefficient": 0.0128,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return to tertiary education for men up to age 36 (short-term horizon). Net present value is negative at -6,469.24 USD.",
+      "data_source": "Table 5",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "internal rate of return",
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return to tertiary education for women up to age 36 (short-term horizon). Net present value is positive at 3,901.03 USD.",
+      "data_source": "Table 5",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "internal rate of return",
+      "coefficient": 0.0188,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Internal rate of return to tertiary education for total population up to age 36 (short-term horizon). Net present value is negative at -4,249.73 USD.",
+      "data_source": "Table 5",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "internal rate of return",
+      "coefficient": 0.0903,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return to tertiary education for men over entire professional career (long-term horizon). Net present value is 95,306.07 USD.",
+      "data_source": "Table 6",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "internal rate of return",
+      "coefficient": 0.1028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return to tertiary education for women over entire professional career (long-term horizon). Net present value is 96,386.85 USD.",
+      "data_source": "Table 6",
+      "coef_variable_name": "IRR"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "NPV"
+      ],
+      "year": 2013,
+      "estimation_type": "internal rate of return",
+      "coefficient": 0.0928,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "yearly"
+      },
+      "sample": "total",
+      "comment": "Internal rate of return to tertiary education for total population over entire professional career (long-term horizon). Net present value is 91,125.53 USD.",
+      "data_source": "Table 6",
+      "coef_variable_name": "IRR"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "estimates": [
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.213,
+      "standard_error": 0.03179,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -6.7. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.12,
+      "standard_error": 0.02727,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -4.4. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.191,
+      "standard_error": 0.02984,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 6.4. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.226,
+      "standard_error": 0.02935,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -7.7. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.166,
+      "standard_error": 0.02184,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -7.6. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.137,
+      "standard_error": 0.03425,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 4.0. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.181,
+      "standard_error": 0.03121,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -5.8. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.089,
+      "standard_error": 0.02618,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -3.4. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.111,
+      "standard_error": 0.03265,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 3.4. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.126,
+      "standard_error": 0.03073,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -4.1. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.092,
+      "standard_error": 0.02359,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -3.9. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.065,
+      "standard_error": 0.03824,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 1.7. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.126,
+      "standard_error": 0.03938,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -3.2. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.091,
+      "standard_error": 0.026,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -3.5. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.178,
+      "standard_error": 0.02438,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 7.3. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.242,
+      "standard_error": 0.03612,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -6.7. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.172,
+      "standard_error": 0.02123,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -8.1. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.095,
+      "standard_error": 0.025,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 3.8. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.09,
+      "standard_error": 0.03913,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -2.3. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.064,
+      "standard_error": 0.02667,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -2.4. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.125,
+      "standard_error": 0.02551,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 4.9. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.175,
+      "standard_error": 0.03804,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -4.6. Variable definition: low = 1 if years of schooling less than 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Low"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.109,
+      "standard_error": 0.02422,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -4.5. Variable definition: elementary = 1 if years of schooling equal to 8.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.069,
+      "standard_error": 0.02556,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 2.7. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": -0.26,
+      "standard_error": 0.05652,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -4.6. Variable is listed as 'Elementary' in Table 3 but footnote clarifies for 1993 it covers 'less or equal to 8' years of schooling.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.283,
+      "standard_error": 0.04639,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 6.1. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": -0.144,
+      "standard_error": 0.048,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -3.0. Variable is listed as 'Elementary' in Table 3 but footnote clarifies for 1993 it covers 'less or equal to 8' years of schooling.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.207,
+      "standard_error": 0.046,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification does not include occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 4.5. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": -0.225,
+      "standard_error": 0.05625,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: -4.0. Variable is listed as 'Elementary' in Table 3 but footnote clarifies for 1993 it covers 'less or equal to 8' years of schooling.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.21,
+      "standard_error": 0.05385,
+      "sample_size": 764,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 3.9. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.002,
+      "standard_error": null,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 0.0. Variable is listed as 'Elementary' in Table 3 but footnote clarifies for 1993 it covers 'less or equal to 8' years of schooling.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.153,
+      "standard_error": 0.05276,
+      "sample_size": 764,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). t-value: 2.9. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.134,
+      "standard_error": 0.02233,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). The 'Elementary or less' category combines 'low' (<8 years) and 'elementary' (8 years) schooling. t-value: -6.0.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.111,
+      "standard_error": 0.03265,
+      "sample_size": 1169,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. This regression uses a merged 'Elementary or less' category. Base category is middle education (>8 and <=12 years). t-value: 3.4. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": -0.104,
+      "standard_error": 0.02213,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). The 'Elementary or less' category combines 'low' (<8 years) and 'elementary' (8 years) schooling. t-value: -4.7.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1978,
+      "coefficient": 0.064,
+      "standard_error": 0.03765,
+      "sample_size": 1169,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. This regression uses a merged 'Elementary or less' category. Base category is middle education (>8 and <=12 years). t-value: 1.7. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.078,
+      "standard_error": 0.02438,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). The 'Elementary or less' category combines 'low' (<8 years) and 'elementary' (8 years) schooling. t-value: -3.2.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.124,
+      "standard_error": 0.02531,
+      "sample_size": 1360,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. This regression uses a merged 'Elementary or less' category. Base category is middle education (>8 and <=12 years). t-value: 4.9. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": -0.118,
+      "standard_error": 0.02408,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. Base category is middle education (>8 and <=12 years). The 'Elementary or less' category combines 'low' (<8 years) and 'elementary' (8 years) schooling. t-value: -4.9.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary or less"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.068,
+      "standard_error": 0.02615,
+      "sample_size": 1360,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable: Log household income. Specification includes occupation and industry dummies. This regression uses a merged 'Elementary or less' category. Base category is middle education (>8 and <=12 years). t-value: 2.6. Variable definition: high = 1 if years of schooling greater than 12.",
+      "data_source": "Table 4",
+      "coef_variable_name": "High"
+    }
+  ]
+}

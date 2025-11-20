@@ -1,0 +1,498 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1985,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 4111,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3776,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3497,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3332,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.093,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3169,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3341,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 4191,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3528,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2946,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2812,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2925,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3289,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is log of monthly contractual wages after taxes at the primary job. Robust standard errors. The sample weights are applied. Constant term is estimated but not reported.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3413,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. Sample weights are applied. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3275,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. Sample weights are applied. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.094,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3139,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. Sample weights are applied. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3284,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. Sample weights are applied. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2932,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2802,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2916,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3278,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented Mincerian earnings function with tenure and firm characteristics. Robust standard errors. The sample is restricted to ages 15 to 59. The omitted categories are 1–10 for employer size and state for ownership. The intercept and two dummy variables for missing employer size and missing ownership are included but their coefficients are not reported.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 3764,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Family background together with age and age squared used as instruments for years of education and labor market experience. Robust standard errors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 3193,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Family background together with age and age squared used as instruments for years of education and labor market experience. Robust standard errors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 2722,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Family background together with age and age squared used as instruments for years of education and labor market experience. Robust standard errors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.103,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 2604,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Family background together with age and age squared used as instruments for years of education and labor market experience. Robust standard errors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.112,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 2731,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Family background together with age and age squared used as instruments for years of education and labor market experience. Robust standard errors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "IV",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.12,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 3058,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Family background together with age and age squared used as instruments for years of education and labor market experience. Robust standard errors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    }
+  ]
+}

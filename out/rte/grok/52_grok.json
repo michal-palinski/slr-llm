@@ -1,0 +1,388 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.069,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.088,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.051,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.08,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.094,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "All coefficients significant on the level < 0.001",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1970,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1970,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1970,
+      "coefficient": 0.029,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.111,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.109,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.114,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.079,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.073,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "One year of school"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "privatized firms",
+      "data_source": "p.10 (Munich, Svejnar and Terrell, 1999)",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "de novo firms",
+      "data_source": "p.10 (Munich, Svejnar and Terrell, 1999)",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.056,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "state-owned enterprises",
+      "data_source": "p.10 (Munich, Svejnar and Terrell, 1999)",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "de novo firms",
+      "data_source": "p.10 (Munich, Svejnar and Terrell, 1999)",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "privatized firms",
+      "data_source": "p.10 (Munich, Svejnar and Terrell, 1999)",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "state-owned enterprises",
+      "data_source": "p.10 (Munich, Svejnar and Terrell, 1999)",
+      "coef_variable_name": "years of education"
+    }
+  ]
+}

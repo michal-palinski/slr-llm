@@ -1,0 +1,20 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "sample_size": 895,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. The regression controls for literacy skills, gender, and a quadratic polynomial of experience. The dependent variable is log monthly earnings. The sample consists of full-time salaried workers and self-employed. ***p<.01.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    }
+  ]
+}

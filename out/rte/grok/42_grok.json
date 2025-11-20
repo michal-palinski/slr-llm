@@ -1,0 +1,180 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.026,
+      "standard_error": 0.003,
+      "sample_size": 1955,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.027,
+      "standard_error": 0.005,
+      "sample_size": 1951,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.004,
+      "sample_size": 1639,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": 1627,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "sample_size": 384,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State-owned enterprises and public administration",
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "sample_size": 504,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Privatized state-owned enterprises",
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "sample_size": 604,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Private de novo firms",
+      "data_source": "Appendix Table A3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.022,
+      "standard_error": 0.007,
+      "sample_size": 2107,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix Table A6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "sample_size": 483,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State-owned enterprises and public administration",
+      "data_source": "Appendix Table A6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.027,
+      "standard_error": 0.012,
+      "sample_size": 1045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Privatized state-owned enterprises",
+      "data_source": "Appendix Table A6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": 0.012,
+      "sample_size": 579,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Private de novo firms",
+      "data_source": "Appendix Table A6",
+      "coef_variable_name": "Education"
+    }
+  ]
+}

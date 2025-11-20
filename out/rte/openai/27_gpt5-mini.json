@@ -1,0 +1,954 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses. Basic specification includes: potential experience (linear and squared), dummies for male.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.032,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.017,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.098,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.098,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses. Estimates for 2007 and for Ukraine are by the authors (Ukraine 2008 in table).",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Basic Balanced. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses. (Ukraine 2008 in table.)",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Specification: Richer. Note: Coefficients of the years of schooling variable in earning regressions. Robust standard errors in parentheses. (Ukraine 2008 in table.)",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.055,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3558,
+      "reference_category": "no secondary degree",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (1). Dependent variable is the log of the monthly wage. Columns (1) and (3) give results for the full sample. Robust standard errors are reported (table shows t-statistics in parentheses).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary Degree"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.026,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3558,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (1). Years of vocational education. Dependent variable is the log of the monthly wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3558,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (1). Years of professional education. Dependent variable is the log of the monthly wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3558,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (1). Years of academic education. Dependent variable is the log of the monthly wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.002,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3179,
+      "reference_category": "no secondary degree",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (3). Dependent variable is the log of the monthly wage. Columns (1) and (3) give results for the full sample. Robust standard errors are reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary Degree"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.014,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3179,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (3). Years of vocational education. Dependent variable is the log of the monthly wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3179,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (3). Years of professional education. Dependent variable is the log of the monthly wage. Robust standard errors reported (table shows t-statistics). Coefficient reported as -0.00 in table.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3179,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 3, column (3). Years of academic education. Dependent variable is the log of the monthly wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2332,
+      "reference_category": "no secondary degree",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (2). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary Degree"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.01,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2332,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (2). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.022,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2332,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (2). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2332,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (2). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.013,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2786,
+      "reference_category": "no secondary degree",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (4). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary Degree"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.001,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2786,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (4). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.013,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2786,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (4). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2786,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": null,
+      "comment": "Table 3, column (4). Restricted sample: people earning more than the minimum wage. Robust standard errors reported (table shows t-statistics).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1778,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 4. Adjusted years of education (2003 full sample). Dependent variable is the log of the monthly wage. Adjusted years means years based on the typical number of years it takes to reach a specific degree.",
+      "data_source": "Table 4",
+      "coef_variable_name": "adjusted_years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 745,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 4. Adjusted years of education (2003 men subsample). Dependent variable is the log of the monthly wage.",
+      "data_source": "Table 4",
+      "coef_variable_name": "adjusted_years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1033,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Adjusted years of education (2003 women subsample). Dependent variable is the log of the monthly wage.",
+      "data_source": "Table 4",
+      "coef_variable_name": "adjusted_years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1857,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 4. Adjusted years of education (2007 full sample). Dependent variable is the log of the monthly wage.",
+      "data_source": "Table 4",
+      "coef_variable_name": "adjusted_years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 795,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 4. Adjusted years of education (2007 men subsample). Dependent variable is the log of the monthly wage.",
+      "data_source": "Table 4",
+      "coef_variable_name": "adjusted_years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Adjusted years of education (2007 women subsample). Dependent variable is the log of the monthly wage.",
+      "data_source": "Table 4",
+      "coef_variable_name": "adjusted_years_of_education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.108,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agricultural sector (omitted category for sector premiums)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 5. Returns in the agricultural sector (2003). Dependent variable is the log of the monthly wage. Adjusted years of education are used. Omitted category for sector analysis is agricultural sector (here value is returns in agricultural sector).",
+      "data_source": "Table 5",
+      "coef_variable_name": "adjusted_years_of_education_agriculture"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agricultural sector (omitted category for sector premiums)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 5. Returns in the agricultural sector (2007). Dependent variable is the log of the monthly wage. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "adjusted_years_of_education_agriculture"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 7. Returns to Education if good match (2003). Dependent variable is the log of the monthly wage. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "returns_if_good_match"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Table 7. Returns to Education if good match (2007). Dependent variable is the log of the monthly wage. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "returns_if_good_match"
+    }
+  ]
+}

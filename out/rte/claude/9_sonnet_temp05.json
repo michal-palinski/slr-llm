@@ -1,0 +1,232 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.124,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 1066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Baseline model with numeracy skills, experience, and gender. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 2",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": 1065,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with numeracy skills and years of schooling. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1065,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Years of schooling coefficient in model with numeracy skills. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_schooling"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.179,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 1767,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Baseline model with numeracy skills, experience, and gender. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 2",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.116,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 1767,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with numeracy skills and years of schooling. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1767,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Years of schooling coefficient in model with numeracy skills. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.191,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": 816,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Baseline model with numeracy skills, experience, and gender. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 2",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 816,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with numeracy skills and years of schooling. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 816,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Years of schooling coefficient in model with numeracy skills. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.179,
+      "standard_error": 0.019,
+      "standard_deviation": null,
+      "n_obs": 1198,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Baseline model with numeracy skills, experience, and gender. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 2",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 1198,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with numeracy skills and years of schooling. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "numeracy"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1198,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Years of schooling coefficient in model with numeracy skills. Sample: full-time employees aged 35-54.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_schooling"
+    }
+  ]
+}

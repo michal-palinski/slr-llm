@@ -1,0 +1,2104 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 14.40",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 16.26",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 22.60",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 17.34",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 13.21",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 17.10",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 17.56",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 18.20",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 16.70; includes industry and regional controls",
+      "data_source": "Table 4a",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 14.37; includes industry and regional controls",
+      "data_source": "Table 4a",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 23.73; includes industry and regional controls",
+      "data_source": "Table 4a",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 14.68; includes industry and regional controls",
+      "data_source": "Table 4a",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 13.09; includes industry and regional controls",
+      "data_source": "Table 4b",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1759,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "T-statistic: 16.13; includes industry and regional controls",
+      "data_source": "Table 4b",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 17.34; includes industry and regional controls",
+      "data_source": "Table 4b",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "T-statistic: 15.96; includes industry and regional controls",
+      "data_source": "Table 4b",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational education; T-statistic: 6.81; per-year return: 0.042",
+      "data_source": "Table 5a",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational education; T-statistic: 2.86; per-year return: 0.049",
+      "data_source": "Table 5a",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; T-statistic: 4.98; per-year return: 0.029",
+      "data_source": "Table 5a",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.056,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; T-statistic: 2.16; per-year return: 0.028",
+      "data_source": "Table 5a",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Incomplete education; T-statistic: 5.74; per-year return: 0.034",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.051,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Incomplete education; T-statistic: 0.92; per-year return: 0.017",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; T-statistic: 7.24; per-year return: 0.035",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.096,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; T-statistic: 2.24; per-year return: 0.032",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Technical education; T-statistic: 10.37; per-year return: 0.038",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Technical education; T-statistic: 5.99; per-year return: 0.057",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; T-statistic: 16.29; per-year return: 0.052",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; T-statistic: 9.87; per-year return: 0.067",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.12,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Academic education; T-statistic: 4.45; per-year return: 0.030",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Academic education; T-statistic: 2.95; per-year return: 0.050",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; T-statistic: 7.75; per-year return: 0.040",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; T-statistic: 6.33; per-year return: 0.069",
+      "data_source": "Table 5a",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete Tertiary education; T-statistic: 6.68; per-year return: 0.033",
+      "data_source": "Table 5a",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.29,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete Tertiary education; T-statistic: 5.26; per-year return: 0.042",
+      "data_source": "Table 5a",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.36,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; T-statistic: 8.49; per-year return: 0.051",
+      "data_source": "Table 5a",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; T-statistic: 6.65; per-year return: 0.046",
+      "data_source": "Table 5a",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Tertiary education; T-statistic: 14.55; per-year return: 0.029",
+      "data_source": "Table 5a",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Tertiary education; T-statistic: 11.26; per-year return: 0.053",
+      "data_source": "Table 5a",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; T-statistic: 20.85; per-year return: 0.047",
+      "data_source": "Table 5a",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; T-statistic: 12.19; per-year return: 0.051",
+      "data_source": "Table 5a",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4278,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Post-Graduate education; T-statistic: 9.39; per-year return: 0.040",
+      "data_source": "Table 5a",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1862,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Post-Graduate education; T-statistic: 7.19; per-year return: 0.040",
+      "data_source": "Table 5a",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.56,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4144,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; T-statistic: 7.00; per-year return: 0.046",
+      "data_source": "Table 5a",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1753,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; T-statistic: 7.17; per-year return: 0.042",
+      "data_source": "Table 5a",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.027,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational education; T-statistic: 1.83; per-year return: 0.014",
+      "data_source": "Table 5b",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.058,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational education; T-statistic: 2.25; per-year return: 0.029",
+      "data_source": "Table 5b",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; T-statistic: 7.15; per-year return: 0.067",
+      "data_source": "Table 5b",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.098,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; T-statistic: 4.03; per-year return: 0.049",
+      "data_source": "Table 5b",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Incomplete education; T-statistic: 3.25; per-year return: 0.025",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Incomplete education; T-statistic: 2.49; per-year return: 0.036",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; T-statistic: 4.08; per-year return: 0.035",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; T-statistic: 4.22; per-year return: 0.062",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.091,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Technical education; T-statistic: 4.90; per-year return: 0.023",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Technical education; T-statistic: 6.56; per-year return: 0.049",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.22,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; T-statistic: 12.40; per-year return: 0.056",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.24,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; T-statistic: 9.57; per-year return: 0.059",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.01,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Academic education; T-statistic: 0.42; per-year return: 0.004",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Secondary Academic education; T-statistic: 4.49; per-year return: 0.058",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; T-statistic: 6.38; per-year return: 0.043",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; T-statistic: 6.70; per-year return: 0.063",
+      "data_source": "Table 5b",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete Tertiary education; T-statistic: 3.61; per-year return: 0.025",
+      "data_source": "Table 5b",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Incomplete Tertiary education; T-statistic: 6.21; per-year return: 0.038",
+      "data_source": "Table 5b",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.43,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; T-statistic: 5.93; per-year return: 0.061",
+      "data_source": "Table 5b",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.35,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; T-statistic: 7.96; per-year return: 0.051",
+      "data_source": "Table 5b",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Tertiary education; T-statistic: 10.72; per-year return: 0.028",
+      "data_source": "Table 5b",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Tertiary education; T-statistic: 12.32; per-year return: 0.047",
+      "data_source": "Table 5b",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.44,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; T-statistic: 16.37; per-year return: 0.049",
+      "data_source": "Table 5b",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; T-statistic: 14.09; per-year return: 0.056",
+      "data_source": "Table 5b",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.56,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2131,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Post-Graduate education; T-statistic: 10.72; per-year return: 0.047",
+      "data_source": "Table 5b",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.53,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1776,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Post-Graduate education; T-statistic: 8.92; per-year return: 0.044",
+      "data_source": "Table 5b",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1992,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; T-statistic: 4.94; per-year return: 0.041",
+      "data_source": "Table 5b",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.45,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; T-statistic: 8.40; per-year return: 0.038",
+      "data_source": "Table 5b",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; selection-corrected estimate; T-statistic: 2.36",
+      "data_source": "Table 6a",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; selection-corrected estimate; T-statistic: 2.87",
+      "data_source": "Table 6a",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; selection-corrected estimate; T-statistic: 5.17",
+      "data_source": "Table 6a",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.099,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; selection-corrected estimate; T-statistic: 2.33",
+      "data_source": "Table 6a",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; selection-corrected estimate; T-statistic: 12.24",
+      "data_source": "Table 6a",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; selection-corrected estimate; T-statistic: 9.90",
+      "data_source": "Table 6a",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.13,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; selection-corrected estimate; T-statistic: 6.06",
+      "data_source": "Table 6a",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; selection-corrected estimate; T-statistic: 6.46",
+      "data_source": "Table 6a",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.28,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; selection-corrected estimate; T-statistic: 6.68",
+      "data_source": "Table 6a",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; selection-corrected estimate; T-statistic: 6.75",
+      "data_source": "Table 6a",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.36,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; selection-corrected estimate; T-statistic: 17.39",
+      "data_source": "Table 6a",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.45,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; selection-corrected estimate; T-statistic: 11.84",
+      "data_source": "Table 6a",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.49,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6686,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; selection-corrected estimate; T-statistic: 6.02",
+      "data_source": "Table 6a",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3040,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; selection-corrected estimate; T-statistic: 6.90",
+      "data_source": "Table 6a",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; selection-corrected estimate; T-statistic: 5.37",
+      "data_source": "Table 6b",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.089,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education; selection-corrected estimate; T-statistic: 3.38",
+      "data_source": "Table 6b",
+      "coef_variable_name": "vocational_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; selection-corrected estimate; T-statistic: 2.96",
+      "data_source": "Table 6b",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.22,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Incomplete education; selection-corrected estimate; T-statistic: 4.65",
+      "data_source": "Table 6b",
+      "coef_variable_name": "secondary_incomplete_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; selection-corrected estimate; T-statistic: 9.20",
+      "data_source": "Table 6b",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Technical education; selection-corrected estimate; T-statistic: 7.91",
+      "data_source": "Table 6b",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; selection-corrected estimate; T-statistic: 5.56",
+      "data_source": "Table 6b",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Secondary Academic education; selection-corrected estimate; T-statistic: 6.71",
+      "data_source": "Table 6b",
+      "coef_variable_name": "secondary_academic_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.37,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; selection-corrected estimate; T-statistic: 5.15",
+      "data_source": "Table 6b",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.35,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Incomplete Tertiary education; selection-corrected estimate; T-statistic: 7.48",
+      "data_source": "Table 6b",
+      "coef_variable_name": "incomplete_tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.39,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; selection-corrected estimate; T-statistic: 13.36",
+      "data_source": "Table 6b",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Tertiary education; selection-corrected estimate; T-statistic: 11.84",
+      "data_source": "Table 6b",
+      "coef_variable_name": "tertiary_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.47,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3436,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; selection-corrected estimate; T-statistic: 4.55",
+      "data_source": "Table 6b",
+      "coef_variable_name": "post_graduate_education"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "ML"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2470,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Post-Graduate education; selection-corrected estimate; T-statistic: 7.22",
+      "data_source": "Table 6b",
+      "coef_variable_name": "post_graduate_education"
+    }
+  ]
+}

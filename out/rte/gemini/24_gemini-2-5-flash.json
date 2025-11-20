@@ -1,0 +1,2308 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.028,
+      "standard_error": 0.044,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.127,
+      "standard_error": 0.068,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.09,
+      "standard_error": 0.046,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.035,
+      "standard_error": 0.031,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.03,
+      "standard_error": 0.042,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.068,
+      "standard_error": 0.077,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.128,
+      "standard_error": 0.044,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.24,
+      "standard_error": 0.07,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.204,
+      "standard_error": 0.047,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.138,
+      "standard_error": 0.032,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.113,
+      "standard_error": 0.046,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.131,
+      "standard_error": 0.079,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.201,
+      "standard_error": 0.045,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.303,
+      "standard_error": 0.07,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.244,
+      "standard_error": 0.049,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.219,
+      "standard_error": 0.031,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.196,
+      "standard_error": 0.046,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.211,
+      "standard_error": 0.077,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.32,
+      "standard_error": 0.046,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.442,
+      "standard_error": 0.077,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.378,
+      "standard_error": 0.049,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.33,
+      "standard_error": 0.036,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.292,
+      "standard_error": 0.053,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.331,
+      "standard_error": 0.084,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.405,
+      "standard_error": 0.05,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.509,
+      "standard_error": 0.079,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.457,
+      "standard_error": 0.059,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.41,
+      "standard_error": 0.042,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.396,
+      "standard_error": 0.06,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.462,
+      "standard_error": 0.093,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.667,
+      "standard_error": 0.066,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.741,
+      "standard_error": 0.08,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.647,
+      "standard_error": 0.066,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.637,
+      "standard_error": 0.06,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.692,
+      "standard_error": 0.082,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.748,
+      "standard_error": 0.116,
+      "sample_size": 4140,
+      "sample": "women only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.069,
+      "standard_error": 0.06,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.127,
+      "standard_error": 0.085,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.111,
+      "standard_error": 0.047,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.1,
+      "standard_error": 0.044,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.06,
+      "standard_error": 0.057,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.102,
+      "standard_error": 0.119,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.16,
+      "standard_error": 0.06,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.243,
+      "standard_error": 0.086,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.232,
+      "standard_error": 0.044,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.192,
+      "standard_error": 0.044,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.131,
+      "standard_error": 0.056,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.154,
+      "standard_error": 0.123,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.233,
+      "standard_error": 0.06,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.305,
+      "standard_error": 0.083,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.272,
+      "standard_error": 0.05,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.264,
+      "standard_error": 0.049,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.222,
+      "standard_error": 0.059,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.231,
+      "standard_error": 0.124,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.368,
+      "standard_error": 0.064,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.392,
+      "standard_error": 0.089,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.399,
+      "standard_error": 0.051,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.39,
+      "standard_error": 0.055,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.34,
+      "standard_error": 0.07,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.434,
+      "standard_error": 0.132,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.447,
+      "standard_error": 0.069,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.538,
+      "standard_error": 0.099,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.494,
+      "standard_error": 0.06,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.436,
+      "standard_error": 0.071,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.442,
+      "standard_error": 0.076,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.515,
+      "standard_error": 0.156,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.695,
+      "standard_error": 0.093,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.713,
+      "standard_error": 0.116,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.664,
+      "standard_error": 0.079,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.597,
+      "standard_error": 0.124,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.711,
+      "standard_error": 0.107,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.933,
+      "standard_error": 0.264,
+      "sample_size": 5062,
+      "sample": "men only",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. * significant at 10%, ** significant at 5%, *** significant at 1%.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.056,
+      "standard_error": 0.024,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.036,
+      "standard_error": 0.033,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.074,
+      "standard_error": 0.027,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.082,
+      "standard_error": 0.027,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.09,
+      "standard_error": 0.025,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.041,
+      "standard_error": 0.061,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.134,
+      "standard_error": 0.025,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.106,
+      "standard_error": 0.032,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.144,
+      "standard_error": 0.029,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.152,
+      "standard_error": 0.029,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.174,
+      "standard_error": 0.027,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.128,
+      "standard_error": 0.06,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.212,
+      "standard_error": 0.025,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.181,
+      "standard_error": 0.033,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.224,
+      "standard_error": 0.027,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.246,
+      "standard_error": 0.03,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.262,
+      "standard_error": 0.026,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.227,
+      "standard_error": 0.06,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.333,
+      "standard_error": 0.028,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.392,
+      "standard_error": 0.044,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.37,
+      "standard_error": 0.03,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.33,
+      "standard_error": 0.033,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.327,
+      "standard_error": 0.032,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.313,
+      "standard_error": 0.068,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.429,
+      "standard_error": 0.032,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.402,
+      "standard_error": 0.053,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.431,
+      "standard_error": 0.035,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.46,
+      "standard_error": 0.04,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.439,
+      "standard_error": 0.044,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.451,
+      "standard_error": 0.076,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.568,
+      "standard_error": 0.051,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.555,
+      "standard_error": 0.054,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.545,
+      "standard_error": 0.043,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.528,
+      "standard_error": 0.048,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.533,
+      "standard_error": 0.06,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 1998,
+      "coefficient": 0.665,
+      "standard_error": 0.141,
+      "sample_size": 10066,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A1",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.028,
+      "standard_error": 0.044,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.127,
+      "standard_error": 0.068,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.09,
+      "standard_error": 0.046,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.035,
+      "standard_error": 0.031,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.03,
+      "standard_error": 0.042,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.068,
+      "standard_error": 0.077,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Primary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.128,
+      "standard_error": 0.044,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.24,
+      "standard_error": 0.07,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.204,
+      "standard_error": 0.047,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.138,
+      "standard_error": 0.032,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.113,
+      "standard_error": 0.046,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.131,
+      "standard_error": 0.079,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Vocational Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.201,
+      "standard_error": 0.045,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.303,
+      "standard_error": 0.07,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.244,
+      "standard_error": 0.049,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.219,
+      "standard_error": 0.031,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.196,
+      "standard_error": 0.046,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.211,
+      "standard_error": 0.077,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "General Secondary (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.32,
+      "standard_error": 0.046,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.442,
+      "standard_error": 0.077,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.378,
+      "standard_error": 0.049,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.33,
+      "standard_error": 0.036,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.292,
+      "standard_error": 0.053,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.331,
+      "standard_error": 0.084,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "2-year College (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.405,
+      "standard_error": 0.05,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.509,
+      "standard_error": 0.079,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.457,
+      "standard_error": 0.059,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.41,
+      "standard_error": 0.042,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.396,
+      "standard_error": 0.06,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.462,
+      "standard_error": 0.093,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "University Graduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.667,
+      "standard_error": 0.066,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.741,
+      "standard_error": 0.08,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "10th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.647,
+      "standard_error": 0.066,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "25th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.637,
+      "standard_error": 0.06,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "50th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.692,
+      "standard_error": 0.082,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "75th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    },
+    {
+      "country": "Croatia",
+      "year": 2005,
+      "coefficient": 0.748,
+      "standard_error": 0.116,
+      "sample_size": 9202,
+      "sample": "total",
+      "estimation_method": "90th quantile",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Pooled regression with gender dummy. Controls: firm size, occupation, sector, urban/rural residence, non-regular working hours, immigrant status. Standard errors in parentheses. Bold letters significant at 1%, italics significant at 5%.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Postgraduate (vs. Unfinished Primary)"
+    }
+  ]
+}

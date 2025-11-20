@@ -1,0 +1,289 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.103,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Log monthly wages from all jobs, including nonmonetary earnings",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    }
+  ]
+}

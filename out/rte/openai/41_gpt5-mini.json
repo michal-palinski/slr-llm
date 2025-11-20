@@ -1,0 +1,2189 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel A. Standard errors in parentheses. Coefficients estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies for Prague and industry. 1989 and 1996 regressions include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel A. Standard errors in parentheses. Coefficients estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies for Prague and industry. 1989 and 1996 regressions include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel A. Standard errors in parentheses. Coefficients estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies for Prague and industry. 1989 and 1996 regressions include dummies for inclusion of child allowances or taxes in wages. 2002 earnings reported net of taxes and transfers.",
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Base is junior high school. Standard errors in parentheses. Separate regressions for levels. Controls: experience, experience^2, Prague, industry. 1989 and 1996 include dummies for taxes/child allowances in wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.156,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Base is junior high school. Standard errors in parentheses. Separate regressions for levels. Controls: experience, experience^2, Prague, industry. 1989 and 1996 include dummies for taxes/child allowances in wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.124,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Base is junior high school. Standard errors in parentheses. Separate regressions for levels. Controls: experience, experience^2, Prague, industry. 2002 earnings reported net of taxes and transfers.",
+      "data_source": "Table 1",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.197,
+      "standard_error": 0.029,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Vocational high school (4 years). Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1.",
+      "data_source": "Table 1",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.384,
+      "standard_error": 0.028,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Vocational high school (4 years). Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1.",
+      "data_source": "Table 1",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.315,
+      "standard_error": 0.03,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Vocational high school (4 years). Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 1",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.103,
+      "standard_error": 0.042,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Academic high school (4 years). Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1.",
+      "data_source": "Table 1",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.368,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Academic high school (4 years). Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1.",
+      "data_source": "Table 1",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.359,
+      "standard_error": 0.037,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. Academic high school (4 years). Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 1",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.365,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. University. Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1.",
+      "data_source": "Table 1",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.645,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. University. Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1.",
+      "data_source": "Table 1",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.61,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 1 Panel B. University. Base is junior high school. Standard errors in parentheses. Controls as in note to Table 1. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 1",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Year of education by ownership type (1996). Estimates based on separate regressions for years vs. levels and for each ownership type. All regressions include controls in Eq. (1) and note (iii) of Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Year of education by ownership type (1996). Estimates based on separate regressions for years vs. levels and for each ownership type. All regressions include controls in Eq. (1) and note (iii) of Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Year of education by ownership type (1996). Estimates based on separate regressions for years vs. levels and for each ownership type. All regressions include controls in Eq. (1) and note (iii) of Table 1.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Year of education by ownership type (2002). Estimates based on separate regressions for years vs. levels and for each ownership type. All regressions include controls in Eq. (1) and note (iii) of Table 1. 2002 earnings reported net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Year of education by ownership type (2002). Estimates based on separate regressions for years vs. levels and for each ownership type. All regressions include controls in Eq. (1) and note (iii) of Table 1. 2002 earnings reported net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Year of education by ownership type (2002). Estimates based on separate regressions for years vs. levels and for each ownership type. All regressions include controls in Eq. (1) and note (iii) of Table 1. 2002 earnings reported net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.196,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Apprentices (1996) by ownership type. Base is junior high school. Separate regressions for each ownership type. Controls as in Eq. (1).",
+      "data_source": "Table 2",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.08,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Apprentices (1996) by ownership type. Base is junior high school. Separate regressions for each ownership type. Controls as in Eq. (1).",
+      "data_source": "Table 2",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.204,
+      "standard_error": 0.047,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Apprentices (1996) by ownership type. Base is junior high school. Separate regressions for each ownership type. Controls as in Eq. (1).",
+      "data_source": "Table 2",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.206,
+      "standard_error": 0.048,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Apprentices (2002) by ownership type. Base is junior high school. Separate regressions for each ownership type. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": 0.048,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Apprentices (2002) by ownership type. Base is junior high school. Separate regressions for each ownership type. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.184,
+      "standard_error": 0.064,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Apprentices (2002) by ownership type. Base is junior high school. Separate regressions for each ownership type. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.457,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Vocational high school (4 years), 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Vocational high school (4 years), 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.394,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Vocational high school (4 years), 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.425,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Vocational high school (4 years), 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.242,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Vocational high school (4 years), 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.245,
+      "standard_error": 0.069,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Vocational high school (4 years), 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.352,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Academic high school (4 years), 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.413,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Academic high school (4 years), 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.341,
+      "standard_error": 0.066,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Academic high school (4 years), 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.388,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Academic high school (4 years), 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.297,
+      "standard_error": 0.07,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Academic high school (4 years), 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.369,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. Academic high school (4 years), 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.616,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. University, 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.801,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. University, 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.781,
+      "standard_error": 0.089,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. University, 1996, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.649,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. University, 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.703,
+      "standard_error": 0.089,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. University, 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.61,
+      "standard_error": 0.087,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 2. University, 2002, by ownership type. Base is junior high school. Standard errors in parentheses. Separate regressions by ownership. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Sheepskin effects (1989). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Sheepskin effects (1996). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.021,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Sheepskin effects (2002). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.039,
+      "standard_error": 0.036,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Apprentices sheepskin (1989). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.091,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Apprentices sheepskin (1996). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.07,
+      "standard_error": 0.041,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Apprentices sheepskin (2002). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.165,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Vocational high school sheepskin (1989). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.286,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Vocational high school sheepskin (1996). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.237,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Vocational high school sheepskin (2002). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.076,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Academic high school sheepskin (1989). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.229,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Academic high school sheepskin (1996). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.284,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. Academic high school sheepskin (2002). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.08,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. University sheepskin (1989). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.451,
+      "standard_error": 0.074,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. University sheepskin (1996). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1).",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.444,
+      "standard_error": 0.096,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 3. University sheepskin (2002). Regression includes years of education and dummies for highest degree. Standard errors in parentheses. Controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 3",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Sheepskin effects by ownership type (1996). Each column is a separate regression by ownership type; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.012,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Sheepskin effects by ownership type (1996). Each column is a separate regression by ownership type; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Sheepskin effects by ownership type (1996). Each column is a separate regression by ownership type; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Sheepskin effects by ownership type (2002). Each column is a separate regression by ownership type; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.018,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Sheepskin effects by ownership type (2002). Each column is a separate regression by ownership type; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.004,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Sheepskin effects by ownership type (2002). Each column is a separate regression by ownership type; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.145,
+      "standard_error": 0.063,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Apprentices sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": 0.065,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Apprentices sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.098,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Apprentices sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.118,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Apprentices sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.016,
+      "standard_error": 0.085,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Apprentices sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Apprentices sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.376,
+      "standard_error": 0.068,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Vocational high school sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": 0.085,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Vocational high school sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.232,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Vocational high school sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.29,
+      "standard_error": 0.069,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Vocational high school sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": 0.108,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Vocational high school sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Vocational high school sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_vocational_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.278,
+      "standard_error": 0.081,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Academic high school sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.456,
+      "standard_error": 0.094,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Academic high school sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": 0.087,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Academic high school sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": 0.072,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Academic high school sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.225,
+      "standard_error": 0.121,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Academic high school sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.355,
+      "standard_error": 0.106,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. Academic high school sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_academic_hs_4_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.459,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. University sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.899,
+      "standard_error": 0.18,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. University sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.47,
+      "standard_error": 0.149,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. University sheepskin by ownership (1996). Column-specific regressions; controls as in Eq. (1).",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.361,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. University sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.561,
+      "standard_error": 0.2,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. University sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.575,
+      "standard_error": 0.191,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "junior high school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 4. University sheepskin by ownership (2002). Column-specific regressions; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 4",
+      "coef_variable_name": "sheepskin_university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (1): Imputed years of education (imputed from highest attainment). Standard errors in parentheses. Controls as in note (iii) of Table 1. Specification: imputed years only.",
+      "data_source": "Table 5",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (2): Imputed years of education (specification with imputed years + additional years). Additional years coefficient = 0.025 (SE=0.011). Controls as in note (iii) of Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.025,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (2): Additional years (years above highest attainment not leading to a degree). Specification includes imputed years and additional years. Controls as in note (iii) of Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "additional_years_no_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (3): Imputed years of education (imputed from highest attainment). Standard errors in parentheses. Specification: imputed years only. Controls as in note (iii) of Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (4): Imputed years of education (specification with imputed years + additional years). Additional years coefficient = 0.026 (SE=0.011). Controls as in note (iii) of Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.026,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (4): Additional years (years above highest attainment not leading to a degree). Specification includes imputed years and additional years. Controls as in note (iii) of Table 1.",
+      "data_source": "Table 5",
+      "coef_variable_name": "additional_years_no_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (5): Imputed years of education (imputed from highest attainment). Standard errors in parentheses. Specification: imputed years only. Controls as in note (iii) of Table 1. 2002 earnings reported net of taxes and transfers.",
+      "data_source": "Table 5",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (6): Imputed years of education (specification with imputed years + additional years). Additional years coefficient = -0.013 (SE=0.011). Controls as in note (iii) of Table 1. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 5",
+      "coef_variable_name": "imputed_years_of_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.013,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 5 column (6): Additional years (years above highest attainment not leading to a degree). Specification includes imputed years and additional years. Coefficient not statistically significant. Controls as in note (iii) of Table 1. 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 5",
+      "coef_variable_name": "additional_years_no_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, All). Years of education obtained before 1991. Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1374,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, All). Years of education obtained after 1991. Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, State). Years of education obtained before 1991 (state sector). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, State). Years of education obtained after 1991 (state sector). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, Privatized). Years of education obtained before 1991 (privatized firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, Privatized). Years of education obtained after 1991 (privatized firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, De novo). Years of education obtained before 1991 (de novo private firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (1996, De novo). Years of education obtained after 1991 (de novo private firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1).",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, All). Years of education obtained before 1991. Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1104,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, All). Years of education obtained after 1991. Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, State). Years of education obtained before 1991 (state sector). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, State). Years of education obtained after 1991 (state sector). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, Large private). Years of education obtained before 1991 (large private firms). Standard errors in parentheses (note: reported SE unusually small in table). Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, Large private). Years of education obtained after 1991 (large private firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, Small private). Years of education obtained before 1991 (small private firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_before_1991"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Table 6 (2002, Small private). Years of education obtained after 1991 (small private firms). Standard errors in parentheses. Each column is a separate regression; controls as in Eq. (1). 2002 earnings net of taxes and transfers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_after_1991"
+    }
+  ]
+}

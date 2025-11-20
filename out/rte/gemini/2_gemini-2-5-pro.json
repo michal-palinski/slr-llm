@@ -1,0 +1,676 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model specification without basic skills control. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model specification with basic skills control. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.007,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model specification without basic skills control. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model specification with basic skills control. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model specification without basic skills control. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model specification with basic skills control. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model with splines for basic skills. The knots for the Czech Republic splines are -2.1 and -1.1. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model with splines for basic skills. The knot for the Hungarian splines is 1.95. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model with splines for basic skills. The knot for the Slovenian splines is -2.9. Notes: Heteroscedastic robust standard errors in parentheses. Significance levels: ***1%, **5%, *10%.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "sample_size": 1342,
+      "sample": "total",
+      "estimation_method": "Semi-parametric differenced model (10th order differencing)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "These are the returns to years of education from the estimation of Eqn (2) but using optimal 10th order differencing.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.057,
+      "standard_error": 0.008,
+      "sample_size": 950,
+      "sample": "total",
+      "estimation_method": "Semi-parametric differenced model (10th order differencing)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "These are the returns to years of education from the estimation of Eqn (2) but using optimal 10th order differencing.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.061,
+      "standard_error": 0.006,
+      "sample_size": 1024,
+      "sample": "total",
+      "estimation_method": "Semi-parametric differenced model (10th order differencing)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "These are the returns to years of education from the estimation of Eqn (2) but using optimal 10th order differencing.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 1. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.046,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 1. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.062,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 1. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.054,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 1. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.08,
+      "standard_error": 0.004,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 1. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.005,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 1. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 2. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.043,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 2. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.064,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 2. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.059,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 2. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.082,
+      "standard_error": 0.004,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 2. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.067,
+      "standard_error": 0.005,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 2. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.057,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 3. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 3. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 3. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.06,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 3. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.077,
+      "standard_error": 0.004,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 3. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.068,
+      "standard_error": 0.005,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 3. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 4. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.047,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 4. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.067,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 4. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 4. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.078,
+      "standard_error": 0.004,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 4. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.005,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 4. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.062,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 5. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "sample_size": 2056,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 5. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.063,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 5. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.059,
+      "standard_error": 0.005,
+      "sample_size": 1366,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 5. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.081,
+      "standard_error": 0.004,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 5. Model without basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.069,
+      "standard_error": 0.005,
+      "sample_size": 1784,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Multiple imputed dataset 5. Model with basic skills control. Imputations performed using Amelie II, a bootstrapping-based EMB algorithm.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

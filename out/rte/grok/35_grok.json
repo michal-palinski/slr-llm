@@ -1,0 +1,1028 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.048,
+      "standard_error": 0.004,
+      "sample_size": 2188,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.024,
+      "sample_size": 2188,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.045,
+      "standard_error": 0.004,
+      "sample_size": 2188,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.046,
+      "standard_error": 0.003,
+      "sample_size": 2188,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "sample_size": 1125,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.047,
+      "standard_error": 0.003,
+      "sample_size": 1063,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "sample_size": 1704,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.042,
+      "standard_error": 0.011,
+      "sample_size": 484,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.002,
+      "standard_error": 0.003,
+      "sample_size": 1790,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.015,
+      "standard_error": 0.008,
+      "sample_size": 1790,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.015,
+      "standard_error": 0.005,
+      "sample_size": 1790,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.008,
+      "standard_error": 0.003,
+      "sample_size": 1790,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.003,
+      "standard_error": 0.004,
+      "sample_size": 906,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.003,
+      "standard_error": 0.007,
+      "sample_size": 884,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.001,
+      "standard_error": 0.004,
+      "sample_size": 1141,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.005,
+      "standard_error": 0.007,
+      "sample_size": 649,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.053,
+      "standard_error": 0.005,
+      "sample_size": 2083,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": -0.003,
+      "standard_error": 0.035,
+      "sample_size": 2083,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "sample_size": 2083,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.051,
+      "standard_error": 0.008,
+      "sample_size": 2083,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.055,
+      "standard_error": 0.005,
+      "sample_size": 1079,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.051,
+      "standard_error": 0.008,
+      "sample_size": 1004,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "sample_size": 1632,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.053,
+      "standard_error": 0.011,
+      "sample_size": 451,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.062,
+      "standard_error": 0.006,
+      "sample_size": 4773,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.154,
+      "standard_error": 0.042,
+      "sample_size": 4773,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.084,
+      "standard_error": 0.008,
+      "sample_size": 4773,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.076,
+      "standard_error": 0.007,
+      "sample_size": 4773,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.054,
+      "standard_error": 0.006,
+      "sample_size": 2641,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.071,
+      "standard_error": 0.006,
+      "sample_size": 2132,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.069,
+      "standard_error": 0.004,
+      "sample_size": 3665,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.047,
+      "standard_error": 0.009,
+      "sample_size": 1108,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.02,
+      "standard_error": 0.007,
+      "sample_size": 2191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.016,
+      "standard_error": 0.046,
+      "sample_size": 2191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": -0.006,
+      "standard_error": 0.026,
+      "sample_size": 2191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.014,
+      "standard_error": 0.014,
+      "sample_size": 2191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.011,
+      "standard_error": 0.008,
+      "sample_size": 1775,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.057,
+      "standard_error": 0.009,
+      "sample_size": 416,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.003,
+      "standard_error": 0.008,
+      "sample_size": 1303,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.048,
+      "standard_error": 0.014,
+      "sample_size": 888,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.071,
+      "standard_error": 0.006,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.064,
+      "standard_error": 0.004,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.05,
+      "standard_error": 0.001,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.065,
+      "standard_error": 0.001,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.06,
+      "standard_error": 0.007,
+      "sample_size": 3821,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.085,
+      "standard_error": 0.007,
+      "sample_size": 2692,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.093,
+      "standard_error": 0.006,
+      "sample_size": 3931,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.052,
+      "standard_error": 0.008,
+      "sample_size": 2582,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.094,
+      "standard_error": 0.008,
+      "sample_size": 2542,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.101,
+      "standard_error": 0.036,
+      "sample_size": 2542,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.083,
+      "standard_error": 0.014,
+      "sample_size": 2542,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.092,
+      "standard_error": 0.01,
+      "sample_size": 2542,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.08,
+      "standard_error": 0.009,
+      "sample_size": 1516,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.114,
+      "standard_error": 0.011,
+      "sample_size": 1026,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.112,
+      "standard_error": 0.01,
+      "sample_size": 1543,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.077,
+      "standard_error": 0.004,
+      "sample_size": 999,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.109,
+      "standard_error": 0.009,
+      "sample_size": 4975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.118,
+      "standard_error": 0.044,
+      "sample_size": 4975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.096,
+      "standard_error": 0.015,
+      "sample_size": 4975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.107,
+      "standard_error": 0.012,
+      "sample_size": 4975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.091,
+      "standard_error": 0.013,
+      "sample_size": 2967,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.135,
+      "standard_error": 0.006,
+      "sample_size": 2008,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.125,
+      "standard_error": 0.01,
+      "sample_size": 2734,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.092,
+      "standard_error": 0.006,
+      "sample_size": 2241,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    }
+  ]
+}

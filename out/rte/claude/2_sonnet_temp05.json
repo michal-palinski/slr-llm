@@ -1,0 +1,802 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model without basic skills",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with basic skills included",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model without basic skills",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with basic skills included",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model without basic skills",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Model with basic skills included",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Spline specification with basic skills",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Spline specification with basic skills",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Spline specification with basic skills",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1342,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Differenced model with 10th order differencing",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 950,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Differenced model with 10th order differencing",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Differenced model with 10th order differencing",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 1, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 1, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 2, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 2, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 3, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 3, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 4, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 4, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 5, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2056,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 5, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 1, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 1, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 2, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 2, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 3, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 3, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 4, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 4, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 5, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1366,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 5, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 1, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 1, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 2, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 2, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 3, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 3, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 4, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 4, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 5, without basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1784,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Multiple imputation dataset 5, with basic skills",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

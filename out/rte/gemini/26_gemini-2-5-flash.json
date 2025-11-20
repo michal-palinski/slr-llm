@@ -1,0 +1,116 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 9237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are robust to heteroskedasticity and cluster-corrected to account for multiple observations on the same worker. Model 1 contains pooled data for all 4 years (1989-1992).",
+      "data_source": "Table 2, Model 1",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.019,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are robust to heteroskedasticity and cluster-corrected to account for multiple observations on the same worker. Model 2a consists of observations from 1989 and 1990 only.",
+      "data_source": "Table 2, Model 2a",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are robust to heteroskedasticity and cluster-corrected to account for multiple observations on the same worker. Model 2b includes observations only for 1991 and 1992.",
+      "data_source": "Table 2, Model 2b",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.024,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are clustered at the person level. Robust standard errors are in brackets. Both models are basic Mincerian earnings equations augmented by various firm and individual attributes. Model 3a consists of observations from 1989 and 1990 only.",
+      "data_source": "Table 3, Model 3a",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.045,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are clustered at the person level. Robust standard errors are in brackets. Both models are basic Mincerian earnings equations augmented by various firm and individual attributes. Model 3b includes observations only for 1991 and 1992.",
+      "data_source": "Table 3, Model 3b",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.018,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS with firm fixed effects",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are clustered at the person level. Robust standard errors are in brackets. Both models are basic Mincerian earnings equations augmented by various firm and individual attributes and firm-fixed effects. Model 4a consists of observations from 1989 and 1990 only.",
+      "data_source": "Table 4, Model 4a",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS with firm fixed effects",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard errors are clustered at the person level. Robust standard errors are in brackets. Both models are basic Mincerian earnings equations augmented by various firm and individual attributes and firm-fixed effects. Model 4b includes observations only for 1991 and 1992.",
+      "data_source": "Table 4, Model 4b",
+      "coef_variable_name": "Education (years)"
+    }
+  ]
+}

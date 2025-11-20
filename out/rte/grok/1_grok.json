@@ -1,0 +1,212 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0776,
+      "standard_error": 0.0036,
+      "sample_size": 9882,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Total years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.2197,
+      "standard_error": 0.0348,
+      "sample_size": 9882,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.1614,
+      "standard_error": 0.0367,
+      "sample_size": 9882,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational qualification"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.3568,
+      "standard_error": 0.0348,
+      "sample_size": 9882,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Special secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.6361,
+      "standard_error": 0.0352,
+      "sample_size": 9882,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.6396,
+      "standard_error": 0.0792,
+      "sample_size": 9882,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0721,
+      "standard_error": 0.0039,
+      "sample_size": 13789,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Total years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.1925,
+      "standard_error": 0.0361,
+      "sample_size": 13789,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.1174,
+      "standard_error": 0.0383,
+      "sample_size": 13789,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational qualification"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.2964,
+      "standard_error": 0.0368,
+      "sample_size": 13789,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Special secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.5912,
+      "standard_error": 0.0369,
+      "sample_size": 13789,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.566,
+      "standard_error": 0.0837,
+      "sample_size": 13789,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.1908,
+      "standard_error": 0.1027,
+      "sample_size": 9849,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    }
+  ]
+}

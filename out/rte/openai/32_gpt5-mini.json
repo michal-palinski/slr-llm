@@ -1,0 +1,270 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2274,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 48462,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Pooled estimate for 1995-2013; p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1553,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3310,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.033] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1293,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3345,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.035] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1987,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3268,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3066,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2005,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1367,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2993,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.001] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2006,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2189,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2812,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2007,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2571,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2730,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2008,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2506,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2741,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2009,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2105,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2711,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2010,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1623,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5363,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2154,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5464,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2568,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5513,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2013,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2956,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5146,
+      "reference_category": "secondary (general and vocational)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "p-value [0.000] reported in Table A2",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    }
+  ]
+}

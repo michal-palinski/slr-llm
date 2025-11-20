@@ -1,0 +1,1156 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 80.1,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 18.9,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 73.0,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression, men only sample. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 16.5,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression, men only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 85.9,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression, women only sample. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 20.6,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression, women only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 68.6,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression. Interval regression method was applied. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 14.1,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Interval regression method was applied. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 58.3,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression, men only sample. Interval regression method was applied. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 11.6,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression, men only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Interval regression method was applied. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 81.6,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression, women only sample. Interval regression method was applied. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 18.7,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression, women only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Interval regression method was applied. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 80.5,
+      "standard_error": null,
+      "sample_size": 2440,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 13.5,
+      "standard_error": null,
+      "sample_size": 2440,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 76.5,
+      "standard_error": null,
+      "sample_size": 1181,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression, men only sample. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 12.1,
+      "standard_error": null,
+      "sample_size": 1181,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression, men only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 85.1,
+      "standard_error": null,
+      "sample_size": 1259,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 1 (without occupation controls) regression, women only sample. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 16.6,
+      "standard_error": null,
+      "sample_size": 1259,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 1 (without occupation controls) regression, women only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 1 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 36.2,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 9.3,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression. Model 2 includes occupation controls (9 major ISCO groups). Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 36.7,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression, men only sample. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 9.9,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression, men only sample. Model 2 includes occupation controls (9 major ISCO groups). Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Coefficient is significant at 5% (**).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 34.1,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression, women only sample. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 6.6,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression, women only sample. Model 2 includes occupation controls (9 major ISCO groups). Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Coefficient is significant at 10% (*).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 38.2,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression. Interval regression method was applied. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 8.8,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Interval regression method was applied. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 33.0,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression, men only sample. Interval regression method was applied. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 8.4,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression, men only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Interval regression method was applied. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 40.9,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression, women only sample. Interval regression method was applied. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 8.1,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression, women only sample. Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Interval regression method was applied. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies), and unemployment rate. Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 41.3,
+      "standard_error": null,
+      "sample_size": 2400,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 6.2,
+      "standard_error": null,
+      "sample_size": 2400,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression. Model 2 includes occupation controls (9 major ISCO groups). Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, gender, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Coefficient is significant at 5% (**).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 42.3,
+      "standard_error": null,
+      "sample_size": 1153,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression, men only sample. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 6.2,
+      "standard_error": null,
+      "sample_size": 1153,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression, men only sample. Model 2 includes occupation controls (9 major ISCO groups). Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Coefficient is significant at 5% (**).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 36.4,
+      "standard_error": null,
+      "sample_size": 1247,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Higher education (vs. less than secondary) from Model 2 (with occupation controls) regression, women only sample. Model 2 includes occupation controls (9 major ISCO groups). Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Higher"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 5.0,
+      "standard_error": null,
+      "sample_size": 1247,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimated wage differential for Secondary education (vs. less than secondary) from Model 2 (with occupation controls) regression, women only sample. Model 2 includes occupation controls (9 major ISCO groups). Secondary education includes general and technical secondary education, as well as postsecondary vocational education; reference group is 'less than secondary education'. Controls include education, age and its square, marital status, ethnicity, ownership sector, 15 major NACE sectors, type of contract, job location dummies (capital city, capital county or district, rural area, country-specific city dummies). Only full-time employees included. All Model 2 differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Coefficient is not significant (#).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 42.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 20.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 38.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 16.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 52.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 18.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 30.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 10.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 32.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 12.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 1. Figure 1 notes state 'Hungary: only non-budget sector employees'. Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, PL is Vecernik (2001).",
+      "data_source": "Figure 1",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 26.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, SK is Pailhé (2000).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 16.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, SK is Pailhé (2000).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 32.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, SK is Pailhé (2000).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 10.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, SK is Pailhé (2000).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 22.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for PL is Newell (2001).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 6.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for PL is Newell (2001).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 20.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to higher vs secondary education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, SK is Pailhé (2000).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "higher_vs_secondary_education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 14.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Marginal return to secondary vs basic education, visually extracted from Figure 2 (controlling for occupation). Details on estimation, standard errors, sample size, and dependent variable characteristics not provided in this paper. Original source for CZ, HU, SK is Pailhé (2000).",
+      "data_source": "Figure 2",
+      "coef_variable_name": "secondary_vs_basic_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 64.4,
+      "standard_error": null,
+      "sample_size": 1776,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Estonians. Estimates from split samples (a), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Estonians and non-Estonians is statistically significant at 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 31.8,
+      "standard_error": null,
+      "sample_size": 740,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Non-Estonians. Estimates from split samples (a), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Estonians and non-Estonians is statistically significant at 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 62.2,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Estonians. Estimates from pooled samples with interaction terms (b), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Estonians and non-Estonians is statistically significant at 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 34.1,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Non-Estonians. Estimates from pooled samples with interaction terms (b), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Estonians and non-Estonians is statistically significant at 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 49.2,
+      "standard_error": null,
+      "sample_size": 3124,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Latvians. Estimates from split samples (a), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is gross monthly wages. Difference in returns for Latvians and non-Latvians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 45.8,
+      "standard_error": null,
+      "sample_size": 1838,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Non-Latvians. Estimates from split samples (a), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is gross monthly wages. Difference in returns for Latvians and non-Latvians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 49.2,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Latvians. Estimates from pooled samples with interaction terms (b), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is gross monthly wages. Difference in returns for Latvians and non-Latvians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 45.8,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Non-Latvians. Estimates from pooled samples with interaction terms (b), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is gross monthly wages. Difference in returns for Latvians and non-Latvians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 58.8,
+      "standard_error": null,
+      "sample_size": 2098,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Lithuanians. Estimates from split samples (a), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Lithuanians and non-Lithuanians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 56.1,
+      "standard_error": null,
+      "sample_size": 444,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Non-Lithuanians. Estimates from split samples (a), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Lithuanians and non-Lithuanians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 61.1,
+      "standard_error": null,
+      "sample_size": 2542,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Lithuanians. Estimates from pooled samples with interaction terms (b), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Lithuanians and non-Lithuanians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 55.7,
+      "standard_error": null,
+      "sample_size": 2542,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by ethnicity for Non-Lithuanians. Estimates from pooled samples with interaction terms (b), without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages. Difference in returns for Lithuanians and non-Lithuanians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 50.4,
+      "standard_error": null,
+      "sample_size": 1778,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by workplace in urban area, without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 56.9,
+      "standard_error": null,
+      "sample_size": 738,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by workplace in rural area, without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 45.1,
+      "standard_error": null,
+      "sample_size": 3743,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by workplace in urban area, without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is gross monthly wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 69.1,
+      "standard_error": null,
+      "sample_size": 1219,
+      "sample": "total",
+      "estimation_method": "Interval Regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by workplace in rural area, without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is gross monthly wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 57.8,
+      "standard_error": null,
+      "sample_size": 2175,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by workplace in urban area, without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 87.4,
+      "standard_error": null,
+      "sample_size": 367,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Return to higher education vs. secondary education by workplace in rural area, without occupation controls. Controls as detailed in Table 1 Notes. Dependent variable is net monthly wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    }
+  ]
+}

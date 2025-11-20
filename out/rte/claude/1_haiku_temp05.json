@@ -1,0 +1,277 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0776,
+      "standard_error": 0.0036,
+      "standard_deviation": null,
+      "n_obs": 9882,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled sample from rounds 9-11 (2000-2002)",
+      "data_source": "Table 2",
+      "coef_variable_name": "Total years of schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2197,
+      "standard_error": 0.0348,
+      "standard_deviation": null,
+      "n_obs": 9882,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Secondary education",
+      "data_source": "Table 2",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1614,
+      "standard_error": 0.0367,
+      "standard_deviation": null,
+      "n_obs": 9882,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Vocational qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational qualification"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3568,
+      "standard_error": 0.0348,
+      "standard_deviation": null,
+      "n_obs": 9882,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Special secondary education",
+      "data_source": "Table 2",
+      "coef_variable_name": "Special secondary education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.6361,
+      "standard_error": 0.0352,
+      "standard_deviation": null,
+      "n_obs": 9882,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University degree",
+      "data_source": "Table 2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.6396,
+      "standard_error": 0.0792,
+      "standard_deviation": null,
+      "n_obs": 9882,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Graduate degree",
+      "data_source": "Table 2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0721,
+      "standard_error": 0.0039,
+      "standard_deviation": null,
+      "n_obs": 13789,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using Heckman method",
+      "data_source": "Table 3",
+      "coef_variable_name": "Total years of schooling"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1925,
+      "standard_error": 0.0361,
+      "standard_deviation": null,
+      "n_obs": 13789,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates; Secondary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1174,
+      "standard_error": 0.0383,
+      "standard_deviation": null,
+      "n_obs": 13789,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates; Vocational qualification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational qualification"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2964,
+      "standard_error": 0.0368,
+      "standard_deviation": null,
+      "n_obs": 13789,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates; Special secondary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Special secondary education"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5912,
+      "standard_error": 0.0369,
+      "standard_deviation": null,
+      "n_obs": 13789,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates; University degree",
+      "data_source": "Table 3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.566,
+      "standard_error": 0.0837,
+      "standard_deviation": null,
+      "n_obs": 13789,
+      "reference_category": "Incomplete secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates; Graduate degree",
+      "data_source": "Table 3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "IV"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1908,
+      "standard_error": 0.1027,
+      "standard_deviation": null,
+      "n_obs": 9849,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Heckman IV two-step procedure; instruments based on institutional changes in educational system (8 years compulsory schooling and 11 grades in secondary school)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    }
+  ]
+}

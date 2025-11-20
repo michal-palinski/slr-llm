@@ -1,0 +1,232 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.277,
+      "standard_error": 0.088,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.255,
+      "standard_error": 0.097,
+      "standard_deviation": null,
+      "n_obs": 550,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.102,
+      "standard_deviation": null,
+      "n_obs": 473,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.355,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": 890,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.423,
+      "standard_error": 0.113,
+      "standard_deviation": null,
+      "n_obs": 475,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.32,
+      "standard_error": 0.104,
+      "standard_deviation": null,
+      "n_obs": 415,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.435,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 1943,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.589,
+      "standard_error": 0.073,
+      "standard_deviation": null,
+      "n_obs": 1051,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.34,
+      "standard_error": 0.083,
+      "standard_deviation": null,
+      "n_obs": 892,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.499,
+      "standard_error": 0.041,
+      "standard_deviation": null,
+      "n_obs": 2643,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.555,
+      "standard_error": 0.053,
+      "standard_deviation": null,
+      "n_obs": 1395,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.522,
+      "standard_error": 0.059,
+      "standard_deviation": null,
+      "n_obs": 1248,
+      "reference_category": "general secondary as the only education degree",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University degree, Model 1 (Basic)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    }
+  ]
+}

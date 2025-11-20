@@ -1,0 +1,2020 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.052,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.054,
+      "standard_error": 0.036,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.054,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.004,
+      "standard_error": 0.069,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.036,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.061,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.055,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.066,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.057,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.056,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.06,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.06,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.046,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.043,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.031,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.066,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.064,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.066,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.064,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.043,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.039,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.068,
+      "standard_error": 0.003,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, pre period (1986-1990)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.002,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, pre period (1986-1990)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.064,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, pre period (1986-1990)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": null,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, pre period (1986-1990)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.05,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, pre period (1986-1990)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": null,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, pre period (1986-1990)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.082,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.079,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.086,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.056,
+      "standard_error": 0.003,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.109,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.098,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.107,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.096,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.064,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": null,
+      "coefficient": 0.07,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.083,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.049,
+      "standard_error": 0.001,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.033,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.078,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.072,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.077,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.04,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.073,
+      "standard_error": 0.003,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.086,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.069,
+      "standard_error": 0.003,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.062,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.05,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.111,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.07,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.108,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.065,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.044,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.043,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.055,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.008,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.037,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.083,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.08,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.08,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.083,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.052,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.051,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.066,
+      "standard_error": 0.028,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.075,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.072,
+      "standard_error": 0.033,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.081,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.056,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, early period (1991-1996)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.084,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.082,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.086,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "basic balanced specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.044,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, private sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": null,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "richer specification, public sector, late period (1997-2002)",
+      "data_source": "Table 4",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.175,
+      "standard_error": 0.035,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.174,
+      "standard_error": 0.035,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.252,
+      "standard_error": 0.552,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.161,
+      "standard_error": 0.122,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1989,
+      "coefficient": 0.139,
+      "standard_error": 0.043,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1989,
+      "coefficient": 0.125,
+      "standard_error": 0.043,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1989,
+      "coefficient": 0.586,
+      "standard_error": 0.274,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1989,
+      "coefficient": 0.339,
+      "standard_error": 0.122,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.164,
+      "standard_error": 0.064,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.14,
+      "standard_error": 0.064,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.961,
+      "standard_error": 0.509,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.274,
+      "standard_error": 0.092,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1993,
+      "coefficient": 0.204,
+      "standard_error": 0.042,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1993,
+      "coefficient": 0.191,
+      "standard_error": 0.042,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1993,
+      "coefficient": 0.747,
+      "standard_error": 0.305,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Hungary",
+      "year": 1993,
+      "coefficient": 0.584,
+      "standard_error": 0.085,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.252,
+      "standard_error": 0.07,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.231,
+      "standard_error": 0.071,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 1.015,
+      "standard_error": 0.494,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.44,
+      "standard_error": 0.138,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.253,
+      "standard_error": 0.068,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.239,
+      "standard_error": 0.068,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 1.56,
+      "standard_error": 0.888,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.45,
+      "standard_error": 0.131,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.234,
+      "standard_error": 0.07,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.217,
+      "standard_error": 0.071,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 2.105,
+      "standard_error": 1.191,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.728,
+      "standard_error": 0.132,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 0.321,
+      "standard_error": 0.07,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 0.258,
+      "standard_error": 0.07,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 1.457,
+      "standard_error": 0.386,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 1.082,
+      "standard_error": 0.167,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.06,
+      "standard_error": 0.037,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.064,
+      "standard_error": 0.037,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "with father's schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": -0.175,
+      "standard_error": 0.309,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.521,
+      "standard_error": 0.082,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "CF",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "some college or more"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 5424,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mincer earnings regression specification 2, Table 8",
+      "data_source": "Table 8, Specification 2",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 5424,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regression-adjusted difference-in-difference specification 3, Table 8",
+      "data_source": "Table 8, Specification 3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 5461,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Worker fixed effects specification 4, Table 8",
+      "data_source": "Table 8, Specification 4",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.025,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 4482,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled specification with full controls, Table 10",
+      "data_source": "Table 10, Pooled",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 868,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Cross-section 1997 specification with full controls, Table 10",
+      "data_source": "Table 10, 1997",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.011,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 718,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Cross-section 2002 specification with full controls, Table 10",
+      "data_source": "Table 10, 2002",
+      "coef_variable_name": "Education"
+    }
+  ]
+}

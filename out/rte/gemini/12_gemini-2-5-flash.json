@@ -1,0 +1,1380 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1985,
+      "coefficient": 0.028,
+      "standard_error": 0.003,
+      "sample_size": 4111,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1990,
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "sample_size": 3776,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "sample_size": 3497,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "sample_size": 3332,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.093,
+      "standard_error": 0.007,
+      "sample_size": 3169,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.092,
+      "standard_error": 0.006,
+      "sample_size": 3341,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1986,
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "sample_size": 4191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "sample_size": 3528,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "sample_size": 2946,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "sample_size": 2812,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "sample_size": 2925,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.045,
+      "standard_error": 0.005,
+      "sample_size": 3289,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.079,
+      "standard_error": 0.007,
+      "sample_size": 3413,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "sample_size": 3275,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.094,
+      "standard_error": 0.007,
+      "sample_size": 3139,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.097,
+      "standard_error": 0.006,
+      "sample_size": 3284,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.036,
+      "standard_error": 0.005,
+      "sample_size": 2932,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "sample_size": 2802,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.038,
+      "standard_error": 0.005,
+      "sample_size": 2916,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "sample_size": 3278,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1985,
+      "coefficient": 0.027,
+      "standard_error": 0.003,
+      "sample_size": 4111,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1990,
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "sample_size": 3776,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "sample_size": 3497,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.094,
+      "standard_error": 0.006,
+      "sample_size": 3332,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.097,
+      "standard_error": 0.007,
+      "sample_size": 3169,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.096,
+      "standard_error": 0.006,
+      "sample_size": 3341,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1985,
+      "coefficient": 0.027,
+      "standard_error": 0.003,
+      "sample_size": 4220,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1990,
+      "coefficient": 0.037,
+      "standard_error": 0.004,
+      "sample_size": 3964,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.077,
+      "standard_error": 0.006,
+      "sample_size": 3676,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.083,
+      "standard_error": 0.006,
+      "sample_size": 3537,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.086,
+      "standard_error": 0.006,
+      "sample_size": 3374,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.089,
+      "standard_error": 0.006,
+      "sample_size": 3531,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.068,
+      "standard_error": 0.006,
+      "sample_size": 3469,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.078,
+      "standard_error": 0.005,
+      "sample_size": 3298,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.08,
+      "standard_error": 0.006,
+      "sample_size": 3159,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.08,
+      "standard_error": 0.005,
+      "sample_size": 3310,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.008,
+      "sample_size": 2445,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of wages actually received last month after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.09,
+      "standard_error": 0.009,
+      "sample_size": 2326,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of wages actually received last month after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.092,
+      "standard_error": 0.008,
+      "sample_size": 2649,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of wages actually received last month after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.086,
+      "standard_error": 0.007,
+      "sample_size": 2906,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of wages actually received last month after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.085,
+      "standard_error": 0.007,
+      "sample_size": 3061,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "OLS estimate on log of hourly wage rate after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.097,
+      "standard_error": 0.006,
+      "sample_size": 3281,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "OLS estimate on log of hourly wage rate after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.102,
+      "standard_error": 0.007,
+      "sample_size": 3090,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "OLS estimate on log of hourly wage rate after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.101,
+      "standard_error": 0.006,
+      "sample_size": 3297,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "OLS estimate on log of hourly wage rate after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1985,
+      "coefficient": 0.032,
+      "standard_error": 0.003,
+      "sample_size": 3982,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With industry dummies. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1990,
+      "coefficient": 0.042,
+      "standard_error": 0.004,
+      "sample_size": 3679,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With industry dummies. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.079,
+      "standard_error": 0.006,
+      "sample_size": 3477,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With industry dummies. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "sample_size": 3316,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With industry dummies. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.093,
+      "standard_error": 0.007,
+      "sample_size": 3132,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With industry dummies. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1985,
+      "coefficient": 0.023,
+      "standard_error": 0.003,
+      "sample_size": 4111,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With district fixed effects. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1990,
+      "coefficient": 0.03,
+      "standard_error": 0.004,
+      "sample_size": 3776,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With district fixed effects. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "sample_size": 3497,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With district fixed effects. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.069,
+      "standard_error": 0.005,
+      "sample_size": 3332,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With district fixed effects. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.073,
+      "standard_error": 0.006,
+      "sample_size": 3169,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With district fixed effects. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.074,
+      "standard_error": 0.005,
+      "sample_size": 3341,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With district fixed effects. Sample weights applied.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1986,
+      "coefficient": 0.031,
+      "standard_error": 0.003,
+      "sample_size": 4191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "sample_size": 3528,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.037,
+      "standard_error": 0.005,
+      "sample_size": 2946,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "sample_size": 2812,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.036,
+      "standard_error": 0.005,
+      "sample_size": 2925,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.046,
+      "standard_error": 0.005,
+      "sample_size": 3289,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Without survey weights.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1986,
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "sample_size": 4192,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": 0.005,
+      "sample_size": 3564,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "sample_size": 3073,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.04,
+      "standard_error": 0.005,
+      "sample_size": 2945,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.035,
+      "standard_error": 0.004,
+      "sample_size": 3099,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.046,
+      "standard_error": 0.004,
+      "sample_size": 3494,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. No age restrictions on sample.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.041,
+      "standard_error": 0.005,
+      "sample_size": 2914,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.046,
+      "standard_error": 0.006,
+      "sample_size": 2779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.047,
+      "standard_error": 0.005,
+      "sample_size": 2890,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.055,
+      "standard_error": 0.005,
+      "sample_size": 3245,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (actual years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.049,
+      "standard_error": 0.005,
+      "sample_size": 3066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of wages actually received last month after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.052,
+      "standard_error": 0.005,
+      "sample_size": 2968,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "OLS estimate on log of hourly wage rate after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "sample_size": 2570,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of wages actually received over the last six months after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1986,
+      "coefficient": 0.072,
+      "standard_error": 0.01,
+      "sample_size": 3764,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "IV estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Instruments: family background, age, age squared.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1991,
+      "coefficient": 0.092,
+      "standard_error": 0.014,
+      "sample_size": 3193,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "IV estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Instruments: family background, age, age squared.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.088,
+      "standard_error": 0.014,
+      "sample_size": 2722,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "IV estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Instruments: family background, age, age squared.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.103,
+      "standard_error": 0.014,
+      "sample_size": 2604,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "IV estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Instruments: family background, age, age squared.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.112,
+      "standard_error": 0.014,
+      "sample_size": 2731,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "IV estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Instruments: family background, age, age squared.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.121,
+      "standard_error": 0.013,
+      "sample_size": 3058,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "IV estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. Instruments: family background, age, age squared.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1986,
+      "coefficient": 0.031,
+      "standard_error": 0.004,
+      "sample_size": 3766,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With parents' background as control variables.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1991,
+      "coefficient": 0.034,
+      "standard_error": 0.005,
+      "sample_size": 3196,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With parents' background as control variables.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.031,
+      "standard_error": 0.005,
+      "sample_size": 2736,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With parents' background as control variables.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.031,
+      "standard_error": 0.005,
+      "sample_size": 2615,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With parents' background as control variables.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.028,
+      "standard_error": 0.005,
+      "sample_size": 2746,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With parents' background as control variables.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.038,
+      "standard_error": 0.005,
+      "sample_size": 3061,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "OLS estimate on log of monthly contractual wages after taxes. Coefficient is significant at 1% level. Sample restricted to ages 15 to 59. With parents' background as control variables.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Schooling (adjusted years)"
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "estimates": [
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1954,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 459,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1959,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 609,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1964,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 854,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1969,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 805,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1974,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1237,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1979,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1339,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1676,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 2606,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1228,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 25565,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23644,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23919,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 15508,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 21518,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 18963,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 17486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses. * indicates coefficient at least twice its standard error.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1954,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 459,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1959,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 609,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1964,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 854,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1969,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 805,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1974,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1237,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1979,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1339,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 1676,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 2606,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 1228,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1950–1993 a quadratic monthly time trend is included. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 25565,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23644,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23919,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 15508,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 21518,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 18963,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "QR",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 17486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD (least absolute deviations) estimates reported; dependent variable is ln(net monthly wage). For 1994–2000 monthly dummies are included to control for wage inflation. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0494,
+      "standard_error": 0.0028,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0513,
+      "standard_error": 0.0027,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0373,
+      "standard_error": 0.0072,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0336,
+      "standard_error": 0.0078,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0372,
+      "standard_error": 0.0072,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0334,
+      "standard_error": 0.0078,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0624,
+      "standard_error": 0.0021,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0781,
+      "standard_error": 0.002,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0266,
+      "standard_error": 0.0064,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0275,
+      "standard_error": 0.0064,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

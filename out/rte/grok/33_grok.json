@@ -1,0 +1,116 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.0683,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.0609,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2000,
+      "coefficient": 0.0544,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.0872,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.0927,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.0872,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.0879,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Mincer",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    }
+  ]
+}

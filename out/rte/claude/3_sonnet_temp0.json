@@ -1,0 +1,156 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": 895,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Baseline sample comprises both wage workers and self-employed people who are working full-time (at least 30 hours a week). Literacy score standardized within each country.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 421,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Prime-age wage workers (35-54 years old) working full-time. Literacy score standardized within each country.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.028,
+      "standard_deviation": null,
+      "n_obs": 814,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Wage workers in all ages with log hourly earnings as the dependent variable. Literacy score standardized within each country.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.033,
+      "standard_deviation": null,
+      "n_obs": 467,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All prime-age full-time employed with log monthly earnings as the dependent variable. Literacy score standardized within each country.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 978,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All employed regardless of age, type of employment, or hours worked in the week with log monthly earnings as the dependent variable. Literacy score standardized within each country.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 895,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes years of schooling in the regression. Sample of full-time salaried workers and self-employed. Literacy score standardized within each country.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.023,
+      "standard_deviation": null,
+      "n_obs": 895,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Includes years of schooling in the regression. Coefficient on literacy when schooling is included. Sample of full-time salaried workers and self-employed. Literacy score standardized within each country.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "ML",
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.0254,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Heckman selection model estimates. Sample of full-time salaried workers (no part-time) and self-employed plus unemployed and inactive in the labour force. Exclusion restriction in the selection equation are two variables indicating whether an individual has a spouse and whether he or she has children.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Literacy"
+    }
+  ]
+}

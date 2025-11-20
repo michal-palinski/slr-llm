@@ -1,0 +1,156 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0969,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6148,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Mincer rate of return for tertiary education. Average length of tertiary education in Latvia during 1996 and 2010 was 4.5 years. Rate calculated as 43.62% / 4.5 years.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Dhigher education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1676,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to tertiary education using Professor Angel de la Fuente methodology",
+      "data_source": "text page 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1282,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to tertiary education using Professor Angel de la Fuente methodology",
+      "data_source": "text page 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1391,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to tertiary education using Professor Angel de la Fuente methodology",
+      "data_source": "text page 1",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to secondary education",
+      "data_source": "text page 6",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0612,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to secondary education",
+      "data_source": "text page 6",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0618,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to secondary education",
+      "data_source": "text page 6",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "NPV",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0038,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Social rate of return for education, marginal effect from one additional year of schooling at societal level",
+      "data_source": "text page 8",
+      "coef_variable_name": null
+    }
+  ]
+}

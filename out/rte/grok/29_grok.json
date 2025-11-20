@@ -1,0 +1,52 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.59,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.17,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "general_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.29,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Russian ethnicity",
+      "data_source": "Table 5",
+      "coef_variable_name": "higher_education"
+    }
+  ]
+}

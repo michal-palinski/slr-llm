@@ -1,0 +1,140 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.405,
+      "standard_error": 0.016,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for a dummy variable for higher education from a Mincer earnings function. The reference category is primary education. The dependent variable is the natural logarithm of net work salary.",
+      "data_source": "Table 1",
+      "coef_variable_name": "D_higher education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.043,
+      "standard_error": 0.01,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for a dummy variable for secondary education from a Mincer earnings function. The reference category is primary education. The dependent variable is the natural logarithm of net work salary.",
+      "data_source": "Table 1",
+      "coef_variable_name": "D_secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.1676,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Private rate of return to investments in tertiary education. Source: abstract. There appears to be a typo on page 6 of the paper which states this value is for 2010, while the abstract correctly attributes it to 2006.",
+      "data_source": "Page 1, Page 6",
+      "coef_variable_name": "private_rate_of_return_tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.1282,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Private rate of return to investments in tertiary education.",
+      "data_source": "Page 1, Page 6",
+      "coef_variable_name": "private_rate_of_return_tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.1391,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Private rate of return to investments in tertiary education. The paper reports two values on page 6 for 2010, 13.94% and 13.91%. The latter is taken as it's the result from the final formula presented.",
+      "data_source": "Page 1, Page 6",
+      "coef_variable_name": "private_rate_of_return_tertiary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Private rate of return to investments in secondary education.",
+      "data_source": "Page 6",
+      "coef_variable_name": "private_rate_of_return_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0612,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Private rate of return to investments in secondary education.",
+      "data_source": "Page 6",
+      "coef_variable_name": "private_rate_of_return_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0618,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Private rate of return to investments in secondary education.",
+      "data_source": "Page 6",
+      "coef_variable_name": "private_rate_of_return_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": -0.237,
+      "standard_error": 0.433,
+      "sample_size": 11,
+      "sample": "total",
+      "estimation_method": "OLS on aggregate time series data",
+      "depvar_characteristics": null,
+      "comment": "Coefficient of the log of human capital in a production function regression, representing the output elasticity of human capital. The regression uses annual data from 2000-2010. The authors note the negative coefficient is likely due to the economic crisis and the model not being suitable.",
+      "data_source": "Table 8",
+      "coef_variable_name": "ας"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Calculation based on Fuente (2003) methodology",
+      "depvar_characteristics": null,
+      "comment": "Social rate of return for education, representing the marginal effect from one additional year of schooling.",
+      "data_source": "Page 8",
+      "coef_variable_name": "social_rate_of_return"
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": 5663,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.132,
+      "standard_error": null,
+      "sample_size": 2843,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": 2333,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.087,
+      "standard_error": null,
+      "sample_size": 1921,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": 1736,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": 1288,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.105,
+      "standard_error": null,
+      "sample_size": 13963,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": 23231,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.099,
+      "standard_error": null,
+      "sample_size": 15615,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.104,
+      "standard_error": null,
+      "sample_size": 15546,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.101,
+      "standard_error": null,
+      "sample_size": 15788,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.11,
+      "standard_error": null,
+      "sample_size": 3249,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "High School"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.152,
+      "standard_error": null,
+      "sample_size": 3249,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.105,
+      "standard_error": null,
+      "sample_size": 3196,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "High School"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.18,
+      "standard_error": null,
+      "sample_size": 3196,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.013,
+      "standard_error": null,
+      "sample_size": 2111,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.055,
+      "standard_error": null,
+      "sample_size": 3016,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": 1023,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": 1857,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.074,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.097,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.035,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.057,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, hours, occupations, supervisor",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. The estimated university coefficients for Hungary, after exponentiation, are divided by 9 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. The high school category for Hungary corresponds to 12 years of schooling. Thus, the relevant high school coefficients, after exponentiation, are divided by 4 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Hungary",
+      "year": 1992,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. The estimated university coefficients for Hungary, after exponentiation, are divided by 9 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 0.063,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. The high school category for Hungary corresponds to 12 years of schooling. Thus, the relevant high school coefficients, after exponentiation, are divided by 4 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Hungary",
+      "year": 1996,
+      "coefficient": 0.069,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries. The estimated university coefficients for Hungary, after exponentiation, are divided by 9 to obtain the per-annum effects.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.077,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.078,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.077,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, unemployed, disability",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Serbia",
+      "year": 1995,
+      "coefficient": 0.103,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.053,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Serbia",
+      "year": 1996,
+      "coefficient": 0.104,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries, hours, ownership, job experience",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.015,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.023,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1992,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Controls: Gender, regions, occupations, industries",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    }
+  ]
+}

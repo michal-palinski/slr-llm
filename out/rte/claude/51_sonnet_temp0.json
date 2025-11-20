@@ -1,0 +1,882 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 16700,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. Wage concept is monthly wage net of social benefits.",
+      "data_source": "Table 3, regression 1",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector only. Wage concept is monthly wage net of social benefits.",
+      "data_source": "Table 3, regression 2",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "State sector only. Wage concept is monthly wage net of social benefits.",
+      "data_source": "Table 3, regression 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. Vocational/apprenticeship training.",
+      "data_source": "Table 3, regression 4",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.153,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. High school diploma.",
+      "data_source": "Table 3, regression 4",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. University graduate.",
+      "data_source": "Table 3, regression 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector only. Vocational/apprenticeship training.",
+      "data_source": "Table 3, regression 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.121,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector only. High school diploma.",
+      "data_source": "Table 3, regression 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.313,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector only. University graduate.",
+      "data_source": "Table 3, regression 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.059,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "State sector only. Vocational/apprenticeship training.",
+      "data_source": "Table 3, regression 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.184,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "State sector only. High school diploma.",
+      "data_source": "Table 3, regression 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.463,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "State sector only. University graduate.",
+      "data_source": "Table 3, regression 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All sectors combined. Wage concept is monthly wage net of social benefits.",
+      "data_source": "Table 5, regression 1",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "All sectors combined. Wage concept is monthly wage net of social benefits.",
+      "data_source": "Table 5, regression 2",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "All sectors combined. Wage concept is monthly wage net of social benefits.",
+      "data_source": "Table 5, regression 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.147,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All sectors combined. Vocational/apprenticeship training.",
+      "data_source": "Table 5, regression 4",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.302,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All sectors combined. High school diploma.",
+      "data_source": "Table 5, regression 4",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "All sectors combined. University graduate.",
+      "data_source": "Table 5, regression 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.096,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "All sectors combined. Vocational/apprenticeship training.",
+      "data_source": "Table 5, regression 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.239,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "All sectors combined. High school diploma.",
+      "data_source": "Table 5, regression 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.387,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "All sectors combined. University graduate.",
+      "data_source": "Table 5, regression 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.192,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "All sectors combined. Vocational/apprenticeship training.",
+      "data_source": "Table 5, regression 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.366,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "All sectors combined. High school diploma.",
+      "data_source": "Table 5, regression 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.613,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "All sectors combined. University graduate.",
+      "data_source": "Table 5, regression 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.146,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Economy wide. Vocational/apprenticeship training.",
+      "data_source": "Table 6, regression 1",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.318,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Economy wide. High school diploma.",
+      "data_source": "Table 6, regression 1",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.531,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Economy wide. University graduate.",
+      "data_source": "Table 6, regression 1",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.142,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Economy wide, includes sector dummies. Vocational/apprenticeship training.",
+      "data_source": "Table 6, regression 2",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.314,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Economy wide, includes sector dummies. High school diploma.",
+      "data_source": "Table 6, regression 2",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.51,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Economy wide, includes sector dummies. University graduate.",
+      "data_source": "Table 6, regression 2",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.12,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. Vocational/apprenticeship training.",
+      "data_source": "Table 6, regression 3",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.357,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. High school diploma.",
+      "data_source": "Table 6, regression 3",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.537,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector only. University graduate.",
+      "data_source": "Table 6, regression 3",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.157,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Privatized state enterprises (StPriv). Vocational/apprenticeship training.",
+      "data_source": "Table 6, regression 4",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.314,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Privatized state enterprises (StPriv). High school diploma.",
+      "data_source": "Table 6, regression 4",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.618,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Privatized state enterprises (StPriv). University graduate.",
+      "data_source": "Table 6, regression 4",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New private sector. Vocational/apprenticeship training.",
+      "data_source": "Table 6, regression 5",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.179,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New private sector. High school diploma.",
+      "data_source": "Table 6, regression 5",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.479,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New private sector. University graduate.",
+      "data_source": "Table 6, regression 5",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New private sector, includes ownership dummy. Vocational/apprenticeship training.",
+      "data_source": "Table 6, regression 6",
+      "coef_variable_name": "VOCAT"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New private sector, includes ownership dummy. High school diploma.",
+      "data_source": "Table 6, regression 6",
+      "coef_variable_name": "HS"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.382,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New private sector, includes ownership dummy. University graduate.",
+      "data_source": "Table 6, regression 6",
+      "coef_variable_name": "UNIV"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": null,
+      "sample": "men only",
+      "comment": "ISSP data for 1986-1988. Cited from Blau and Kahn (1992).",
+      "data_source": "Text, Section 5",
+      "coef_variable_name": "schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": null,
+      "sample": "women only",
+      "comment": "ISSP data for 1986-1988. Cited from Blau and Kahn (1992).",
+      "data_source": "Text, Section 5",
+      "coef_variable_name": "schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": null,
+      "sample": "total",
+      "comment": "Hungarian Household Panel, March 1992. State and private employees receive virtually identical returns. Cited from Kollo (1993).",
+      "data_source": "Text, Section 5",
+      "coef_variable_name": "schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": null,
+      "sample": "total",
+      "comment": "For both sexes combined. Cited from Rutkowski (1994).",
+      "data_source": "Text, Section 5",
+      "coef_variable_name": "schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": null,
+      "sample": "total",
+      "comment": "Cited from Rutkowski (1994). Increased returns mainly driven by wage gains of university educated workers in the private sector.",
+      "data_source": "Text, Section 5",
+      "coef_variable_name": "schooling"
+    }
+  ]
+}

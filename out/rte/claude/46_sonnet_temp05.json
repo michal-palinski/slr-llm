@@ -1,0 +1,821 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0769,
+      "standard_error": 0.0016,
+      "standard_deviation": null,
+      "n_obs": 29499,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model, 2006-2012 average",
+      "data_source": "Table 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.0016,
+      "standard_deviation": null,
+      "n_obs": 29470,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended with exogenous variables",
+      "data_source": "Table 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0382,
+      "standard_error": 0.0019,
+      "standard_deviation": null,
+      "n_obs": 29470,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended with both exogenous and endogenous variables",
+      "data_source": "Table 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "wage differentials model",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.393,
+      "standard_error": 0.0082,
+      "standard_deviation": null,
+      "n_obs": 29499,
+      "reference_category": "Secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard model",
+      "data_source": "Table 2",
+      "coef_variable_name": "Higher education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "wage differentials model",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0904,
+      "standard_error": 0.0123,
+      "standard_deviation": null,
+      "n_obs": 29499,
+      "reference_category": "Secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard model",
+      "data_source": "Table 2",
+      "coef_variable_name": "Lower than secondary education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "wage differentials model",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3984,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 29470,
+      "reference_category": "Secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended with exogenous variables",
+      "data_source": "Table 2",
+      "coef_variable_name": "Higher education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "wage differentials model",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1121,
+      "standard_error": 0.0116,
+      "standard_deviation": null,
+      "n_obs": 29470,
+      "reference_category": "Secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended with exogenous variables",
+      "data_source": "Table 2",
+      "coef_variable_name": "Lower than secondary education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "wage differentials model",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2095,
+      "standard_error": 0.0096,
+      "standard_deviation": null,
+      "n_obs": 29470,
+      "reference_category": "Secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended with both exogenous and endogenous variables",
+      "data_source": "Table 2",
+      "coef_variable_name": "Higher education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "wage differentials model",
+      "year": 2012,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0436,
+      "standard_error": 0.0114,
+      "standard_deviation": null,
+      "n_obs": 29470,
+      "reference_category": "Secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended with both exogenous and endogenous variables",
+      "data_source": "Table 2",
+      "coef_variable_name": "Lower than secondary education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0588,
+      "standard_error": 0.0033,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model, subsample with parental education data",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0639,
+      "standard_error": 0.0033,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended model with exogenous factors, subsample with parental education data",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0509,
+      "standard_error": 0.0034,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Mincer model with parents' education as control variable, standard model",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0589,
+      "standard_error": 0.0034,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Mincer model with parents' education as control variable, extended model with exogenous factors",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "IV",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.144,
+      "standard_error": 0.0113,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "IV model using parents' years of schooling as instrument, standard model",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "IV",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1214,
+      "standard_error": 0.0108,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "IV model using parents' years of schooling as instrument, extended model with exogenous factors",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0794,
+      "standard_error": 0.0021,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model, subsample with spouse education data",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0835,
+      "standard_error": 0.0021,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended model with exogenous factors, subsample with spouse education data",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0636,
+      "standard_error": 0.0022,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Mincer model with spouses' education as control variable, standard model",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0739,
+      "standard_error": 0.0022,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Mincer model with spouses' education as control variable, extended model with exogenous factors",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "IV",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1917,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "IV model using spouses' years of schooling as instrument, standard model",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "IV",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1479,
+      "standard_error": 0.0059,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "IV model using spouses' years of schooling as instrument, extended model with exogenous factors",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0769,
+      "standard_error": 0.0016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.0016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Extended model with exogenous factors",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "IV",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1507,
+      "standard_error": 0.0049,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "IV model using binary variable = 1 if individual finished education before 1990, standard model",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "IV",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1428,
+      "standard_error": 0.0051,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "IV model using binary variable = 1 if individual finished education before 1990, extended model with exogenous factors",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2006,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0617,
+      "standard_error": 0.0046,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0692,
+      "standard_error": 0.0031,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2008,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0886,
+      "standard_error": 0.0043,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2009,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0934,
+      "standard_error": 0.0045,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2010,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0736,
+      "standard_error": 0.0041,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.076,
+      "standard_error": 0.0041,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0762,
+      "standard_error": 0.0039,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": 14192,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1,
+      "standard_error": 0.0022,
+      "standard_deviation": null,
+      "n_obs": 15307,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Standard Mincer model",
+      "data_source": "Table A4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0168,
+      "standard_error": 0.0062,
+      "standard_deviation": null,
+      "n_obs": 1830,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group <25",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0667,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 6014,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 25-34",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0917,
+      "standard_error": 0.0034,
+      "standard_deviation": null,
+      "n_obs": 7632,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 35-44",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0868,
+      "standard_error": 0.0033,
+      "standard_deviation": null,
+      "n_obs": 8545,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 45-54",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0873,
+      "standard_error": 0.0039,
+      "standard_deviation": null,
+      "n_obs": 5478,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 55-64",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0809,
+      "standard_error": 0.0018,
+      "standard_deviation": null,
+      "n_obs": 25353,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Citizens of Latvia",
+      "data_source": "Table A8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0378,
+      "standard_error": 0.0045,
+      "standard_deviation": null,
+      "n_obs": 4146,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Non-citizens of Latvia; other country citizens",
+      "data_source": "Table A8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.0017,
+      "standard_deviation": null,
+      "n_obs": 26132,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Born in Latvia",
+      "data_source": "Table A8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2012,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0586,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 3367,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Born in other countries",
+      "data_source": "Table A8",
+      "coef_variable_name": "Years of schooling"
+    }
+  ]
+}

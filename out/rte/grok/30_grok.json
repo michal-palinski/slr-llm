@@ -1,0 +1,340 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.039,
+      "standard_error": 0.0382,
+      "sample_size": 5503,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.081,
+      "standard_error": 0.0372,
+      "sample_size": 5503,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.105,
+      "standard_error": 0.0383,
+      "sample_size": 5503,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.186,
+      "standard_error": 0.0412,
+      "sample_size": 5503,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "year": 1992,
+      "coefficient": 0.104,
+      "standard_error": 0.0671,
+      "sample_size": 6327,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1992,
+      "coefficient": 0.095,
+      "standard_error": 0.0446,
+      "sample_size": 6327,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1992,
+      "coefficient": 0.217,
+      "standard_error": 0.047,
+      "sample_size": 6327,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1992,
+      "coefficient": 0.311,
+      "standard_error": 0.0479,
+      "sample_size": 6327,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "year": 1993,
+      "coefficient": 0.12,
+      "standard_error": 0.0296,
+      "sample_size": 5852,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1993,
+      "coefficient": 0.249,
+      "standard_error": 0.0464,
+      "sample_size": 5852,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1993,
+      "coefficient": 0.33,
+      "standard_error": 0.0482,
+      "sample_size": 5852,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1993,
+      "coefficient": 0.542,
+      "standard_error": 0.0541,
+      "sample_size": 5852,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.102,
+      "standard_error": 0.0488,
+      "sample_size": 5666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.184,
+      "standard_error": 0.0473,
+      "sample_size": 5666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.367,
+      "standard_error": 0.0505,
+      "sample_size": 5666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.631,
+      "standard_error": 0.0583,
+      "sample_size": 5666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "year": 1995,
+      "coefficient": 0.14,
+      "standard_error": 0.056,
+      "sample_size": 5809,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1995,
+      "coefficient": 0.25,
+      "standard_error": 0.0543,
+      "sample_size": 5809,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1995,
+      "coefficient": 0.373,
+      "standard_error": 0.0551,
+      "sample_size": 5809,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1995,
+      "coefficient": 0.66,
+      "standard_error": 0.0616,
+      "sample_size": 5809,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.172,
+      "standard_error": 0.1933,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "experience cohort 0-10 years",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    }
+  ]
+}

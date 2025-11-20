@@ -1,0 +1,2276 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "The marginal return to a year of education, from Brainerd (1998) as cited in this paper.",
+      "data_source": "Page 22",
+      "coef_variable_name": "a year of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.067,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "The marginal return to a year of education, from Brainerd (1998) as cited in this paper.",
+      "data_source": "Page 22",
+      "coef_variable_name": "a year of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "The marginal return to a year of education, from Brainerd (1998) as cited in this paper.",
+      "data_source": "Page 22",
+      "coef_variable_name": "a year of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.096,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "The marginal return to a year of education, from Brainerd (1998) as cited in this paper.",
+      "data_source": "Page 22",
+      "coef_variable_name": "a year of education"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.368,
+      "standard_error": 0.009,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.225,
+      "standard_error": 0.027,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.18,
+      "standard_error": 0.007,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.132,
+      "standard_error": 0.007,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.383,
+      "standard_error": 0.009,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.229,
+      "standard_error": 0.025,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.205,
+      "standard_error": 0.007,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.135,
+      "standard_error": 0.007,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.43,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.27,
+      "standard_error": 0.032,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.209,
+      "standard_error": 0.008,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.115,
+      "standard_error": 0.007,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.497,
+      "standard_error": 0.011,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.394,
+      "standard_error": 0.031,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.238,
+      "standard_error": 0.008,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.106,
+      "standard_error": 0.008,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.55,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.408,
+      "standard_error": 0.034,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.276,
+      "standard_error": 0.008,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.112,
+      "standard_error": 0.008,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.527,
+      "standard_error": 0.018,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.334,
+      "standard_error": 0.058,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.264,
+      "standard_error": 0.014,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.12,
+      "standard_error": 0.014,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log quarterly real labor income for 1985-1992. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.636,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.349,
+      "standard_error": 0.014,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.306,
+      "standard_error": 0.008,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.149,
+      "standard_error": 0.008,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.632,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.348,
+      "standard_error": 0.015,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.308,
+      "standard_error": 0.008,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.151,
+      "standard_error": 0.008,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.683,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.386,
+      "standard_error": 0.014,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.343,
+      "standard_error": 0.008,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.165,
+      "standard_error": 0.008,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The excluded education dummy is for primary school degree. The sample includes employed workers between the ages of 18 and 60, who report labor income as their primary source of income. The dependent variable is log monthly real income for 1994-1996. Robust standard errors are reported in parentheses. An asterisk indicates statistical significance at the 5 percent level.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.475,
+      "standard_error": null,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "College"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.306,
+      "standard_error": null,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.224,
+      "standard_error": null,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.128,
+      "standard_error": null,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.553,
+      "standard_error": null,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "College"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.417,
+      "standard_error": null,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.264,
+      "standard_error": null,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.107,
+      "standard_error": null,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.705,
+      "standard_error": null,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "College"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.402,
+      "standard_error": null,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.334,
+      "standard_error": null,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.153,
+      "standard_error": null,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Regression specification includes industry dummies. Primary education is the omitted category.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Vocational training"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.41,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.23,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.39,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.21,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.38,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.18,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.38,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.17,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.35,
+      "standard_error": 0.02,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.16,
+      "standard_error": 0.01,
+      "sample_size": 19666,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.39,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.24,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.38,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.22,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.39,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.2,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.39,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.2,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.39,
+      "standard_error": 0.02,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1988,
+      "coefficient": 0.2,
+      "standard_error": 0.01,
+      "sample_size": 21114,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.42,
+      "standard_error": 0.02,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.22,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.43,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.21,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.45,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.21,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.45,
+      "standard_error": 0.02,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.2,
+      "standard_error": 0.01,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.43,
+      "standard_error": 0.02,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1989,
+      "coefficient": 0.22,
+      "standard_error": 0.02,
+      "sample_size": 20787,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.49,
+      "standard_error": 0.02,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.26,
+      "standard_error": 0.01,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.5,
+      "standard_error": 0.01,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.25,
+      "standard_error": 0.01,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.51,
+      "standard_error": 0.02,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.23,
+      "standard_error": 0.01,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.53,
+      "standard_error": 0.02,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.23,
+      "standard_error": 0.01,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.53,
+      "standard_error": 0.02,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1990,
+      "coefficient": 0.24,
+      "standard_error": 0.01,
+      "sample_size": 20685,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.53,
+      "standard_error": 0.02,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.26,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.53,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.26,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.56,
+      "standard_error": 0.02,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.28,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.59,
+      "standard_error": 0.02,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.29,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.62,
+      "standard_error": 0.02,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.33,
+      "standard_error": 0.01,
+      "sample_size": 19025,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.5,
+      "standard_error": 0.03,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.24,
+      "standard_error": 0.03,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.51,
+      "standard_error": 0.02,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.25,
+      "standard_error": 0.01,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.52,
+      "standard_error": 0.03,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.26,
+      "standard_error": 0.02,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.59,
+      "standard_error": 0.03,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.3,
+      "standard_error": 0.02,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.58,
+      "standard_error": 0.03,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.31,
+      "standard_error": 0.03,
+      "sample_size": 7259,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.61,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.33,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.6,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.32,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.63,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.32,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.69,
+      "standard_error": 0.02,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.33,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.75,
+      "standard_error": 0.02,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.36,
+      "standard_error": 0.01,
+      "sample_size": 26095,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.62,
+      "standard_error": 0.02,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.34,
+      "standard_error": 0.02,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.61,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.33,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.65,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.33,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.69,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.33,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.73,
+      "standard_error": 0.02,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.34,
+      "standard_error": 0.01,
+      "sample_size": 26316,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.69,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.39,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.10)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.65,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.36,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.25)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.67,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.36,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.50)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.75,
+      "standard_error": 0.02,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.37,
+      "standard_error": 0.01,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.75)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.79,
+      "standard_error": 0.02,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.37,
+      "standard_error": 0.02,
+      "sample_size": 26165,
+      "sample": "total",
+      "estimation_method": "Quantile regression (quantile = 0.90)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "COL-college degree; HS-high school degree. The full set of regressors included four education dummies, experience and its square, and dummies for gender, urban residence and employment in the private sector. The dependent variable is log real quarterly (monthly for 1994-1996) labor income. The excluded education dummy is for primary school degree. Bootstrapped robust standard errors are reported in parentheses below the coefficient estimates.",
+      "data_source": "Table 7",
+      "coef_variable_name": "High school degree"
+    }
+  ]
+}

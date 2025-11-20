@@ -1,0 +1,151 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1888,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Estonian sample, significance at two-tailed 5 per cent level",
+      "data_source": "Table 3",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.001,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 727,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Russian sample, not statistically significant",
+      "data_source": "Table 3",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1600,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Estonian sample, significance at two-tailed 1 per cent level",
+      "data_source": "Table 4",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 614,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Russian sample (aggregated), significance at two-tailed 1 per cent level",
+      "data_source": "Table 4",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1600,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Estonian sample, significance at two-tailed 1 per cent level",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 264,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Estonian born Russian sample, significance at two-tailed 1 per cent level",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 350,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Non-Estonian born Russian sample, significance at two-tailed 5 per cent level",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    }
+  ]
+}

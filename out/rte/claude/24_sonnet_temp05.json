@@ -1,0 +1,460 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.007,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Pooled regression with education, experience, employer size, sector, and other control variables, including occupation",
+      "data_source": "Table A1",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile (median)",
+      "data_source": "Table A1",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.009,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 10066,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A1",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.013,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Pooled regression with education, experience, employer size, sector, and other control variables, including occupation",
+      "data_source": "Table A2",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.01,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "10th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.011,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "25th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.014,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "50th quantile (median)",
+      "data_source": "Table A2",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "75th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 9202,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "90th quantile",
+      "data_source": "Table A2",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 4140,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Women only regression",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.009,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 4140,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Women only, 10th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.009,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 4140,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Women only, 25th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 4140,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Women only, 50th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.009,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 4140,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Women only, 75th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 4140,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Women only, 90th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "OLS",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.017,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 5062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Men only regression",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.013,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 5062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Men only, 10th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 5062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Men only, 25th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.019,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 5062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Men only, 50th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 5062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Men only, 75th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": "QR",
+      "year": 2005,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.022,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 5062,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Men only, 90th quantile",
+      "data_source": "Table 5",
+      "coef_variable_name": "Experience"
+    }
+  ]
+}

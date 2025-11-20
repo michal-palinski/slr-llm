@@ -1,0 +1,596 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 2005,
+      "coefficient": 44.1,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": 33.6,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": 55.5,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 60.7,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 45.3,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2005,
+      "coefficient": 60.8,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2005,
+      "coefficient": 30.5,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 35.14,
+      "standard_error": null,
+      "sample_size": 2229,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 30.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Latvians",
+      "data_source": "Section 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 38.0,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "ethnic minorities",
+      "data_source": "Section 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 37.13,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 33.08,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 29.46,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Latgale",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 35.83,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Zemgale",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 42.83,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Kurzeme",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 35.08,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Vidzeme",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 34.78,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Riga",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 51.65,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Agriculture, Forestry and Fishery",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 31.81,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Energy industry",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 32.87,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Trade, Accommodation and Food services",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 24.12,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Transport and Information services",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 32.57,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Finance, Insurance, Science and Administrative services",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 42.62,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Real estate",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 40.36,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Public administration and Defence",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 42.41,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Education",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 54.56,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Health and Social care",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 24.86,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Other",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 40.93,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Riga",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 25.77,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Riga",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 32.15,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Vidzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 41.18,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Vidzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 40.7,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Kurzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 46.79,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Kurzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 38.93,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Zemgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 29.17,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Zemgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 28.84,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Latgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 31.37,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Latgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    }
+  ]
+}

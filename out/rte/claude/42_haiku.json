@@ -1,0 +1,1537 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1955,
+      "reference_category": "people working outside Prague, whose earnings are net of tax and child benefits, and who work in agriculture",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional estimates for communism",
+      "data_source": "Table A3",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "people working outside Prague, whose earnings are net of tax and child benefits, and who work in agriculture",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional estimates for transition period",
+      "data_source": "Table A3",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "people working outside Prague, whose earnings are net of tax and child benefits, and who work in agriculture",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "State sector (SOEs and public administration) in transition",
+      "data_source": "Table A3",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "people working outside Prague, whose earnings are net of tax and child benefits, and who work in agriculture",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Privatized firms in transition",
+      "data_source": "Table A3",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "people working outside Prague, whose earnings are net of tax and child benefits, and who work in agriculture",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "De novo private firms in transition",
+      "data_source": "Table A3",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.017,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1285,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Time-varying coefficients model, base coefficient as of January 1991 for communism (1955-1989 job start data)",
+      "data_source": "Table A6",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.022,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 2107,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Time-varying coefficients model, base coefficient as of January 1991 for transition (1991-1996 job start data)",
+      "data_source": "Table A6",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 483,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Time-varying coefficients model for State sector (SOEs and public administration), base coefficient as of January 1991",
+      "data_source": "Table A6",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 1045,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Time-varying coefficients model for Privatized firms, base coefficient as of January 1991",
+      "data_source": "Table A6",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 579,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Time-varying coefficients model for De novo private firms, base coefficient as of January 1991",
+      "data_source": "Table A6",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": 0.051,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (2 years) in communism",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.094,
+      "standard_error": 0.057,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (2 years) in transition",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.129,
+      "standard_error": 0.121,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (2 years) in State sector",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.114,
+      "standard_error": 0.065,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (2 years) in Privatized firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": 0.137,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (2 years) in De novo private firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_2_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.077,
+      "standard_error": 0.037,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (3 years) in communism",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": 0.049,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (3 years) in transition",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.097,
+      "standard_error": 0.105,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (3 years) in State sector",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.156,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (3 years) in Privatized firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.065,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Apprentices (3 years) in De novo private firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "apprentice_3_years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.137,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) in communism",
+      "data_source": "Table A4",
+      "coef_variable_name": "vocational_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.323,
+      "standard_error": 0.05,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) in transition",
+      "data_source": "Table A4",
+      "coef_variable_name": "vocational_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.323,
+      "standard_error": 0.105,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) in State sector",
+      "data_source": "Table A4",
+      "coef_variable_name": "vocational_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) in Privatized firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "vocational_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.249,
+      "standard_error": 0.118,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Vocational high school (4 years) in De novo private firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "vocational_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.153,
+      "standard_error": 0.081,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) in communism",
+      "data_source": "Table A4",
+      "coef_variable_name": "academic_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.382,
+      "standard_error": 0.102,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) in transition",
+      "data_source": "Table A4",
+      "coef_variable_name": "academic_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.401,
+      "standard_error": 0.142,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) in State sector",
+      "data_source": "Table A4",
+      "coef_variable_name": "academic_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.266,
+      "standard_error": 0.164,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) in Privatized firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "academic_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.342,
+      "standard_error": 0.309,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Academic high school (4 years) in De novo private firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "academic_hs"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.279,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University in communism",
+      "data_source": "Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.552,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University in transition",
+      "data_source": "Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.476,
+      "standard_error": 0.115,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University in State sector",
+      "data_source": "Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.673,
+      "standard_error": 0.072,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University in Privatized firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.599,
+      "standard_error": 0.133,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "University in De novo private firms",
+      "data_source": "Table A4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "people working outside Prague, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Imputed years of education in communism",
+      "data_source": "Table 7",
+      "coef_variable_name": "imputed_years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1610,
+      "reference_category": "people working outside Prague, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Imputed years of education in transition",
+      "data_source": "Table 7",
+      "coef_variable_name": "imputed_years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1934,
+      "reference_category": "people working outside Prague, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Additional year of schooling above any degree in communism",
+      "data_source": "Table 7",
+      "coef_variable_name": "additional_years_no_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 1610,
+      "reference_category": "people working outside Prague, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Additional year of schooling above any degree in transition",
+      "data_source": "Table 7",
+      "coef_variable_name": "additional_years_no_degree"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Years of education in regression with sheepskin effects in communism",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Years of education in regression with sheepskin effects in transition",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Years of education in regression with sheepskin effects for State sector",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.002,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Years of education in regression with sheepskin effects for Privatized firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Years of education in regression with sheepskin effects for De novo private firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.052,
+      "standard_error": 0.054,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (1-2 years) in communism",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_1_2_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.058,
+      "standard_error": 0.061,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (1-2 years) in transition",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_1_2_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": 0.119,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (1-2 years) in State sector",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_1_2_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": 0.071,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (1-2 years) in Privatized firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_1_2_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": 0.142,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (1-2 years) in De novo private firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_1_2_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.06,
+      "standard_error": 0.043,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (3-4 years) in communism",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_3_4_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.056,
+      "standard_error": 0.055,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (3-4 years) in transition",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_3_4_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.001,
+      "standard_error": 0.106,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (3-4 years) in State sector",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_3_4_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": 0.067,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (3-4 years) in Privatized firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_3_4_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.066,
+      "standard_error": 0.129,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for apprentices (3-4 years) in De novo private firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "apprentice_3_4_years_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1,
+      "standard_error": 0.052,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for vocational high school (4 years) in communism",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.209,
+      "standard_error": 0.062,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for vocational high school (4 years) in transition",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.176,
+      "standard_error": 0.113,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for vocational high school (4 years) in State sector",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.318,
+      "standard_error": 0.077,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for vocational high school (4 years) in Privatized firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": 0.143,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for vocational high school (4 years) in De novo private firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "vocational_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.108,
+      "standard_error": 0.088,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for academic high school (4 years) in communism",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.271,
+      "standard_error": 0.112,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for academic high school (4 years) in transition",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.247,
+      "standard_error": 0.137,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for academic high school (4 years) in State sector",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.257,
+      "standard_error": 0.17,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for academic high school (4 years) in Privatized firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.343,
+      "standard_error": 0.316,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for academic high school (4 years) in De novo private firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "academic_hs_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.229,
+      "standard_error": 0.078,
+      "standard_deviation": null,
+      "n_obs": 1951,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for university in communism",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": 0.093,
+      "standard_deviation": null,
+      "n_obs": 1627,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for university in transition",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.144,
+      "standard_error": 0.155,
+      "standard_deviation": null,
+      "n_obs": 384,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for university in State sector",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.655,
+      "standard_error": 0.132,
+      "standard_deviation": null,
+      "n_obs": 504,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for university in Privatized firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.601,
+      "standard_error": 0.199,
+      "standard_deviation": null,
+      "n_obs": 604,
+      "reference_category": "junior high school graduates working outside Prague in agriculture, earnings net of tax and child benefits",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Sheepskin effect for university in De novo private firms",
+      "data_source": "Table 6",
+      "coef_variable_name": "university_sheepskin"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional estimate from Chase (1998) for Czech Republic, 1984",
+      "data_source": "Table 2",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional estimate from Chase (1998) for Czech Republic, 1993",
+      "data_source": "Table 2",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional estimate from Flanagan (1998) for Czech Republic, communism 1989",
+      "data_source": "Table 2",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Cross-sectional estimate from Flanagan (1998) for Czech Republic, 1996",
+      "data_source": "Table 2",
+      "coef_variable_name": "education"
+    }
+  ]
+}

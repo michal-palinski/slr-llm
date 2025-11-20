@@ -1,0 +1,244 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.083,
+      "standard_error": 0.008,
+      "sample_size": 1154,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 1: actual years of schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.074,
+      "standard_error": 0.008,
+      "sample_size": 1154,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 2: quality-adjusted years of schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.072,
+      "standard_error": 0.008,
+      "sample_size": 1154,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 3: quality-adjusted schooling controlling for literacy",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "sample_size": 1154,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 4: actual years of schooling controlling for literacy",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.061,
+      "standard_error": 0.018,
+      "sample_size": 1154,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 5: quality-adjusted schooling controlling for ability, IMR, mother's education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.077,
+      "standard_error": 0.009,
+      "sample_size": 896,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 1: actual years of schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.093,
+      "standard_error": 0.011,
+      "sample_size": 896,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 2: quality-adjusted years of schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.082,
+      "standard_error": 0.012,
+      "sample_size": 896,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 3: quality-adjusted schooling controlling for literacy",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.069,
+      "standard_error": 0.009,
+      "sample_size": 896,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 4: actual years of schooling controlling for literacy",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.039,
+      "standard_error": 0.02,
+      "sample_size": 896,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 5: quality-adjusted schooling controlling for ability, IMR, mother's education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.062,
+      "standard_error": 0.007,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 1: actual years of schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.074,
+      "standard_error": 0.008,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 2: quality-adjusted years of schooling",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 3: quality-adjusted schooling controlling for literacy",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.054,
+      "standard_error": 0.008,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 4: actual years of schooling controlling for literacy",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.044,
+      "standard_error": 0.016,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 5: quality-adjusted schooling controlling for ability, IMR, mother's education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Quality-adjusted schooling"
+    }
+  ]
+}

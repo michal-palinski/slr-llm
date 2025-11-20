@@ -1,0 +1,244 @@
+{
+  "estimates": [
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": -0.0019,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient of the variable 'years of education' for the extended Mincerian model, as reported in the abstract and main text (page 10).",
+      "data_source": "Abstract; Page 10",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.0061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient of the variable 'years of education' for the extended Mincerian model, as reported in the abstract and main text (page 10).",
+      "data_source": "Abstract; Page 10",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.081652,
+      "standard_error": null,
+      "sample_size": 16570,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient of the variable 'years of education' for the extended Mincerian model, as reported in the abstract and main text (page 10), corresponding to 8.16% from page 8.",
+      "data_source": "Abstract; Page 10",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.0469,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient of 'additional year of education' reported by Pauna (2009) for men, cited in the main text on page 2.",
+      "data_source": "Page 2",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.0409,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient of 'additional year of education' reported by Pauna (2009) for women, cited in the main text on page 2.",
+      "data_source": "Page 2",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.0061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient of 'additional year of education' reported by Pauna (2009) for the total sample, cited in the main text on page 2.",
+      "data_source": "Page 2",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.11297,
+      "standard_error": 0.00152525,
+      "sample_size": 16570,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from the author's 'limited Mincerian model' results for the total sample. An additional year of education increases the logarithm of revenues by 11.29%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.107939,
+      "standard_error": 0.0019899,
+      "sample_size": 9500,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from the author's 'limited Mincerian model' results for males. An additional year of education increases the logarithm of revenues by 10.79%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2009,
+      "coefficient": 0.130083,
+      "standard_error": 0.0023045,
+      "sample_size": 7070,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from the author's 'limited Mincerian model' results for females. An additional year of education increases the logarithm of revenues by 13%.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": 0.059572,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from Pauna (2009) for males, 1995, using the 'limited Mincerian model'.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": 0.071893,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from Pauna (2009) for females, 1995, using the 'limited Mincerian model'.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": -0.01232,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from Pauna (2009) for the total sample, 1995, using the 'limited Mincerian model'. The coefficient was negative, contradicting fundamentals of the Mincerian model.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.083016,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from Pauna (2009) for males, 2000, using the 'limited Mincerian model'.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.097562,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from Pauna (2009) for females, 2000, using the 'limited Mincerian model'.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": -0.01455,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Coefficient for 'Years of education' from Pauna (2009) for the total sample, 2000, using the 'limited Mincerian model'. The coefficient was negative, contradicting fundamentals of the Mincerian model.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2013,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 2389,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Full-time employed workers aged 15-64. Literacy score standardized within country.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_schooling"
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2014,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "PIAAC pooled sample includes Lithuania. Returns to years of schooling when literacy skills included.",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_schooling"
+    }
+  ]
+}

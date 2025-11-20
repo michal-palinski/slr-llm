@@ -1,0 +1,1252 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": 0.006066536203522505,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.071,
+      "standard_error": 0.1,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.173,
+      "standard_error": 0.05785953177257525,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.104,
+      "standard_error": 0.04193548387096774,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.078,
+      "standard_error": 0.04262295081967213,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.221,
+      "standard_error": 0.08565891472868219,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.083,
+      "standard_error": 0.04256410256410256,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.016,
+      "standard_error": 0.1,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.122,
+      "standard_error": 0.05837320574162679,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.097,
+      "standard_error": 0.04217391304347826,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.043,
+      "standard_error": 0.04387755102040816,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.233,
+      "standard_error": 0.08472727272727273,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.06,
+      "standard_error": 0.04580152671755725,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.066,
+      "standard_error": 0.006346153846153846,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.352,
+      "standard_error": 0.1032258064516129,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.321,
+      "standard_error": 0.06618556701030928,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.15,
+      "standard_error": 0.04285714285714286,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.194,
+      "standard_error": 0.04189999999999999,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.158,
+      "standard_error": 0.08633879781420765,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.161,
+      "standard_error": 0.04045226130653266,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.161,
+      "standard_error": 0.09640718562874252,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.075,
+      "standard_error": 0.0635593220338983,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.058,
+      "standard_error": 0.04142857142857143,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.075,
+      "standard_error": 0.04076086956521739,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.116,
+      "standard_error": 0.07945205479452054,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.081,
+      "standard_error": 0.0413265306122449,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.067,
+      "standard_error": 0.007219827586206896,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.373,
+      "standard_error": 0.13563636363636364,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.27,
+      "standard_error": 0.07258064516129031,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.102,
+      "standard_error": 0.04744186046511628,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.13,
+      "standard_error": 0.045614035087719294,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.124,
+      "standard_error": 0.09117647058823529,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.216,
+      "standard_error": 0.0445360824742268,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.086,
+      "standard_error": 0.1246376811594203,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.038,
+      "standard_error": 0.06785714285714285,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.035,
+      "standard_error": 0.04487179487179487,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.039,
+      "standard_error": 0.04431818181818182,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.123,
+      "standard_error": 0.0831081081081081,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.06,
+      "standard_error": 0.04580152671755725,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.054,
+      "standard_error": 0.006178489702517162,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.141,
+      "standard_error": 0.15161290322580645,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.076,
+      "standard_error": 0.05714285714285714,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.129,
+      "standard_error": 0.03675213675213675,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.08,
+      "standard_error": 0.0427807486631016,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.038,
+      "standard_error": 0.09047619047619047,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.206,
+      "standard_error": 0.03509370017035775,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.042,
+      "standard_error": 0.15,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.0004,
+      "standard_error": 0.04,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.101,
+      "standard_error": 0.03869731800766284,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": -0.045,
+      "standard_error": 0.045,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.006,
+      "standard_error": 0.08571428571428572,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.144,
+      "standard_error": 0.03860589812332439,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.074,
+      "standard_error": 0.005606060606060606,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.196,
+      "standard_error": 0.11073446327683616,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.311,
+      "standard_error": 0.06207584830339321,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.152,
+      "standard_error": 0.03318777292576419,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.037,
+      "standard_error": 0.03775510204081632,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.197,
+      "standard_error": 0.0788,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.254,
+      "standard_error": 0.02791208791208791,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.025,
+      "standard_error": 0.10869565217391304,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.116,
+      "standard_error": 0.06373626373626373,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.038,
+      "standard_error": 0.035849056603773584,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": -0.016,
+      "standard_error": 0.041025641025641026,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.194,
+      "standard_error": 0.0754863813229572,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.205,
+      "standard_error": 0.028314917127071824,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.096,
+      "standard_error": 0.006274509803921569,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.305,
+      "standard_error": 0.14186046511627906,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.387,
+      "standard_error": 0.06730434782608696,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.229,
+      "standard_error": 0.03589341692006269,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.094,
+      "standard_error": 0.04234234234234234,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.211,
+      "standard_error": 0.08339920948616601,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.301,
+      "standard_error": 0.031127197518104527,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.075,
+      "standard_error": 0.13636363636363635,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Primary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.22,
+      "standard_error": 0.06707317073170732,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Incomplete secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.119,
+      "standard_error": 0.0371875,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Secondary education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.022,
+      "standard_error": 0.04230769230769231,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Vocational education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.119,
+      "standard_error": 0.07933333333333333,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "Some university education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.248,
+      "standard_error": 0.031432192648922684,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "t-statistics are reported in parentheses. Omitted variable is specialized secondary education.",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University education"
+    }
+  ]
+}

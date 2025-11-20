@@ -1,0 +1,648 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.046,
+      "standard_error": 0.005,
+      "sample_size": 1985,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "sample_size": 1601,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.058,
+      "standard_error": 0.006,
+      "sample_size": 1658,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.071,
+      "standard_error": 0.004,
+      "sample_size": 2528,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "sample_size": 1548,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "private sector",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.081,
+      "standard_error": 0.005,
+      "sample_size": 980,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "public sector",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.005,
+      "sample_size": 1985,
+      "sample": "total",
+      "estimation_method": "Two-step Heckman",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "selection into employment using indicator for employment at a cooperative farm or at an industry job in 1989",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.078,
+      "standard_error": 0.023,
+      "sample_size": 99,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "same industry as in 1989, restricted to individuals who completed education by 1989",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.046,
+      "standard_error": 0.005,
+      "sample_size": 1691,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "different industry from 1989, restricted to individuals who completed education by 1989",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "20–29-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.059,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "30–39-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.031,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "40–49-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.027,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "50–59-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.1,
+      "standard_error": 0.028,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "20–29-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.047,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "30–39-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.039,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "40–49-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.036,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "50–59-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.068,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "20–29-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.067,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "30–39-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.073,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "40–49-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.039,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "50–59-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.068,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "20–29-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.08,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "30–39-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.085,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "40–49-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.071,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "50–59-year-olds",
+      "data_source": "Table 7",
+      "coef_variable_name": "return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 20–29",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.089,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 22–31 (20–29 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.07,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 26–35 (20–29 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.07,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 28–37 (20–29 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.059,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 30–39",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.054,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 32–41 (30–39 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.04,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 36–45 (30–39 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.078,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 38–47 (30–39 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.031,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 40–49",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.046,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 42–51 (40–49 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.073,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 46–55 (40–49 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.076,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Cohort age 48–57 (40–49 in 1995)",
+      "data_source": "Table 8",
+      "coef_variable_name": "Return to an additional year of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 0.088,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "citing Flabbi et al. (2007)",
+      "data_source": "p.7",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Hungary",
+      "year": 2003,
+      "coefficient": 0.111,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "citing Flabbi et al. (2007)",
+      "data_source": "p.7",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.079,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "citing Flabbi et al. (2007)",
+      "data_source": "p.7",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.106,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": null,
+      "comment": "citing Flabbi et al. (2007)",
+      "data_source": "p.7",
+      "coef_variable_name": null
+    }
+  ]
+}

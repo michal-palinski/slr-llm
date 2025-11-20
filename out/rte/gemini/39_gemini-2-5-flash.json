@@ -1,0 +1,1332 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Private rate of return for an additional year of education.",
+      "data_source": "Page 3, Clark (2000) citing Vecernik",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.057,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Private rate of return for an additional year of education.",
+      "data_source": "Page 3, Clark (2000) citing Vecernik",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return for an additional year of education prior to transition.",
+      "data_source": "Page 3, Rutkowski (1996)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Return for an additional year of education very soon after start of transition.",
+      "data_source": "Page 4, Rutkowski (1996)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.053,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Rate reached after start of transition.",
+      "data_source": "Page 4, Clark (2000) citing Vecernik",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.067,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Rate reached after start of transition.",
+      "data_source": "Page 4, Clark (2000) citing Vecernik",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Rate of return to education.",
+      "data_source": "Page 4, Campos and Jolliffe (2004)",
+      "coef_variable_name": "rate of return to education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.113,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Rate of return to education.",
+      "data_source": "Page 4, Campos and Jolliffe (2004)",
+      "coef_variable_name": "rate of return to education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Chase (1997)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Clark (2000) (according to Vecernik)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1988,
+      "coefficient": 0.057,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Clark (2000) (according to Vecernik)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.053,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Clark (2000) (according to Vecernik)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.067,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Clark (2000) (according to Vecernik)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Poland",
+      "year": 1987,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Rutkowski (1996)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.075,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Rutkowski (1996)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.064,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Campos and Jolliffe (2004)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.113,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Campos and Jolliffe (2004)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Human Development Report, Slovenia (1998)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1983,
+      "coefficient": 0.033,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Human Development Report, Slovenia (1998)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.055,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Human Development Report, Slovenia (1998)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table 2, Human Development Report, Slovenia (1998)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.032,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Period: 1992-99",
+      "data_source": "Table 2, Cheidvasser and Benítez-Silva (2007)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Period: 1992-99",
+      "data_source": "Table 2, Cheidvasser and Benítez-Silva (2007)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Period: 1992-99",
+      "data_source": "Table 2, Cheidvasser and Benítez-Silva (2007)",
+      "coef_variable_name": "additional year of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0494,
+      "standard_error": 0.0028,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Basic equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0513,
+      "standard_error": 0.0027,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Basic equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0373,
+      "standard_error": 0.0072,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0336,
+      "standard_error": 0.0078,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0139,
+      "standard_error": 0.0428,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": -0.0943,
+      "standard_error": 0.0538,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": -0.0348,
+      "standard_error": 0.0342,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0249,
+      "standard_error": 0.0359,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0991,
+      "standard_error": 0.0327,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.1177,
+      "standard_error": 0.0295,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0867,
+      "standard_error": 0.038,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0887,
+      "standard_error": 0.0334,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.1659,
+      "standard_error": 0.0764,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": -0.032,
+      "standard_error": 0.0683,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0372,
+      "standard_error": 0.0072,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0334,
+      "standard_error": 0.0078,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0136,
+      "standard_error": 0.0428,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": -0.0924,
+      "standard_error": 0.0535,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": -0.0343,
+      "standard_error": 0.0342,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0257,
+      "standard_error": 0.0358,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0991,
+      "standard_error": 0.0327,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.1183,
+      "standard_error": 0.0294,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0871,
+      "standard_error": 0.038,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.0893,
+      "standard_error": 0.0333,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.1651,
+      "standard_error": 0.0763,
+      "sample_size": 2873,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": -0.0322,
+      "standard_error": 0.0683,
+      "sample_size": 2316,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0624,
+      "standard_error": 0.0021,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Basic equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0781,
+      "standard_error": 0.002,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Basic equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0266,
+      "standard_error": 0.0064,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": -0.0725,
+      "standard_error": 0.038,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": -0.1019,
+      "standard_error": 0.0458,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0596,
+      "standard_error": 0.026,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0088,
+      "standard_error": 0.0273,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1852,
+      "standard_error": 0.0252,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1402,
+      "standard_error": 0.0224,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1318,
+      "standard_error": 0.0266,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1041,
+      "standard_error": 0.0229,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0818,
+      "standard_error": 0.0578,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0689,
+      "standard_error": 0.0584,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented equations.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0275,
+      "standard_error": 0.0064,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": -0.0737,
+      "standard_error": 0.0381,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": -0.1007,
+      "standard_error": 0.0458,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Elementary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0539,
+      "standard_error": 0.026,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 5% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0074,
+      "standard_error": 0.0274,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary school"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1803,
+      "standard_error": 0.0253,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1422,
+      "standard_error": 0.0224,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 1% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "Non-university college"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1315,
+      "standard_error": 0.0267,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.1021,
+      "standard_error": 0.0229,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only. Significant at 10% level",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.0816,
+      "standard_error": 0.0579,
+      "sample_size": 5834,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.07,
+      "standard_error": 0.0585,
+      "sample_size": 4263,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Specification: Augmented-experience only.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Masters and higher"
+    }
+  ]
+}

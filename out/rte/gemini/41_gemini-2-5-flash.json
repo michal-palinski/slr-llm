@@ -1,0 +1,2517 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.039,
+      "standard_error": 0.004,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.068,
+      "standard_error": 0.005,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level).",
+      "data_source": "Table 1",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.066,
+      "standard_error": 0.029,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.156,
+      "standard_error": 0.027,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.124,
+      "standard_error": 0.029,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.197,
+      "standard_error": 0.029,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.384,
+      "standard_error": 0.028,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.315,
+      "standard_error": 0.030,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.103,
+      "standard_error": 0.042,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.368,
+      "standard_error": 0.040,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.359,
+      "standard_error": 0.037,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.365,
+      "standard_error": 0.040,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.645,
+      "standard_error": 0.040,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.610,
+      "standard_error": 0.040,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The coefficients are estimated from separate regressions for years vs. levels. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Base is junior high school.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.072,
+      "standard_error": 0.013,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.081,
+      "standard_error": 0.009,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.068,
+      "standard_error": 0.006,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: State.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.070,
+      "standard_error": 0.011,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Large private.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Small private.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.196,
+      "standard_error": 0.057,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.080,
+      "standard_error": 0.046,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.204,
+      "standard_error": 0.047,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.206,
+      "standard_error": 0.048,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.066,
+      "standard_error": 0.048,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Large private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.184,
+      "standard_error": 0.064,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Small private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.457,
+      "standard_error": 0.049,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.320,
+      "standard_error": 0.054,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.394,
+      "standard_error": 0.050,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.425,
+      "standard_error": 0.044,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.242,
+      "standard_error": 0.052,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Large private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.245,
+      "standard_error": 0.069,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Small private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.352,
+      "standard_error": 0.070,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.413,
+      "standard_error": 0.078,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.341,
+      "standard_error": 0.066,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.388,
+      "standard_error": 0.051,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.297,
+      "standard_error": 0.070,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Large private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.369,
+      "standard_error": 0.077,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Small private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.616,
+      "standard_error": 0.055,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.801,
+      "standard_error": 0.118,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.781,
+      "standard_error": 0.089,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.649,
+      "standard_error": 0.052,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: State. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.703,
+      "standard_error": 0.089,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Large private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.610,
+      "standard_error": 0.087,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. The estimates are based on separate regressions for years vs. levels and for each ownership type. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Ownership type: Small private. Base is junior high school.",
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.006,
+      "standard_error": 0.009,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.024,
+      "standard_error": 0.008,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.021,
+      "standard_error": 0.011,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.039,
+      "standard_error": 0.036,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.091,
+      "standard_error": 0.033,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.070,
+      "standard_error": 0.041,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.165,
+      "standard_error": 0.046,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.286,
+      "standard_error": 0.044,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.237,
+      "standard_error": 0.052,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.076,
+      "standard_error": 0.054,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.229,
+      "standard_error": 0.050,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.284,
+      "standard_error": 0.055,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.320,
+      "standard_error": 0.080,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.451,
+      "standard_error": 0.074,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.444,
+      "standard_error": 0.096,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.020,
+      "standard_error": 0.011,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": -0.012,
+      "standard_error": 0.017,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.037,
+      "standard_error": 0.014,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.036,
+      "standard_error": 0.013,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.018,
+      "standard_error": 0.024,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.004,
+      "standard_error": 0.020,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.145,
+      "standard_error": 0.063,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.112,
+      "standard_error": 0.065,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.098,
+      "standard_error": 0.058,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.118,
+      "standard_error": 0.058,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.085,
+      "standard_error": 0.083,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.074,
+      "standard_error": 0.083,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprentices"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.376,
+      "standard_error": 0.068,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.367,
+      "standard_error": 0.085,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.232,
+      "standard_error": 0.083,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.290,
+      "standard_error": 0.069,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.170,
+      "standard_error": 0.108,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.230,
+      "standard_error": 0.104,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.278,
+      "standard_error": 0.081,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.456,
+      "standard_error": 0.094,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.201,
+      "standard_error": 0.087,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.260,
+      "standard_error": 0.072,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.225,
+      "standard_error": 0.121,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 10% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.355,
+      "standard_error": 0.106,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.459,
+      "standard_error": 0.104,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.899,
+      "standard_error": 0.180,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.470,
+      "standard_error": 0.149,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.361,
+      "standard_error": 0.118,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.561,
+      "standard_error": 0.200,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.575,
+      "standard_error": 0.191,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.044,
+      "standard_error": 0.004,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Imputed years denote the number of years of education imputed from the individual's highest level of educational attainment and the usual number of years it takes to attain that level/degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Column (1) - Baseline specification.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.044,
+      "standard_error": 0.004,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Imputed years denote the number of years of education imputed from the individual's highest level of educational attainment and the usual number of years it takes to attain that level/degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Column (2) - With additional years variable.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.025,
+      "standard_error": 0.011,
+      "sample_size": 1642,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Additional years denote the number of years above the highest level of attainment that do not lead to a degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Column (2) - With imputed years variable.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Additional years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.074,
+      "standard_error": 0.005,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Imputed years denote the number of years of education imputed from the individual's highest level of educational attainment and the usual number of years it takes to attain that level/degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Column (3) - Baseline specification.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.074,
+      "standard_error": 0.004,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Imputed years denote the number of years of education imputed from the individual's highest level of educational attainment and the usual number of years it takes to attain that level/degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Column (4) - With additional years variable.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.026,
+      "standard_error": 0.011,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 5% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Additional years denote the number of years above the highest level of attainment that do not lead to a degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1989 and 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Column (4) - With imputed years variable.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Additional years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.085,
+      "standard_error": 0.005,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Imputed years denote the number of years of education imputed from the individual's highest level of educational attainment and the usual number of years it takes to attain that level/degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Column (5) - Baseline specification.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.085,
+      "standard_error": 0.005,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Imputed years denote the number of years of education imputed from the individual's highest level of educational attainment and the usual number of years it takes to attain that level/degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Column (6) - With additional years variable.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.013,
+      "standard_error": 0.011,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Additional years denote the number of years above the highest level of attainment that do not lead to a degree. Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Column (6) - With imputed years variable.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Additional years"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.071,
+      "standard_error": 0.005,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Sample: All women.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.064,
+      "standard_error": 0.006,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.074,
+      "standard_error": 0.013,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.081,
+      "standard_error": 0.009,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.070,
+      "standard_error": 0.005,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Sample: All women.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.069,
+      "standard_error": 0.006,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.071,
+      "standard_error": 0.001,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.068,
+      "standard_error": 0.009,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education Before 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.061,
+      "standard_error": 0.010,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Sample: All women.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.038,
+      "standard_error": 0.014,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: State.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.050,
+      "standard_error": 0.027,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: Privatized.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.088,
+      "standard_error": 0.020,
+      "sample_size": 1374,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. The 1996 regressions also include dummies for inclusion of child allowances or taxes in wages. Ownership type: De novo.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.054,
+      "standard_error": 0.009,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Sample: All women.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.050,
+      "standard_error": 0.011,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: State.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.060,
+      "standard_error": 0.017,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Large private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.054,
+      "standard_error": 0.016,
+      "sample_size": 1104,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "comment": "Significance at the 1% level. Standard errors are in parentheses. All regressions include experience, experience^2, and dummies controlling for region of work (Prague) and industry of job (one-digit level). Each column represents a separate regression that includes the same control variables as in note (iii) of Table 1. Ownership type: Small private.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education After 1991"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.027,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.057,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.077,
+      "standard_error": 0.037,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Apprentices (2-3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.112,
+      "standard_error": 0.049,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Apprentices (2-3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.195,
+      "standard_error": 0.035,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Apprentices (2-3 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.125,
+      "standard_error": 0.040,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.294,
+      "standard_error": 0.050,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.335,
+      "standard_error": 0.039,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Vocational h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.136,
+      "standard_error": 0.084,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.351,
+      "standard_error": 0.107,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.307,
+      "standard_error": 0.065,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Academic h.s. (4 years)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.285,
+      "standard_error": 0.045,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.544,
+      "standard_error": 0.059,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.579,
+      "standard_error": 0.046,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Author's own estimation.",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Chase (1998). t-statistic reported (14.40).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Chase (1998). t-statistic reported (16.26).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Year of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Brainerd (2000). Not able to test for significance (N).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Additional year of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1992,
+      "coefficient": 0.060,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Brainerd (2000). Not able to test for significance (N).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Additional year of schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.096,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Orazem and Vodopivec (1997). t-statistic reported (1.68).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.101,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Orazem and Vodopivec (1997). t-statistic reported (1.31).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.123,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Orazem and Vodopivec (1997). t-statistic reported (2.21).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.145,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Significance at the 10% level. Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Source: Orazem and Vodopivec (1997). t-statistic reported (2.09).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.168,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Orazem and Vodopivec (1997). t-statistic reported (2.86).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.227,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Significance at the 10% level. Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Source: Orazem and Vodopivec (1997). t-statistic reported (3.05).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.208,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Orazem and Vodopivec (1997). t-statistic reported (3.39).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.487,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Significance at the 10% level. Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Source: Orazem and Vodopivec (1997). t-statistic reported (6.28).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.044,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005). Not able to test for significance (N).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Additional year of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1991,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005). Not able to test for significance (N).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Additional year of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.104,
+      "standard_error": 0.0023,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Primary schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 0.095,
+      "standard_error": 0.0128,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Primary schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.160,
+      "standard_error": 0.0186,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Primary schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.190,
+      "standard_error": 0.0023,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 0.208,
+      "standard_error": 0.0129,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.307,
+      "standard_error": 0.0189,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.317,
+      "standard_error": 0.0026,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 0.461,
+      "standard_error": 0.0134,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.590,
+      "standard_error": 0.0192,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Technical"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.238,
+      "standard_error": 0.0033,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "General"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 0.422,
+      "standard_error": 0.0148,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "General"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.525,
+      "standard_error": 0.0201,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "General"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.516,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "College"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 0.822,
+      "standard_error": 0.0145,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "College"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 1.015,
+      "standard_error": 0.0199,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "College"
+    },
+    {
+      "country": "Hungary",
+      "year": 1986,
+      "coefficient": 0.690,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1995,
+      "coefficient": 1.042,
+      "standard_error": 0.0147,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 1.277,
+      "standard_error": 0.0199,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Joliffe and Campos (2005).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Poland",
+      "year": 1986,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Brainerd (2000). Not able to test for significance (N).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Additional year of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.051,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Brainerd (2000). Not able to test for significance (N).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Additional year of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Adamchik and Bedi (2003).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Basic vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.056,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Adamchik and Bedi (2003).",
+      "data_source": "Appendix Table A.2",
+      "coef_variable_name": "Basic vocational"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.105,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Standard errors are in parentheses for all but Estonia, Slovakia, and Slovenia, which have t-statistics. Significance at the 10% level (*). Source: Adamchik and Bedi (2003).",
+      "data_source": "Appendix Table A.2",
+  }

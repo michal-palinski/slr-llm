@@ -1,0 +1,720 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.027,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (1) Authors' estimates, see Table A.3.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (1) Authors' estimates, see Table A.3.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (3) Flanagan, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.024,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (3) Flanagan, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (3) Flanagan, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1988,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (2) Chase, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Hungary",
+      "year": 1991,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (2) Chase, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1988,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (2) Chase, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1991,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (2) Chase, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Poland",
+      "year": 1984,
+      "coefficient": 0.037,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (2) Chase, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (2) Chase, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (6) Rutkowski, 1997.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.067,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (6) Rutkowski, 1997.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.11,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": null,
+      "comment": "Note: Figures reported are coefficients from human capital (Mincer, 1976) earnings functions. All coefficients are statistically significant. Source: (7) Brainerd, 1998.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.027,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-Section Data. †Taken from Table A3. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.005,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-Section Data, All sample. †Taken from Table A3. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-Section Data, State firms sample. †Taken from Table A3. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-Section Data, Privatized firms sample. †Taken from Table A3. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-Section Data, DeNovo firms sample. †Taken from Table A3. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.017,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Time-Varying Coefficients model. Base as of January 1991 for the Communist period (1955-1991). ‡Taken from Table A6. Based on job starts.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.022,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Time-Varying Coefficients model, All sample. Base as of January 1991 for the Transition period (1991-1996). ‡Taken from Table A6. Based on job starts. *** Statistically significant at the 1% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Time-Varying Coefficients model, State firms sample. Base as of January 1991 for the Transition period (1991-1996). ‡Taken from Table A6. Based on job starts. ** Statistically significant at the 5% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.027,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Time-Varying Coefficients model, Privatized firms sample. Base as of January 1991 for the Transition period (1991-1996). ‡Taken from Table A6. Based on job starts. ** Statistically significant at the 5% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Time-Varying Coefficients model, DeNovo firms sample. Base as of January 1991 for the Transition period (1991-1996). ‡Taken from Table A6. Based on job starts. ** Statistically significant at the 5% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.006,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The regressions also include control dummies for child benefits, taxes, and nine industries. Standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.02,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All sample. The regressions also include control dummies for child benefits, taxes, and nine industries. ** Statistically significant at the 5% level. Standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.042,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State firms sample. The regressions also include control dummies for child benefits, taxes, and nine industries. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.002,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Privatized firms sample. The regressions also include control dummies for child benefits, taxes, and nine industries. Standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.0,
+      "standard_error": 0.018,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "DeNovo firms sample. The regressions also include control dummies for child benefits, taxes, and nine industries. Standard errors in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.033,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All the regressions also include control dummies for child benefits, taxes, and nine industries. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.032,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification includes 'An additional year of schooling above any degree'. All the regressions also include control dummies for child benefits, taxes, and nine industries. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.02,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification includes 'Imputed years of education'. 'Additional years' means the number of years above the highest level of attainment which do not lead to a degree. ** Statistically significant at the 5% level. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "An additional year of schooling above any degree"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.066,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All the regressions also include control dummies for child benefits, taxes, and nine industries. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification includes 'An additional year of schooling above any degree'. All the regressions also include control dummies for child benefits, taxes, and nine industries. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Imputed years of education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification includes 'Imputed years of education'. 'Additional years' means the number of years above the highest level of attainment which do not lead to a degree. *** Statistically significant at the 1% level. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "An additional year of schooling above any degree"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.026,
+      "standard_error": 0.003,
+      "sample_size": 1955,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification without industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1989,
+      "coefficient": 0.027,
+      "standard_error": 0.005,
+      "sample_size": 1951,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification with industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.058,
+      "standard_error": 0.004,
+      "sample_size": 1639,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All sample, specification without industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": 0.005,
+      "sample_size": 1627,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All sample, specification with industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "sample_size": 384,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State firms sample, specification with industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.007,
+      "sample_size": 504,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Privatized firms sample, specification with industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.061,
+      "standard_error": 0.01,
+      "sample_size": 604,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "DeNovo firms sample, specification with industry dummies. Base = people working outside Prague, whose earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.0166,
+      "standard_error": 0.0099,
+      "sample_size": 1285,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is the base return for the communist period. Based on job starts. Earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.0219,
+      "standard_error": 0.0072,
+      "sample_size": 2107,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All sample. Coefficient is the base return for the transition period. Based on job starts. Earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.0276,
+      "standard_error": 0.0118,
+      "sample_size": 384,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "State firms sample. Coefficient is the base return for the transition period. Based on job starts. Earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.0273,
+      "standard_error": 0.0121,
+      "sample_size": 269,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Privatized firms sample. Coefficient is the base return for the transition period. Based on job starts. Earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.6",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1991,
+      "coefficient": 0.0308,
+      "standard_error": 0.0123,
+      "sample_size": 356,
+      "sample": "men only",
+      "estimation_method": "OLS with time interaction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "DeNovo firms sample. Coefficient is the base return for the transition period. Based on job starts. Earnings are net of tax and child benefits. Standard errors in parentheses.",
+      "data_source": "Table A.6",
+      "coef_variable_name": "Education"
+    }
+  ]
+}

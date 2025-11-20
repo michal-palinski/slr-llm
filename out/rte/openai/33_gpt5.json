@@ -1,0 +1,536 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0683,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3416,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0833,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4213,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0669,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0891,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 1999,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3929,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0645,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3069,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0821,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4103,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0544,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.272,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0704,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3519,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0594,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.301,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.077,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3953,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0827,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4036,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2003,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5562,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0879,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4397,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education with opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1021,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Yearly return to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Yearly return to university education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "NPV",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5104,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": null,
+      "comment": "Return rate to university education without opportunity cost",
+      "data_source": "Table 6",
+      "coef_variable_name": "Return rate to university education"
+    }
+  ]
+}

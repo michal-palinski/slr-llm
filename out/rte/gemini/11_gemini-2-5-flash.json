@@ -1,0 +1,244 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.062,
+      "standard_error": 0.004,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 1: Education is measured by actual years of schooling. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.049,
+      "standard_error": 0.006,
+      "sample_size": 680,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 1: Education is measured by actual years of schooling. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.038,
+      "standard_error": 0.006,
+      "sample_size": 1487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 1: Education is measured by actual years of schooling. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.074,
+      "standard_error": 0.008,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 2: Education is measured by quality-adjusted years of schooling, where the quality index of schooling is derived from education's contribution literacy skills. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.066,
+      "standard_error": 0.011,
+      "sample_size": 680,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 2: Education is measured by quality-adjusted years of schooling, where the quality index of schooling is derived from education's contribution literacy skills. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. * significant at 5 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.057,
+      "standard_error": 0.007,
+      "sample_size": 1487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 2: Education is measured by quality-adjusted years of schooling, where the quality index of schooling is derived from education's contribution literacy skills. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.088,
+      "standard_error": 0.011,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 3: Education is measured by quality-adjusted years of schooling, controlling for individual literacy skill. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.094,
+      "standard_error": 0.015,
+      "sample_size": 680,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 3: Education is measured by quality-adjusted years of schooling, controlling for individual literacy skill. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.038,
+      "standard_error": 0.022,
+      "sample_size": 1487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 3: Education is measured by quality-adjusted years of schooling, controlling for individual literacy skill. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. + significant at 10 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.089,
+      "standard_error": 0.008,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 4: Education is measured by actual years of schooling, controlling for individual literacy skill. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.042,
+      "standard_error": 0.007,
+      "sample_size": 680,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 4: Education is measured by actual years of schooling, controlling for individual literacy skill. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.04,
+      "standard_error": 0.007,
+      "sample_size": 1487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 4: Education is measured by actual years of schooling, controlling for individual literacy skill. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.07,
+      "standard_error": 0.019,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 5: Education is measured by quality-adjusted years of schooling. Other controls include ability, IMR of birth country at birth, and indicators for mother's education but does not include literacy scores. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1998,
+      "coefficient": 0.059,
+      "standard_error": 0.014,
+      "sample_size": 680,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 5: Education is measured by quality-adjusted years of schooling. Other controls include ability, IMR of birth country at birth, and indicators for mother's education but does not include literacy scores. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.044,
+      "standard_error": 0.012,
+      "sample_size": 1487,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Model 5: Education is measured by quality-adjusted years of schooling. Other controls include ability, IMR of birth country at birth, and indicators for mother's education but does not include literacy scores. Control variables are gender, potential experience and its square, and an indicator for living in a rural area. Robust standard errors are in brackets. ** significant at 1 percent.",
+      "data_source": "Table 5",
+      "coef_variable_name": "quality_adjusted_years_of_schooling"
+    }
+  ]
+}

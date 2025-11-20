@@ -1,0 +1,100 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.015,
+      "standard_error": 0.00598,
+      "sample_size": 1888,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Subsample: Estonians. *** denotes significance at the two-tailed 1 per cent level, ** denotes significance at the two-tailed 5 per cent level, and * denotes significance at the two-tailed 10 per cent level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "year": 1989,
+      "coefficient": 0.001,
+      "standard_error": 0.01111,
+      "sample_size": 727,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Subsample: Russians. *** denotes significance at the two-tailed 1 per cent level, ** denotes significance at the two-tailed 5 per cent level, and * denotes significance at the two-tailed 10 per cent level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.054,
+      "standard_error": 0.00758,
+      "sample_size": 1600,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Subsample: Estonians. *** denotes significance at the two-tailed 1 per cent level, ** denotes significance at the two-tailed 5 per cent level, and * denotes significance at the two-tailed 10 per cent level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.047,
+      "standard_error": 0.01327,
+      "sample_size": 614,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Subsample: Russians. *** denotes significance at the two-tailed 1 per cent level, ** denotes significance at the two-tailed 5 per cent level, and * denotes significance at the two-tailed 10 per cent level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.069,
+      "standard_error": 0.02422,
+      "sample_size": 264,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Subsample: Estonian born Russians. *** denotes significance at the two-tailed 1 per cent level, ** denotes significance at the two-tailed 5 per cent level, and * denotes significance at the two-tailed 10 per cent level.",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "year": 1994,
+      "coefficient": 0.033,
+      "standard_error": 0.01682,
+      "sample_size": 350,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Subsample: non-Estonian born Russians. *** denotes significance at the two-tailed 1 per cent level, ** denotes significance at the two-tailed 5 per cent level, and * denotes significance at the two-tailed 10 per cent level.",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    }
+  ]
+}

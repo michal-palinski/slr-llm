@@ -1,0 +1,859 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0994,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2229,
+      "reference_category": "individuals with education higher than elementary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Only the variables with coefficients significant at 95% confidence level are shown in the table.",
+      "data_source": "Table 1",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3514,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2229,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Only the variables with coefficients significant at 95% confidence level are shown in the table.",
+      "data_source": "Table 1",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2946,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 296,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education are significantly above zero for all five regions.",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3583,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 235,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education are significantly above zero for all five regions.",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4283,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 224,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education are significantly above zero for all five regions.",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3508,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 204,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education are significantly above zero for all five regions.",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3478,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 252,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education are significantly above zero for all five regions.",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5165,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3181,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3287,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2412,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3257,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4262,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4036,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4241,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5456,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2486,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Source: Authors' estimates. Results should be interpreted with caution: representativeness of each sector sample is unclear and some sectors may have greater scope for underreporting of salary (tax avoidance).",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4093,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2577,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3215,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4118,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.407,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4679,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3893,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2917,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3137,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3713,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3308,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "individuals without higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Only returns to higher education turned out to be significantly different from zero, therefore losses due to quitting education after graduating elementary school are not reported.",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.342,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.441,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.203,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.336,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.125,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Lithuania",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.555,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.258,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.607,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.286,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.453,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.36,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.608,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.322,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.305,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0994,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": null,
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3514,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": null,
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": null
+    }
+  ]
+}

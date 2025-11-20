@@ -1,0 +1,916 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.00037,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Dependent variable: log of average hourly wage (gross wages plus bonuses and other special payments for the quarter; excludes severance pay, profit sharing, and payments in kind).",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Dependent variable: log of average hourly wage (gross wages plus bonuses and other special payments for the quarter; excludes severance pay, profit sharing, and payments in kind).",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.00035,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Dependent variable: log of average hourly wage (gross wages plus bonuses and other special payments for the quarter; excludes severance pay, profit sharing, and payments in kind).",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": 0.00062,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "IV estimates use one-digit occupational dummies as instruments; instruments may be correlated with measurement error and ability and thus may bias estimates. Standard errors in parentheses. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.138,
+      "standard_error": 0.00064,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "IV estimates use one-digit occupational dummies as instruments; instruments may be correlated with measurement error and ability and thus may bias estimates. Standard errors in parentheses. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": 0.0005,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "IV estimates use one-digit occupational dummies as instruments; instruments may be correlated with measurement error and ability and thus may bias estimates. Standard errors in parentheses. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": 0.00274,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": 0.00308,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.136,
+      "standard_error": 0.00346,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": 0.00553,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational wr exam' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_wr_exam"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.198,
+      "standard_error": 0.00604,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational wr exam' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_wr_exam"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.221,
+      "standard_error": 0.00482,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational wr exam' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_wr_exam"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.348,
+      "standard_error": 0.00337,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Specialized secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "specialized_secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.354,
+      "standard_error": 0.00379,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Specialized secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "specialized_secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.408,
+      "standard_error": 0.00396,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Specialized secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "specialized_secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.257,
+      "standard_error": 0.00569,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'General secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "general_secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.289,
+      "standard_error": 0.00603,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'General secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "general_secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.365,
+      "standard_error": 0.00569,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'General secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "general_secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.686,
+      "standard_error": 0.0037,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'University' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.731,
+      "standard_error": 0.00401,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'University' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.807,
+      "standard_error": 0.00406,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'University' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.945,
+      "standard_error": 0.00925,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Post-graduate' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "post_graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.951,
+      "standard_error": 0.00881,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Post-graduate' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "post_graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.81,
+      "standard_error": 0.00814,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Post-graduate' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "post_graduate"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.00077,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Dependent variable: log of average hourly wage (gross wages plus bonuses and other special payments for the quarter; excludes severance pay, profit sharing, and payments in kind).",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.00058,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Dependent variable: log of average hourly wage (gross wages plus bonuses and other special payments for the quarter; excludes severance pay, profit sharing, and payments in kind).",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.00063,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. Dependent variable: log of average hourly wage (gross wages plus bonuses and other special payments for the quarter; excludes severance pay, profit sharing, and payments in kind).",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "IV",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": 0.00137,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "IV estimates use one-digit occupational dummies as instruments; instruments may be correlated with measurement error and ability and thus may bias estimates. Standard errors in parentheses. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "IV",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.11,
+      "standard_error": 0.00095,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "IV estimates use one-digit occupational dummies as instruments; instruments may be correlated with measurement error and ability and thus may bias estimates. Standard errors in parentheses. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.122,
+      "standard_error": 0.00098,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "IV estimates use one-digit occupational dummies as instruments; instruments may be correlated with measurement error and ability and thus may bias estimates. Standard errors in parentheses. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.095,
+      "standard_error": 0.00553,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.125,
+      "standard_error": 0.00428,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.121,
+      "standard_error": 0.00482,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.103,
+      "standard_error": 0.00859,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational wr exam' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_wr_exam"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.129,
+      "standard_error": 0.00607,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational wr exam' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_wr_exam"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.186,
+      "standard_error": 0.00665,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Vocational wr exam' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "vocational_wr_exam"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.254,
+      "standard_error": 0.00667,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Specialized secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "specialized_secondary"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.313,
+      "standard_error": 0.00501,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Specialized secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "specialized_secondary"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.00563,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Specialized secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "specialized_secondary"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.164,
+      "standard_error": 0.01069,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'General secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "general_secondary"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.234,
+      "standard_error": 0.00696,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'General secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "general_secondary"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.265,
+      "standard_error": 0.00822,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'General secondary' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "general_secondary"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.544,
+      "standard_error": 0.00759,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'University' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.659,
+      "standard_error": 0.00576,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'University' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.71,
+      "standard_error": 0.00627,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'University' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.827,
+      "standard_error": 0.01962,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Post-graduate' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "post_graduate"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.894,
+      "standard_error": 0.01693,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Post-graduate' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "post_graduate"
+    },
+    {
+      "country": "Slovak Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.899,
+      "standard_error": 0.01731,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Standard errors in parentheses. 'Post-graduate' degree dummy relative to primary school. Dependent variable: log of average hourly wage.",
+      "data_source": "Table 2",
+      "coef_variable_name": "post_graduate"
+    }
+  ]
+}

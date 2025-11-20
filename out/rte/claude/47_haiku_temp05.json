@@ -1,0 +1,1348 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 2188,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.002,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 1790,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe; Bulgarian financial crisis of 1997",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 2083,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 4773,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.02,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 2191,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 6513,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.094,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 2542,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.109,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 4975,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.044,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.003,
+      "standard_error": 0.035,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.154,
+      "standard_error": 0.042,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.076,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1125,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.003,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 906,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1079,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 2641,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 1063,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.003,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 884,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1004,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 2132,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1704,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.001,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1141,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1632,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 3665,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 484,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.005,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 649,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 451,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Bulgaria",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1108,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.016,
+      "standard_error": 0.046,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.101,
+      "standard_error": 0.036,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.118,
+      "standard_error": 0.044,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to primary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_primary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.006,
+      "standard_error": 0.026,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to secondary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_secondary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.014,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.107,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "tertiary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to tertiary education in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_tertiary_school"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.011,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1775,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.06,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 3821,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1516,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 2967,
+      "reference_category": "male",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to education for males in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_male"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 416,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 2692,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.114,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1026,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.135,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 2008,
+      "reference_category": "female",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to education for females in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_female"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.003,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1303,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.093,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 3931,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.112,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 1543,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.125,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 2734,
+      "reference_category": "urban",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in urban areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_urban"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 888,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 2582,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 999,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    },
+    {
+      "country": "Serbia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2007,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 2241,
+      "reference_category": "rural",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to education in rural areas in Eastern Europe",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_education_rural"
+    }
+  ]
+}

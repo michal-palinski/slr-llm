@@ -1,0 +1,196 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1995,
+      "coefficient": 0.081,
+      "standard_error": 0.00037,
+      "sample_size": 117699,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.085,
+      "standard_error": 0.0004,
+      "sample_size": 122192,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1997,
+      "coefficient": 0.09,
+      "standard_error": 0.00035,
+      "sample_size": 170826,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1995,
+      "coefficient": 0.132,
+      "standard_error": 0.00062,
+      "sample_size": 117699,
+      "sample": "men only",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "IV using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.138,
+      "standard_error": 0.00064,
+      "sample_size": 122192,
+      "sample": "men only",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "IV using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1997,
+      "coefficient": 0.132,
+      "standard_error": 0.0005,
+      "sample_size": 170826,
+      "sample": "men only",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "IV using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1995,
+      "coefficient": 0.063,
+      "standard_error": 0.00077,
+      "sample_size": 23849,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1996,
+      "coefficient": 0.074,
+      "standard_error": 0.00058,
+      "sample_size": 53717,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1997,
+      "coefficient": 0.081,
+      "standard_error": 0.00063,
+      "sample_size": 49984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1995,
+      "coefficient": 0.102,
+      "standard_error": 0.00137,
+      "sample_size": 23849,
+      "sample": "men only",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "IV using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1996,
+      "coefficient": 0.11,
+      "standard_error": 0.00095,
+      "sample_size": 53717,
+      "sample": "men only",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "IV using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1997,
+      "coefficient": 0.122,
+      "standard_error": 0.00098,
+      "sample_size": 49984,
+      "sample": "men only",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "IV using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "years of schooling"
+    }
+  ]
+}

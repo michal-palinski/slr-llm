@@ -1,0 +1,1252 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0769,
+      "standard_error": 0.0016,
+      "sample_size": 29499,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Standard Model. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.08,
+      "standard_error": 0.0016,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Extended with exogenous variables. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0382,
+      "standard_error": 0.0019,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Extended with both exogenous and endogenous variables. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.393,
+      "standard_error": 0.0082,
+      "sample_size": 29499,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Standard model. Pooled data for 2006-2012. The control group is secondary education. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Higher education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": -0.0904,
+      "standard_error": 0.0123,
+      "sample_size": 29499,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Standard model. Pooled data for 2006-2012. The control group is secondary education. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Lower than secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.3984,
+      "standard_error": 0.008,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Extended with exogenous variables. Pooled data for 2006-2012. The control group is secondary education. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Higher education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": -0.1121,
+      "standard_error": 0.0116,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Extended with exogenous variables. Pooled data for 2006-2012. The control group is secondary education. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Lower than secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.2095,
+      "standard_error": 0.0096,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Extended with both exogenous and endogenous variables. Pooled data for 2006-2012. The control group is secondary education. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Higher education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": -0.0436,
+      "standard_error": 0.0114,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Extended with both exogenous and endogenous variables. Pooled data for 2006-2012. The control group is secondary education. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Lower than secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0588,
+      "standard_error": 0.0033,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model, Standard model. Pooled data for 2006-2012. Sample restricted to individuals living with parents (23% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0639,
+      "standard_error": 0.0033,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model, Extended model (with exogenous factors). Pooled data for 2006-2012. Sample restricted to individuals living with parents (23% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0509,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with parents' education as control variable, Standard model. Pooled data for 2006-2012. Sample restricted to individuals living with parents (23% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0589,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with parents' education as control variable, Extended model (with exogenous factors). Pooled data for 2006-2012. Sample restricted to individuals living with parents (23% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.144,
+      "standard_error": 0.0113,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with parents' years of schooling as instrument, Standard model. Pooled data for 2006-2012. Sample restricted to individuals living with parents (23% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1214,
+      "standard_error": 0.0108,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with parents' years of schooling as instrument, Extended model (with exogenous factors). Pooled data for 2006-2012. Sample restricted to individuals living with parents (23% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0794,
+      "standard_error": 0.0021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model, Standard model. Pooled data for 2006-2012. Sample narrowed to married individuals (62% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0835,
+      "standard_error": 0.0021,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model, Extended model (with exogenous factors). Pooled data for 2006-2012. Sample narrowed to married individuals (62% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0636,
+      "standard_error": 0.0022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with spouses' education as control variable, Standard model. Pooled data for 2006-2012. Sample narrowed to married individuals (62% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0739,
+      "standard_error": 0.0022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with spouses' education as control variable, Extended model (with exogenous factors). Pooled data for 2006-2012. Sample narrowed to married individuals (62% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1917,
+      "standard_error": 0.0064,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with spouses' years of schooling as instrument, Standard model. Pooled data for 2006-2012. Sample narrowed to married individuals (62% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1479,
+      "standard_error": 0.0059,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with spouses' years of schooling as instrument, Extended model (with exogenous factors). Pooled data for 2006-2012. Sample narrowed to married individuals (62% of sample). Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1507,
+      "standard_error": 0.0049,
+      "sample_size": 29499,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with instrument being a binary variable = 1 if individual finished education before 1990, Standard model. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1428,
+      "standard_error": 0.0051,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "IV model with instrument being a binary variable = 1 if individual finished education before 1990, Extended model (with exogenous factors). Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0303,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Standard model. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 3"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0056,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Standard model. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 4"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.129,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Standard model. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 5"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0365,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model extended with exogenous variables. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 3"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0405,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model extended with exogenous variables. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 4"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1206,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model extended with exogenous variables. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 5"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0151,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model extended with both exogenous and endogenous variables. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 3"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": -0.0043,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model extended with both exogenous and endogenous variables. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 4"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0695,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Model extended with both exogenous and endogenous variables. Pooled data for 2006-2012.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Returns to additional year of schooling for ISCED 5"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0786,
+      "standard_error": 0.0017,
+      "sample_size": 29499,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Standard Mincer model. Pooled data for 2006-2012. Notes: ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.084,
+      "standard_error": 0.0017,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Extended Mincer model. Pooled data for 2006-2012. Notes: ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0835,
+      "standard_error": 0.0019,
+      "sample_size": 29499,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Standard Mincer model. Pooled data for 2006-2012. Notes: ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0886,
+      "standard_error": 0.0018,
+      "sample_size": 29470,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model. Pooled data for 2006-2012. Notes: ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0747,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.082,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0956,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.0985,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0913,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.0909,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.0872,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Dependent variable is annual wage. Extended Mincer model.",
+      "data_source": "Chart 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0609,
+      "standard_error": 0.0047,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.069,
+      "standard_error": 0.0046,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0899,
+      "standard_error": 0.0043,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.0947,
+      "standard_error": 0.0045,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0747,
+      "standard_error": 0.0041,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.0769,
+      "standard_error": 0.0041,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.0769,
+      "standard_error": 0.0039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model without experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0617,
+      "standard_error": 0.0046,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.0692,
+      "standard_error": 0.0031,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0886,
+      "standard_error": 0.0043,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.0934,
+      "standard_error": 0.0045,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0736,
+      "standard_error": 0.0041,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.076,
+      "standard_error": 0.0041,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.0762,
+      "standard_error": 0.0039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0567,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.0646,
+      "standard_error": 0.0045,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0859,
+      "standard_error": 0.0044,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.0918,
+      "standard_error": 0.0045,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0718,
+      "standard_error": 0.0042,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.0729,
+      "standard_error": 0.004,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.0724,
+      "standard_error": 0.0039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with potential experience. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0631,
+      "standard_error": 0.0047,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.0711,
+      "standard_error": 0.0046,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0896,
+      "standard_error": 0.0043,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2009,
+      "coefficient": 0.0936,
+      "standard_error": 0.0045,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0736,
+      "standard_error": 0.0041,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.0759,
+      "standard_error": 0.0041,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2012,
+      "coefficient": 0.0761,
+      "standard_error": 0.0039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Mincer model with age as experience variable. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.08,
+      "standard_error": 0.0025,
+      "sample_size": 14192,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.1,
+      "standard_error": 0.0022,
+      "sample_size": 15307,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0168,
+      "standard_error": 0.0062,
+      "sample_size": 1830,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample restricted to age group <25. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0667,
+      "standard_error": 0.003,
+      "sample_size": 6014,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample restricted to age group 25-34. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0917,
+      "standard_error": 0.0034,
+      "sample_size": 7632,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample restricted to age group 35-44. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0868,
+      "standard_error": 0.0033,
+      "sample_size": 8545,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample restricted to age group 45-54. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": null,
+      "coefficient": 0.0873,
+      "standard_error": 0.0039,
+      "sample_size": 5478,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Sample restricted to age group 55-64. Pooled data for 2006-2012. Notes: Dependent variable: log hourly wage. ***, **, *: statistically significant with 99%, 95% and 90% confidence level respectively. Standard errors in parentheses. Time (year) dummies included in each model.",
+      "data_source": "Table A5",
+      "coef_variable_name": "Years of schooling"
+    }
+  ]
+}

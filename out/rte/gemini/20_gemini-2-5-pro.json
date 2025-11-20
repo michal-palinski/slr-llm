@@ -1,0 +1,1732 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": 0.0017,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.0032,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.042,
+      "standard_error": 0.0019,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": 0.0033,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.028,
+      "standard_error": 0.0021,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.049,
+      "standard_error": 0.0029,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.044,
+      "standard_error": 0.0025,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.054,
+      "standard_error": 0.003,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincerian specification. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": 0.0042,
+      "sample_size": 460,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.036,
+      "standard_error": 0.0059,
+      "sample_size": 458,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.05,
+      "standard_error": 0.0046,
+      "sample_size": 505,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.05,
+      "standard_error": 0.0065,
+      "sample_size": 475,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": 0.0019,
+      "sample_size": 3818,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to regions other than Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.053,
+      "standard_error": 0.004,
+      "sample_size": 1404,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to regions other than Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.039,
+      "standard_error": 0.0021,
+      "sample_size": 3639,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to regions other than Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.0039,
+      "sample_size": 1278,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to regions other than Prague. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.03,
+      "standard_error": 0.0018,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.049,
+      "standard_error": 0.0034,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.048,
+      "standard_error": 0.002,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.0035,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.031,
+      "standard_error": 0.0024,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.048,
+      "standard_error": 0.003,
+      "sample_size": 1759,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.048,
+      "standard_error": 0.0028,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.05,
+      "standard_error": 0.0031,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.084,
+      "standard_error": 0.0123,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.042]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.1,
+      "standard_error": 0.0174,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.034]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.15,
+      "standard_error": 0.0145,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.038]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.12,
+      "standard_error": 0.0269,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.030]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.23,
+      "standard_error": 0.0344,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.033]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.26,
+      "standard_error": 0.0179,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.029]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.48,
+      "standard_error": 0.0511,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.040]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.1,
+      "standard_error": 0.035,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.049]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.051,
+      "standard_error": 0.0554,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.017]. Absolute Values of T-Statistics in Parentheses.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.23,
+      "standard_error": 0.0384,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.057]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.2,
+      "standard_error": 0.0678,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.050]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.29,
+      "standard_error": 0.0551,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.042]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.48,
+      "standard_error": 0.0426,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.053]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.48,
+      "standard_error": 0.0668,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.040]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.057,
+      "standard_error": 0.0114,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.029]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.11,
+      "standard_error": 0.0152,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.035]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.21,
+      "standard_error": 0.0129,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.052]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.16,
+      "standard_error": 0.0206,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.040]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.36,
+      "standard_error": 0.0424,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.051]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.42,
+      "standard_error": 0.0201,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.047]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.56,
+      "standard_error": 0.08,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.046]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.056,
+      "standard_error": 0.0259,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.028]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.096,
+      "standard_error": 0.0429,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.032]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.27,
+      "standard_error": 0.0274,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.067]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.28,
+      "standard_error": 0.0442,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.069]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.32,
+      "standard_error": 0.0481,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.046]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.46,
+      "standard_error": 0.0377,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.051]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.5,
+      "standard_error": 0.0697,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.042]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.027,
+      "standard_error": 0.0148,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.014]. Absolute Values of T-Statistics in Parentheses. *Statistically significant at the .10 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.074,
+      "standard_error": 0.0228,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.025]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.091,
+      "standard_error": 0.0186,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.023]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.01,
+      "standard_error": 0.0238,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.004]. Absolute Values of T-Statistics in Parentheses.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.17,
+      "standard_error": 0.0471,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.025]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.25,
+      "standard_error": 0.0233,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.028]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.56,
+      "standard_error": 0.0522,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.047]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": 0.0258,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.029]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.11,
+      "standard_error": 0.0442,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.036]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.19,
+      "standard_error": 0.029,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.049]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.26,
+      "standard_error": 0.0579,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.058]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.27,
+      "standard_error": 0.0435,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.038]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.42,
+      "standard_error": 0.0341,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.047]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.53,
+      "standard_error": 0.0594,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.044]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.13,
+      "standard_error": 0.0182,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.067]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.1,
+      "standard_error": 0.0245,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.035]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.22,
+      "standard_error": 0.0177,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.056]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.17,
+      "standard_error": 0.0267,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.043]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.43,
+      "standard_error": 0.0725,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.061]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.44,
+      "standard_error": 0.0269,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.049]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.5,
+      "standard_error": 0.1012,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.041]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.098,
+      "standard_error": 0.0243,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.049]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.19,
+      "standard_error": 0.045,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.062]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.24,
+      "standard_error": 0.0251,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.059]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.25,
+      "standard_error": 0.0373,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.063]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.35,
+      "standard_error": 0.044,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.051]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.5,
+      "standard_error": 0.0355,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.056]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.45,
+      "standard_error": 0.0536,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Model includes dummy variables for industry and region. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. Per-year return: [0.038]. Absolute Values of T-Statistics in Parentheses. **Statistically significant at the .05 level.",
+      "data_source": "Table 5b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.028,
+      "standard_error": 0.0119,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.08,
+      "standard_error": 0.0155,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.16,
+      "standard_error": 0.0131,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.13,
+      "standard_error": 0.0215,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.28,
+      "standard_error": 0.0419,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.36,
+      "standard_error": 0.0207,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.49,
+      "standard_error": 0.0814,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.074,
+      "standard_error": 0.0258,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.099,
+      "standard_error": 0.0425,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.27,
+      "standard_error": 0.0273,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.28,
+      "standard_error": 0.0433,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.32,
+      "standard_error": 0.0474,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.45,
+      "standard_error": 0.038,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.48,
+      "standard_error": 0.0696,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6a",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.11,
+      "standard_error": 0.0205,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.08,
+      "standard_error": 0.027,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.19,
+      "standard_error": 0.0207,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.15,
+      "standard_error": 0.027,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.37,
+      "standard_error": 0.0718,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.39,
+      "standard_error": 0.0292,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.47,
+      "standard_error": 0.1033,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Post-Graduate"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.089,
+      "standard_error": 0.0263,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.22,
+      "standard_error": 0.0473,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Secondary Incomplete"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.21,
+      "standard_error": 0.0265,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Secondary Technical"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.27,
+      "standard_error": 0.0402,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Secondary Academic"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.35,
+      "standard_error": 0.0468,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Incomplete Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.46,
+      "standard_error": 0.0388,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Tertiary"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.42,
+      "standard_error": 0.0582,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "Maximum Likelihood with Sample Selection Correction",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Corrected for participation sample selection. Coefficient is for a dummy variable for education type, with 'Primary Education' as the excluded category. **Statistically significant at the .05 level.",
+      "data_source": "Table 6b",
+      "coef_variable_name": "Post-Graduate"
+    }
+  ]
+}

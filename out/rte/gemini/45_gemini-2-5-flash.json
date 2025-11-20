@@ -1,0 +1,212 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.1676,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Private rate of return to tertiary education.",
+      "data_source": "Page 1",
+      "coef_variable_name": "private rate of return to tertiary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.1282,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Private rate of return to tertiary education.",
+      "data_source": "Page 1",
+      "coef_variable_name": "private rate of return to tertiary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.1391,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Private rate of return to tertiary education, confirmed by formula Tp = R / (1-e^-RH).",
+      "data_source": "Page 1, Page 6",
+      "coef_variable_name": "private rate of return to tertiary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2006,
+      "coefficient": 0.0401,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Private rate of return to secondary education.",
+      "data_source": "Page 6",
+      "coef_variable_name": "private rate of return to secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2008,
+      "coefficient": 0.0612,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Private rate of return to secondary education.",
+      "data_source": "Page 6",
+      "coef_variable_name": "private rate of return to secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0618,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Private rate of return to secondary education.",
+      "data_source": "Page 6",
+      "coef_variable_name": "private rate of return to secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.012,
+      "standard_error": 0.002,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "s"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.043,
+      "standard_error": 0.01,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "D_secondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.405,
+      "standard_error": 0.016,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "D_higher education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0969,
+      "standard_error": null,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS derived",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Rate of return for one additional year of tertiary education, derived from e^(β_higher_education - β_secondary_education) / 4.5 years, where 4.5 years is the average length of tertiary education.",
+      "data_source": "Page 3, based on Table 1",
+      "coef_variable_name": "one additional year of tertiary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.4362,
+      "standard_error": null,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS derived",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Rate of return of higher education, derived from e^(β_higher_education - β_secondary_education). Total return for higher education.",
+      "data_source": "Page 3, based on Table 1",
+      "coef_variable_name": "higher education (total effect)"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.0038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Cost-benefit analysis",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Social rate of return for education, marginal effect from one additional year of schooling, calculated using social rate of return model.",
+      "data_source": "Page 6",
+      "coef_variable_name": "social rate of return for education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": -0.0191,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Production function estimation derived",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Macroeconomic Mincer rate of return (P) showing how productivity grows per one worker from one additional year of schooling, calculated as human capital elasticity (ας = -0.237) from Table 8 divided by average years of schooling (S = 12.40 years) from Page 2.",
+      "data_source": "Page 7, based on Table 8 and Page 2",
+      "coef_variable_name": "macroeconomic Mincer rate of return per additional year of schooling"
+    }
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.046,
+      "standard_error": 0.005,
+      "sample_size": 1985,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with standard errors clustered by household in parentheses. Not reported but included in all regressions are a constant and nine regional dummies.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "sample_size": 1601,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with standard errors clustered by household in parentheses. Not reported but included in all regressions are a constant and nine regional dummies.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.058,
+      "standard_error": 0.006,
+      "sample_size": 1658,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with standard errors clustered by household in parentheses. Not reported but included in all regressions are a constant and nine regional dummies.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.071,
+      "standard_error": 0.004,
+      "sample_size": 2528,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with standard errors clustered by household in parentheses. Not reported but included in all regressions are a constant and nine regional dummies.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.063,
+      "standard_error": 0.006,
+      "sample_size": 1548,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with standard errors clustered by household in parentheses. Not reported but included in all regressions are a constant and nine regional dummies. Sample restricted to individuals working in the private sector.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.081,
+      "standard_error": 0.005,
+      "sample_size": 980,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with standard errors clustered by household in parentheses. Not reported but included in all regressions are a constant and nine regional dummies. Sample restricted to individuals working in the public sector.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.005,
+      "sample_size": 1985,
+      "sample": "total",
+      "estimation_method": "Two-step Heckman",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from a two-step Heckman regression. The selection equation in the Heckman correction model includes the same covariates as in the OLS model plus an indicator for employment at a cooperative farm or at an industry job in 1989. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.078,
+      "standard_error": 0.023,
+      "sample_size": 99,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the sample restricted to individuals who had completed their education by 1989 and remained in the same industry as in 1989. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.046,
+      "standard_error": 0.005,
+      "sample_size": 1691,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the sample restricted to individuals who had completed their education by 1989 and moved from one industry during communism to another. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": -0.008,
+      "standard_error": 0.149,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Primary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.248,
+      "standard_error": 0.151,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Secondary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.367,
+      "standard_error": 0.158,
+      "sample_size": 1361,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Tertiary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.38,
+      "standard_error": 0.297,
+      "sample_size": 240,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Primary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.832,
+      "standard_error": 0.23,
+      "sample_size": 240,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Secondary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 1.118,
+      "standard_error": 0.241,
+      "sample_size": 240,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Tertiary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.309,
+      "standard_error": 0.121,
+      "sample_size": 1240,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Primary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.535,
+      "standard_error": 0.126,
+      "sample_size": 1240,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Secondary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.779,
+      "standard_error": 0.129,
+      "sample_size": 1240,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Tertiary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 1.24,
+      "standard_error": 0.212,
+      "sample_size": 418,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Primary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 1.344,
+      "standard_error": 0.206,
+      "sample_size": 418,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Secondary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 1.655,
+      "standard_error": 0.222,
+      "sample_size": 418,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Tertiary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.052,
+      "standard_error": 0.066,
+      "sample_size": 1736,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Primary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.295,
+      "standard_error": 0.068,
+      "sample_size": 1736,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Secondary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.669,
+      "standard_error": 0.071,
+      "sample_size": 1736,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Tertiary (Pre-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.125,
+      "standard_error": 0.107,
+      "sample_size": 792,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Primary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.443,
+      "standard_error": 0.104,
+      "sample_size": 792,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Secondary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.775,
+      "standard_error": 0.112,
+      "sample_size": 792,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1) with the exception of the linear term of years of schooling which has been replaced with dummies for completed primary, secondary and tertiary degree. Household clustered standard errors are in parentheses.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Tertiary (Post-1990 Education)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "20-29-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.059,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "30-39-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.031,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "40-49-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.027,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "50-59-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.1,
+      "standard_error": 0.028,
+      "sample_size": null,
+      "sample": "20-29-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.047,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "30-39-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.039,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "40-49-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.036,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "50-59-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.068,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "20-29-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.067,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "30-39-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.073,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "40-49-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.039,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "50-59-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.068,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "20-29-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.08,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "30-39-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.085,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "40-49-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.071,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "50-59-year-olds",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "cohort age 20-29 (in 1995)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.089,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "cohort age 22-31 (in 1997)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.07,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "cohort age 26-35 (in 2001)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.07,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "cohort age 28-37 (in 2003)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.059,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "cohort age 30-39 (in 1995)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.054,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "cohort age 32-41 (in 1997)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.04,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "cohort age 36-45 (in 2001)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.078,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "cohort age 38-47 (in 2003)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.031,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "cohort age 40-49 (in 1995)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.046,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "cohort age 42-51 (in 1997)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.073,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "cohort age 46-55 (in 2001)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.076,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "cohort age 48-57 (in 2003)",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "The estimates are from OLS models with the same covariates as in Equation (1). Household clustered standard errors are in parentheses.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Years of schooling"
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3514,
+      "standard_error": null,
+      "sample_size": 2229,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The coefficient is for the variable ED3, a dummy for higher education compared to individuals with a lower level of education. From a regression with multiple controls. The source table only reports coefficients significant at the 95% confidence level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": -0.0994,
+      "standard_error": null,
+      "sample_size": 2229,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "The coefficient is for the variable ED1, a dummy for elementary school or lower, measuring the loss of earnings compared to individuals with a higher (implicitly secondary) level of education. From a regression with multiple controls. The source table only reports coefficients significant at the 95% confidence level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2005,
+      "coefficient": -0.342,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2005,
+      "coefficient": 0.441,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": -0.203,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Estonia",
+      "year": 2005,
+      "coefficient": 0.336,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": -0.125,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2005,
+      "coefficient": 0.555,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": -0.258,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Hungary",
+      "year": 2005,
+      "coefficient": 0.607,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": -0.286,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.453,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2005,
+      "coefficient": -0.36,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2005,
+      "coefficient": 0.608,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2005,
+      "coefficient": -0.322,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Losses due to the Quitting Education after Graduating the Elementary School"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2005,
+      "coefficient": 0.305,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Coefficient is from Badescu et al. (2011) as reported in this paper. The year is inferred to be 2005 based on the text description of Badescu et al.'s data source (EU-SILC), despite the table title mentioning 2011.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": -0.0913,
+      "standard_error": null,
+      "sample_size": 296,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Latgale region. The paper notes this coefficient is not statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Losses due to Quitting Education after Graduating from Elementary School"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.2946,
+      "standard_error": null,
+      "sample_size": 296,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Latgale region.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": -0.1714,
+      "standard_error": null,
+      "sample_size": 235,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Zemgale region. The paper notes this coefficient is statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Losses due to Quitting Education after Graduating from Elementary School"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3583,
+      "standard_error": null,
+      "sample_size": 235,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Zemgale region.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": -0.0544,
+      "standard_error": null,
+      "sample_size": 224,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Kurzeme region. The paper notes this coefficient is not statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Losses due to Quitting Education after Graduating from Elementary School"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4283,
+      "standard_error": null,
+      "sample_size": 224,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Kurzeme region.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": -0.0909,
+      "standard_error": null,
+      "sample_size": 204,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Vidzeme region. The paper notes this coefficient is not statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Losses due to Quitting Education after Graduating from Elementary School"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3508,
+      "standard_error": null,
+      "sample_size": 204,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Vidzeme region.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": -0.0663,
+      "standard_error": null,
+      "sample_size": 252,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Riga region. The paper notes this coefficient is not statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Losses due to Quitting Education after Graduating from Elementary School"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3478,
+      "standard_error": null,
+      "sample_size": 252,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Riga region.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.5165,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Agriculture, Forestry and Fishery employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3181,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Energy industry employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3287,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Trade, Accommodation and Food services employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.2412,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Transport and Information services employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3257,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Finance, Insurance, Science and Administrative services employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4262,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Real estate employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4036,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Public administration and Defence employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4241,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Education employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.5456,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Health and Social care employment sector.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.2486,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for the Other employment sectors.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4093,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for women in the Riga region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.2577,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for men in the Riga region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3215,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for women in the Vidzeme region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4118,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for men in the Vidzeme region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.407,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for women in the Kurzeme region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.4679,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for men in the Kurzeme region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3893,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for women in the Zemgale region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.2917,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for men in the Zemgale region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for women in the Latgale region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3137,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for men in the Latgale region.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3713,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Overall estimate for Latvia.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3308,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Overall estimate for Latvia.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.3,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for Latvians.",
+      "data_source": "Page 10",
+      "coef_variable_name": "Returns to Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2011,
+      "coefficient": 0.38,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Subsample for ethnic minorities.",
+      "data_source": "Page 10",
+      "coef_variable_name": "Returns to Higher Education"
+    }
+  ]
+}

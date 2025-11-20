@@ -1,0 +1,228 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 43564,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Early career (between fifteen and thirty-five years old). Dependent variable is ln(Gross monthly wage). ***p < 0.01.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": 65925,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career (over thirty-five and up to fifty). Dependent variable is ln(Gross monthly wage). ***p < 0.01.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": 39453,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Late career (older than fifty). Dependent variable is ln(Gross monthly wage). ***p < 0.01.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 47209,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Early career (between fifteen and thirty-five years old). Dependent variable is ln(Gross monthly wage). ***p < 0.01.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 64293,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career (over thirty-five and up to fifty). Dependent variable is ln(Gross monthly wage). ***p < 0.01.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": 46973,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Late career (older than fifty). Dependent variable is ln(Gross monthly wage). ***p < 0.01.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.02,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career. Coefficient is inferred from the 'Raise in income' of 2% reported in the table for male workers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Raise in income by one additional year of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career. Coefficient is inferred from the 'Raise in income' of 4% reported in the table for female workers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Raise in income by one additional year of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.03,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career. Coefficient is inferred from the 'Raise in income' of 3% reported in the table for male workers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Raise in income by one additional year of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career. Coefficient is inferred from the 'Raise in income' of 5% reported in the table for female workers.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Raise in income by one additional year of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career employees with tertiary education. Specification includes only human capital factors. *p < 0.01.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career employees with tertiary education. Specification includes human capital factors and gender. *p < 0.01.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.13,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career employees with tertiary education. Specification includes human capital factors, gender, and trade unions. *p < 0.01.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2006,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": 15637,
+      "sample": "total",
+      "estimation_method": "LS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Sample is Mid-career employees with tertiary education. Specification includes human capital factors, gender, and other job characteristics factors. *p < 0.01.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

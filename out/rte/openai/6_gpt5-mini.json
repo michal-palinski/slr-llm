@@ -1,0 +1,365 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": 0.0012468963,
+      "standard_deviation": null,
+      "n_obs": 25456,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.002274158,
+      "standard_deviation": null,
+      "n_obs": 6513,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.001345106,
+      "standard_deviation": null,
+      "n_obs": 14975,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.001356819,
+      "standard_deviation": null,
+      "n_obs": 14975,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.001270414,
+      "standard_deviation": null,
+      "n_obs": 16661,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001325987,
+      "standard_deviation": null,
+      "n_obs": 16661,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.001239365,
+      "standard_deviation": null,
+      "n_obs": 16042,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.001313813,
+      "standard_deviation": null,
+      "n_obs": 16642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Absolute values of t statistics are shown in parentheses. Columns 1-2 estimated using Household Budget Survey (HBS); columns 3-8 estimated using Labor Force Survey (LFS). Sample consists of full-time workers aged 18-65 with non-zero earnings.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.006,
+      "standard_error": 0.001973684,
+      "standard_deviation": null,
+      "n_obs": 16661,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector interaction term for years of schooling. Absolute values of t statistics shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Private*Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.009,
+      "standard_error": 0.001504181,
+      "standard_deviation": null,
+      "n_obs": 16042,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector interaction term for years of schooling. Absolute values of t statistics shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Private*Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.008,
+      "standard_error": 0.001419858,
+      "standard_deviation": null,
+      "n_obs": 16642,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Private sector interaction term for years of schooling. Absolute values of t statistics shown in parentheses.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Private*Years of schooling"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (National economy)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.61,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (National economy)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (National economy)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available. (Public sector row.)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (Public sector)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.55,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available. (Public sector row.)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (Public sector)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.29,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available. (Public sector row.)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (Public sector)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.89,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available. (Private sector row.)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (Private sector)"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": null,
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.89,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "basic vocational",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "The differentials are calculated using median earnings for each worker group. - = Data not available. (Private sector row.)",
+      "data_source": "Table 4",
+      "coef_variable_name": "University/basic vocational (Private sector)"
+    }
+  ]
+}

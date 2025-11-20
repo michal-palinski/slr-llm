@@ -1,0 +1,1558 @@
+{
+  "estimates": [
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1954,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 459,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1950-54 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1954,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.027,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 459,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1950-54 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1959,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.024,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 609,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1955-59 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1959,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 609,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1955-59 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1964,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 854,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1960-64 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1964,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 854,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1960-64 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1969,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.046,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 805,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1965-69 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1969,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 805,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1965-69 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1974,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.039,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": 1237,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1970-74 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1974,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1237,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1970-74 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1979,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.042,
+      "standard_error": 0.005,
+      "standard_deviation": null,
+      "n_obs": 1339,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1975-79 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1979,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1339,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1975-79 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": 1676,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1980-84 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 1676,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1980-84 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.034,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 2606,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1985-89 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 2606,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1985-89 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 1228,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1990-93 aggregated",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 1228,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Period 1990-93 aggregated; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 25565,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "April 1994 to March 1995",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.056,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 25565,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "April 1994 to March 1995; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23644,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23644,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23919,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 23919,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 15508,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "April 1997 to November 1997",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 15508,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "April 1997 to November 1997; LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 21518,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 21518,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 18963,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 18963,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 17486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "LAD"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 17486,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "LAD estimation",
+      "data_source": "Table 3",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.076,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.092,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Bucharest region",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regional variation; omitted region is Bucharest",
+      "data_source": "Table 4",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.087,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Romanian ethnicity",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ethnicity variation; omitted ethnicity is Romanian",
+      "data_source": "Table 5",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Old education (pre-1992)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "New vs old education; base coefficient for old education",
+      "data_source": "Table 6",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.076,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Industry sector",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Sectoral variation; omitted sector is industry",
+      "data_source": "Table 7",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "State ownership",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Ownership type variation; omitted category is state ownership",
+      "data_source": "Table 8",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.072,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 801,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.095,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 789,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.137,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1310,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 861,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.155,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 1441,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.137,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1492,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.127,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 1548,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-agricultural self-employed only",
+      "data_source": "Table 9",
+      "coef_variable_name": "S"
+    }
+  ]
+}

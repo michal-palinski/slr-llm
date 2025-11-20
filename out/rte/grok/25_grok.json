@@ -1,0 +1,772 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.801,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.189,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.686,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.141,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.805,
+      "standard_error": null,
+      "sample_size": 2440,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.135,
+      "standard_error": null,
+      "sample_size": 2440,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.73,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.165,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.583,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.116,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.765,
+      "standard_error": null,
+      "sample_size": 1181,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.121,
+      "standard_error": null,
+      "sample_size": 1181,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.859,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.206,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.816,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.187,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.851,
+      "standard_error": null,
+      "sample_size": 1259,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.166,
+      "standard_error": null,
+      "sample_size": 1259,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "All differentials in Model 1 are significantly different from zero at 1% level.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.362,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.093,
+      "standard_error": null,
+      "sample_size": 2516,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.382,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.088,
+      "standard_error": null,
+      "sample_size": 4962,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.413,
+      "standard_error": null,
+      "sample_size": 2400,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": 2400,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 5%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.367,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.099,
+      "standard_error": null,
+      "sample_size": 1208,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 5%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.33,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": 2546,
+      "sample": "men only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.423,
+      "standard_error": null,
+      "sample_size": 1153,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": 1153,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 5%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.341,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.066,
+      "standard_error": null,
+      "sample_size": 1308,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 10%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.409,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": 2416,
+      "sample": "women only",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Significant at 1%.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.364,
+      "standard_error": null,
+      "sample_size": 1247,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant).",
+      "data_source": "Table 1",
+      "coef_variable_name": "higher_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": 1247,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "In Model 2 all differentials are significantly different from zero at 1% level, except for the ones marked with ** (significant at 5%), * (significant at 10%) or # (not significant). Not significant.",
+      "data_source": "Table 1",
+      "coef_variable_name": "secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.644,
+      "standard_error": null,
+      "sample_size": 1776,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimates from split samples. Difference in returns for Estonians and non-Estonians is statistically significant at 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.318,
+      "standard_error": null,
+      "sample_size": 740,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimates from split samples. Difference in returns for Estonians and non-Estonians is statistically significant at 1% level. Non-Estonians.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.492,
+      "standard_error": null,
+      "sample_size": 3124,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimates from split samples. Difference in returns for Latvians and non-Latvians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.458,
+      "standard_error": null,
+      "sample_size": 1838,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Estimates from split samples. Difference in returns for Latvians and non-Latvians is not significant even at 10% level. Non-Latvians.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.588,
+      "standard_error": null,
+      "sample_size": 2098,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimates from split samples. Difference in returns for Lithuanians and non-Lithuanians is not significant even at 10% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.561,
+      "standard_error": null,
+      "sample_size": 444,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Estimates from split samples. Difference in returns for Lithuanians and non-Lithuanians is not significant even at 10% level. Non-Lithuanians.",
+      "data_source": "Table 2",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.504,
+      "standard_error": null,
+      "sample_size": 1778,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Urban area. The difference is small and not statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Estonia",
+      "year": 2000,
+      "coefficient": 0.569,
+      "standard_error": null,
+      "sample_size": 738,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Rural area. The difference is small and not statistically significant.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.451,
+      "standard_error": null,
+      "sample_size": 3743,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Urban area.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.691,
+      "standard_error": null,
+      "sample_size": 1219,
+      "sample": "total",
+      "estimation_method": "interval regression",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Rural area.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.578,
+      "standard_error": null,
+      "sample_size": 2175,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Urban area.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    },
+    {
+      "country": "Lithuania",
+      "year": 2000,
+      "coefficient": 0.874,
+      "standard_error": null,
+      "sample_size": 367,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Rural area.",
+      "data_source": "Table 3",
+      "coef_variable_name": "higher_education_vs_secondary_education"
+    }
+  ]
+}

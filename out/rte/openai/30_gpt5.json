@@ -1,0 +1,384 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.039,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.081,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.105,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.186,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.115,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.217,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.311,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.184,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.542,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.146,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.234,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.631,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.373,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.66,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Log wage regression with controls for industry and county; additional covariates include experience, tenure, gender, foreign-born, Estonian language, ownership/firm size.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "estimates": [
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.044,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Elementary education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.163,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Vocational education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.319,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Middle school education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.52,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "University (2 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.715,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "University (4 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.107,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Elementary education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Vocational education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.406,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Middle school education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.677,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "University (2 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.943,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "University (4 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.079,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Elementary education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.164,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.37,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Middle school education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.569,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "University (2 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.768,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "University (4 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Elementary education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.183,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Vocational education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.465,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Middle school education",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.685,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "University (2 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.94,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "Less than elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "University (4 years)",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    }
+  ]
+}

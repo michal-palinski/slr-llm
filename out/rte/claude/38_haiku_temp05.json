@@ -1,0 +1,949 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.111,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.089,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.103,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.407,
+      "standard_error": 0.017,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Primary education; experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.393,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Primary education; experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.302,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship, no GCE; experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.357,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Apprenticeship, no GCE; experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "University education; experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.498,
+      "standard_error": 0.026,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "University education; experience and its square included as controls",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.378,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Primary education; experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.351,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Primary education; experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.263,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Apprenticeship, no GCE; experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.284,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Apprenticeship, no GCE; experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.494,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 484126,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "University education; experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.454,
+      "standard_error": 0.022,
+      "standard_deviation": null,
+      "n_obs": 321641,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "University education; experience, firm controls (employment and square, industry, ownership, regional dummies) included",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 24-30; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.105,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 31-37; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 38-44; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.087,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 45-51; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.087,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Age group 52-61; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.316,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; age group 24-30; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.362,
+      "standard_error": 0.022,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; age group 31-37; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.395,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; age group 38-44; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.405,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; age group 45-51; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.407,
+      "standard_error": 0.012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; age group 52-61; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.21,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; age group 24-30; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.243,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; age group 31-37; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.282,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; age group 38-44; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.315,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; age group 45-51; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.343,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; age group 52-61; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.448,
+      "standard_error": 0.026,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; age group 24-30; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.535,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; age group 31-37; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.511,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; age group 38-44; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.468,
+      "standard_error": 0.024,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; age group 45-51; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.431,
+      "standard_error": 0.021,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; age group 52-61; all firm and worker control variables included",
+      "data_source": "Table 4",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.427,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.37,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.36,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Primary education; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.271,
+      "standard_error": 0.013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.279,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.272,
+      "standard_error": 0.006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "Apprenticeship, no GCE; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "apprenticeship_no_gce"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.409,
+      "standard_error": 0.03,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.481,
+      "standard_error": 0.02,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2002,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.482,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Secondary education with GCE",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "total",
+      "comment": "University education; all workers, all controls and female dummy included",
+      "data_source": "Table 5",
+      "coef_variable_name": "university_education"
+    }
+  ]
+}

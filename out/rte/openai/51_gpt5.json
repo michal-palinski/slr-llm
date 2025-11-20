@@ -1,0 +1,802 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.043,
+      "standard_error": 0.000959,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1988 Microcensus; state sector full-time employees; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.037,
+      "standard_error": 0.001237,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1988 Microcensus; state sector full-time employees; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.001493,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1988 Microcensus; state sector full-time employees; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": 0.006383,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.153,
+      "standard_error": 0.006659,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4,
+      "standard_error": 0.009414,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.052,
+      "standard_error": 0.008932,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.121,
+      "standard_error": 0.009823,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.313,
+      "standard_error": 0.011512,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.059,
+      "standard_error": 0.008981,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.184,
+      "standard_error": 0.009096,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.463,
+      "standard_error": 0.01381,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1988 Microcensus; state sector; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.057,
+      "standard_error": 0.00549,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 Surveys of Economic Expectations and Attitudes; economy-wide; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 5",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.045,
+      "standard_error": 0.007936,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1996 Surveys of Economic Expectations and Attitudes; economy-wide; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.007456,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1996 Surveys of Economic Expectations and Attitudes; economy-wide; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "School years"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.147,
+      "standard_error": 0.043109,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.302,
+      "standard_error": 0.043962,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5,
+      "standard_error": 0.051653,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.096,
+      "standard_error": 0.067606,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.239,
+      "standard_error": 0.072202,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.387,
+      "standard_error": 0.078658,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.192,
+      "standard_error": 0.055491,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.366,
+      "standard_error": 0.054391,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.613,
+      "standard_error": 0.068111,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "1996 economy-wide; education entered as dummies; controls include quadratic potential experience.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.146,
+      "standard_error": 0.041361,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide specification without private/ownership controls; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.318,
+      "standard_error": 0.042171,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide specification without private/ownership controls; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.531,
+      "standard_error": 0.04949,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide specification without private/ownership controls; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.142,
+      "standard_error": 0.04,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide specification with private/ownership controls (Private, PREMP, PROWN); controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.314,
+      "standard_error": 0.040934,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide specification with private/ownership controls (Private, PREMP, PROWN); controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.51,
+      "standard_error": 0.048158,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 economy-wide specification with private/ownership controls (Private, PREMP, PROWN); controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.12,
+      "standard_error": 0.056075,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 state enterprises only; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.357,
+      "standard_error": 0.054251,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 state enterprises only; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.537,
+      "standard_error": 0.061454,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 state enterprises only; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.157,
+      "standard_error": 0.062053,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 privatized former state enterprises; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.314,
+      "standard_error": 0.066105,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 privatized former state enterprises; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.618,
+      "standard_error": 0.090351,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 privatized former state enterprises; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.05,
+      "standard_error": 0.101834,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 new private enterprises; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.179,
+      "standard_error": 0.109146,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 new private enterprises; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.479,
+      "standard_error": 0.132083,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 new private enterprises; sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.042,
+      "standard_error": 0.096774,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 new private enterprises with additional controls (PREMP, PROWN); sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": 0.10303,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 new private enterprises with additional controls (PREMP, PROWN); sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.382,
+      "standard_error": 0.125658,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary school completion",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "1996 new private enterprises with additional controls (PREMP, PROWN); sector-specific regression; controls include quadratic potential experience and a female dummy.",
+      "data_source": "Table 6",
+      "coef_variable_name": "University"
+    }
+  ]
+}

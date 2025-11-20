@@ -1,0 +1,196 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.54,
+      "standard_error": null,
+      "sample_size": 914,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 7.62.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.23,
+      "standard_error": null,
+      "sample_size": 914,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 3.69.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.11,
+      "standard_error": null,
+      "sample_size": 914,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 1.32.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.46,
+      "standard_error": null,
+      "sample_size": 933,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 5.68.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": 933,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 0.38.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.15,
+      "standard_error": null,
+      "sample_size": 933,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 1.10.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.59,
+      "standard_error": null,
+      "sample_size": 1097,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 8.69.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.17,
+      "standard_error": null,
+      "sample_size": 1097,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 2.70.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.029,
+      "standard_error": null,
+      "sample_size": 1097,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 0.31.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.29,
+      "standard_error": null,
+      "sample_size": 564,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 2.73.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Higher Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": -0.023,
+      "standard_error": null,
+      "sample_size": 564,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 0.24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary Education"
+    },
+    {
+      "country": "Latvia",
+      "year": 1997,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": 564,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "T-statistic in parentheses: 0.38.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational Education"
+    }
+  ]
+}

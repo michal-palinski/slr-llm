@@ -1,0 +1,84 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "sample_size": 5424,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Basic Mincer earnings regression with controls for experience, experience squared, gender, region dummies, and year dummies. Standard errors corrected for firm clustering.",
+      "data_source": "Table 8, Spec. 2",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "sample_size": 5424,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Regression combining variables from specifications 1 and 2, including experience, experience squared, gender, region dummies, and year dummies. Standard errors corrected for firm clustering.",
+      "data_source": "Table 8, Spec. 3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.025,
+      "standard_error": 0.01,
+      "sample_size": 4482,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Pooled regression with full controls including experience, experience squared, female, tenure, skilled blue-collar, technician, professional, computer use, married, small firm, medium firm, large firm variables. Sector, region, and year dummies also included. Standard errors corrected for firm clustering.",
+      "data_source": "Table 10, Pooled",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.036,
+      "standard_error": 0.014,
+      "sample_size": 868,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-section regression for 1997 with full controls including experience, experience squared, female, tenure, skilled blue-collar, technician, professional, computer use, married, small firm, medium firm, large firm variables. Sector and region dummies also included. Standard errors corrected for firm clustering.",
+      "data_source": "Table 10, 1997",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.011,
+      "standard_error": 0.014,
+      "sample_size": 718,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-section regression for 2002 with full controls including experience, experience squared, female, tenure, skilled blue-collar, technician, professional, computer use, married, small firm, medium firm, large firm variables. Sector and region dummies also included. Standard errors corrected for firm clustering.",
+      "data_source": "Table 10, 2002",
+      "coef_variable_name": "Education"
+    }
+  ]
+}

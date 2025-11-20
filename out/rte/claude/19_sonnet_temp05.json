@@ -1,0 +1,1714 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.00037,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.09,
+      "standard_error": 0.00035,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": 0.00062,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Instrumental variables using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.138,
+      "standard_error": 0.00064,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Instrumental variables using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": 0.0005,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Instrumental variables using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": 0.00274,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": 0.00308,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.136,
+      "standard_error": 0.00346,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": 0.00553,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational w/ exam"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.198,
+      "standard_error": 0.00604,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational w/ exam"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.221,
+      "standard_error": 0.00482,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational w/ exam"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.348,
+      "standard_error": 0.00337,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.354,
+      "standard_error": 0.00379,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.408,
+      "standard_error": 0.00396,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.257,
+      "standard_error": 0.00569,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.289,
+      "standard_error": 0.00603,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.365,
+      "standard_error": 0.00569,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.686,
+      "standard_error": 0.0037,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.731,
+      "standard_error": 0.00401,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.807,
+      "standard_error": 0.00406,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.945,
+      "standard_error": 0.00925,
+      "standard_deviation": null,
+      "n_obs": 117699,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.951,
+      "standard_error": 0.00881,
+      "standard_deviation": null,
+      "n_obs": 122192,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.81,
+      "standard_error": 0.00814,
+      "standard_deviation": null,
+      "n_obs": 170826,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.00077,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.00058,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": 0.00063,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "IV",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": 0.00137,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Instrumental variables using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "IV",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.11,
+      "standard_error": 0.00095,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Instrumental variables using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.122,
+      "standard_error": 0.00098,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Instrumental variables using one-digit occupational dummies as instruments",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.095,
+      "standard_error": 0.00553,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.125,
+      "standard_error": 0.00428,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.121,
+      "standard_error": 0.00482,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.103,
+      "standard_error": 0.00859,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational w/ exam"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.129,
+      "standard_error": 0.00607,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational w/ exam"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.186,
+      "standard_error": 0.00665,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Vocational w/ exam"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.254,
+      "standard_error": 0.00667,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.313,
+      "standard_error": 0.00501,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.327,
+      "standard_error": 0.00563,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.164,
+      "standard_error": 0.01069,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.234,
+      "standard_error": 0.00696,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.265,
+      "standard_error": 0.00822,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.544,
+      "standard_error": 0.00759,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.659,
+      "standard_error": 0.00576,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.71,
+      "standard_error": 0.00627,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.827,
+      "standard_error": 0.01962,
+      "standard_deviation": null,
+      "n_obs": 23849,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.894,
+      "standard_error": 0.01693,
+      "standard_deviation": null,
+      "n_obs": 53717,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.899,
+      "standard_error": 0.01731,
+      "standard_deviation": null,
+      "n_obs": 49984,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.35,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.41,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.12,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.37,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.69,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.81,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.95,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.81,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.031,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "IV",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "IV",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.122,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.09,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Specialized secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.01,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.16,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "General secondary"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.42,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.54,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.71,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.56,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.53,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Figures from Chase (1998)",
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.83,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.9,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "Post-graduate"
+    }
+  ]
+}

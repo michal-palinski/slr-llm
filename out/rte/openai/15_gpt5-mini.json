@@ -1,0 +1,574 @@
+{
+  "estimates": [
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.044,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.107,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.163,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.201,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.319,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.406,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.52,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.677,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.715,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15884,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.943,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10822,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.079,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.164,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.183,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.37,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.465,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.569,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.685,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1987,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.768,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 14590,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.94,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 10376,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "t-statistics in parentheses; workers with less than an elementary education are not included. Dependent variable is natural log of average hourly earnings over an employment spell.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.038,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.087,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.156,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years) (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.228,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years) (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.033,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Elementary (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.018,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Vocational (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.095,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "Middle school (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.116,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (2 years) (change 1987-1991)"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.171,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than an elementary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Change (1991 minus 1987) reported in Table 1; t-statistics in parentheses for the change. Workers with less than an elementary education are not included.",
+      "data_source": "Table 1",
+      "coef_variable_name": "University (4 years) (change 1987-1991)"
+    }
+  ]
+}

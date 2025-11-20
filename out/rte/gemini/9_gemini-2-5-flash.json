@@ -1,0 +1,3076 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.124,
+      "standard_error": 0.015,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R². Robust standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.179,
+      "standard_error": 0.012,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R². Robust standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.191,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R². Robust standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.179,
+      "standard_error": 0.019,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R². Robust standard errors in parentheses.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.121,
+      "standard_error": 0.024,
+      "sample_size": 2053,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.008,
+      "standard_error": 0.028,
+      "sample_size": 2053,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Prime age: 35-54 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Prime age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Prime age"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.007,
+      "standard_error": 0.046,
+      "sample_size": 2053,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Exit age: 55-65 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Exit age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Exit age"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.17,
+      "standard_error": 0.017,
+      "sample_size": 3259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.013,
+      "standard_error": 0.021,
+      "sample_size": 3259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Prime age: 35-54 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Prime age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Prime age"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": -0.041,
+      "standard_error": 0.027,
+      "sample_size": 3259,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Exit age: 55-65 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Exit age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Exit age"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.184,
+      "standard_error": 0.017,
+      "sample_size": 2158,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.01,
+      "standard_error": 0.022,
+      "sample_size": 2158,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Prime age: 35-54 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Prime age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Prime age"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.024,
+      "standard_error": 0.043,
+      "sample_size": 2158,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Exit age: 55-65 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Exit age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Exit age"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.183,
+      "standard_error": 0.019,
+      "sample_size": 2105,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.076,
+      "standard_error": 0.03,
+      "sample_size": 2105,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Prime age: 35-54 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Prime age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Prime age"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.09,
+      "standard_error": 0.038,
+      "sample_size": 2105,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 25-65 (Canada includes part-time employees). Exit age: 55-65 years. Coeffcient on numeracy reflects returns to numeracy skills for baseline category, i.e., entry-age workers (25-34 years). This is an interaction term for 'Numeracy x Exit age'. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Numeracy x Exit age"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.074,
+      "standard_error": 0.02,
+      "sample_size": 1065,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.045,
+      "standard_error": 0.01,
+      "sample_size": 1065,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Years schooling included as a control. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.116,
+      "standard_error": 0.014,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.055,
+      "standard_error": 0.005,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Years schooling included as a control. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.071,
+      "standard_error": 0.015,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.09,
+      "standard_error": 0.006,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Years schooling included as a control. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.086,
+      "standard_error": 0.018,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.084,
+      "standard_error": 0.006,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Years schooling included as a control. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.059,
+      "standard_error": 0.008,
+      "sample_size": 1065,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.074,
+      "standard_error": 0.005,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.101,
+      "standard_error": 0.005,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.095,
+      "standard_error": 0.006,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). Experience² divided by 1000. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A2",
+      "coef_variable_name": "Years schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.124,
+      "standard_error": 0.015,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 1)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.179,
+      "standard_error": 0.012,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 1)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.191,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 1)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.179,
+      "standard_error": 0.019,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 1)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.123,
+      "standard_error": 0.015,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 2)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.138,
+      "standard_error": 0.013,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 2)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.201,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 2)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.139,
+      "standard_error": 0.019,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 2)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.11,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 3)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.165,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 3)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.135,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 3)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.119,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 3)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.079,
+      "standard_error": 0.02,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.117,
+      "standard_error": 0.02,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.201,
+      "standard_error": 0.021,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": -0.027,
+      "standard_error": 0.021,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.078,
+      "standard_error": 0.015,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.066,
+      "standard_error": 0.016,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.098,
+      "standard_error": 0.022,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.06,
+      "standard_error": 0.029,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Test scores standardized to std. dev. 1 within each country. Numeracy and Literacy skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 4)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.078,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.068,
+      "standard_error": 0.035,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.184,
+      "standard_error": 0.026,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.036,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.077,
+      "standard_error": 0.03,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.095,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.086,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.064,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 5)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.042,
+      "standard_error": 0.026,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.09,
+      "standard_error": 0.028,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.06,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.017,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.098,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.048,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.005,
+      "standard_error": 0.039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.095,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 6)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.027,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": -0.002,
+      "standard_error": 0.027,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.04,
+      "standard_error": 0.028,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.06,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.015,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.099,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.085,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.048,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.005,
+      "standard_error": 0.039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.093,
+      "standard_error": 0.04,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Literacy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.085,
+      "standard_error": 0.039,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. All models with problem solving do not include Cyprus, France, Italy, and Spain, where problem-solving skills were not tested, as well as individuals who opted out of the problem-solving test. Test scores standardized to std. dev. 1 within each country. Numeracy, Literacy and Problem Solving skills entered jointly. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 7)",
+      "coef_variable_name": "Problem solving"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.15,
+      "standard_error": 0.019,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 in the entire international sample. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 8)",
+      "coef_variable_name": "Numeracy (int. stand.)"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.208,
+      "standard_error": 0.014,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 in the entire international sample. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 8)",
+      "coef_variable_name": "Numeracy (int. stand.)"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.203,
+      "standard_error": 0.018,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 in the entire international sample. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 8)",
+      "coef_variable_name": "Numeracy (int. stand.)"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.197,
+      "standard_error": 0.021,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 in the entire international sample. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A3 (Model 8)",
+      "coef_variable_name": "Numeracy (int. stand.)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.089,
+      "standard_error": 0.025,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Males subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Males subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.197,
+      "standard_error": 0.021,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Males subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.178,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Males subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.189,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for women is calculated as the sum of the baseline 'Numeracy' coefficient (0.124) and the 'Δ Females' interaction term (0.065). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Females subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.202,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for women is calculated as the sum of the baseline 'Numeracy' coefficient (0.179) and the 'Δ Females' interaction term (0.023). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Females subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.195,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for women is calculated as the sum of the baseline 'Numeracy' coefficient (0.191) and the 'Δ Females' interaction term (0.004). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Females subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.158,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for women is calculated as the sum of the baseline 'Numeracy' coefficient (0.179) and the 'Δ Females' interaction term (-0.021). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Females subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.089,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers with low-educated parents. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Low parent ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.097,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers with low-educated parents. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Low parent ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.124,
+      "standard_error": 0.029,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers with low-educated parents. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Low parent ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.121,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers with low-educated parents. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Low parent ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.108,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with medium-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.089) and the 'Δ Medium par. ed.' interaction term (0.019). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Medium par. ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.155,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with medium-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.097) and the 'Δ Medium par. ed.' interaction term (0.058). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Medium par. ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.155,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with medium-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.124) and the 'Δ Medium par. ed.' interaction term (0.031). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Medium par. ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.158,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with medium-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.121) and the 'Δ Medium par. ed.' interaction term (0.037). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Medium par. ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.16,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with high-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.089) and the 'Δ High par. ed.' interaction term (0.071). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (High parent ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.226,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with high-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.097) and the 'Δ High par. ed.' interaction term (0.129). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (High parent ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.204,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with high-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.124) and the 'Δ High par. ed.' interaction term (0.080). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (High parent ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.171,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers with high-educated parents is calculated as the sum of the 'Low parent ed.' 'Numeracy' coefficient (0.121) and the 'Δ High par. ed.' interaction term (0.050). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (High parent ed. subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.112,
+      "standard_error": 0.018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers in the private sector. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Private sector subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.185,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers in the private sector. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Private sector subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.193,
+      "standard_error": 0.023,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers in the private sector. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Private sector subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.174,
+      "standard_error": 0.026,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of workers in the private sector. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Private sector subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.155,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers in the public sector is calculated as the sum of the 'Private sector' 'Numeracy' coefficient (0.112) and the 'Δ Public sector' interaction term (0.043). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Public sector subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers in the public sector is calculated as the sum of the 'Private sector' 'Numeracy' coefficient (0.185) and the 'Δ Public sector' interaction term (-0.009). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Public sector subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.139,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers in the public sector is calculated as the sum of the 'Private sector' 'Numeracy' coefficient (0.193) and the 'Δ Public sector' interaction term (-0.054). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Public sector subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for workers in the public sector is calculated as the sum of the 'Private sector' 'Numeracy' coefficient (0.174) and the 'Δ Public sector' interaction term (-0.084). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Public sector subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.126,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of native workers. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Natives subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of native workers. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Natives subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.233,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of native workers. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Natives subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.176,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Refers to the subgroup of native workers. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Natives subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.093,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for migrant workers is calculated as the sum of the 'Natives' 'Numeracy' coefficient (0.126) and the 'Δ Migrants' interaction term (-0.033). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Migrants subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.157,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for migrant workers is calculated as the sum of the 'Natives' 'Numeracy' coefficient (0.177) and the 'Δ Migrants' interaction term (-0.020). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Migrants subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.11,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for migrant workers is calculated as the sum of the 'Natives' 'Numeracy' coefficient (0.233) and the 'Δ Migrants' interaction term (-0.123). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Migrants subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). The coefficient for 'Numeracy' for migrant workers is calculated as the sum of the 'Natives' 'Numeracy' coefficient (0.176) and the 'Δ Migrants' interaction term (-0.028). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Migrants subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": -0.005,
+      "standard_error": 0.068,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses. Refers to the subgroup of part-time workers.",
+      "data_source": "Table A4 (Part-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.096,
+      "standard_error": 0.025,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses. Refers to the subgroup of part-time workers.",
+      "data_source": "Table A4 (Part-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.013,
+      "standard_error": 0.026,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses. Refers to the subgroup of part-time workers.",
+      "data_source": "Table A4 (Part-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.044,
+      "standard_error": 0.087,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses. Refers to the subgroup of part-time workers.",
+      "data_source": "Table A4 (Part-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": -0.081,
+      "standard_error": null,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. The coefficient for 'Numeracy' for full-time workers is calculated as the sum of the 'Part-time' 'Numeracy' coefficient (-0.005) and the 'Δ Full-time' interaction term (-0.076). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Full-time subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.141,
+      "standard_error": null,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. The coefficient for 'Numeracy' for full-time workers is calculated as the sum of the 'Part-time' 'Numeracy' coefficient (0.096) and the 'Δ Full-time' interaction term (0.045). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Full-time subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.072,
+      "standard_error": null,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. The coefficient for 'Numeracy' for full-time workers is calculated as the sum of the 'Part-time' 'Numeracy' coefficient (-0.013) and the 'Δ Full-time' interaction term (-0.059). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Full-time subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.171,
+      "standard_error": null,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54, additionally includes part-time employees. The coefficient for 'Numeracy' for full-time workers is calculated as the sum of the 'Part-time' 'Numeracy' coefficient (0.044) and the 'Δ Full-time' interaction term (0.127). All regressions control for gender, a quadratic polynomial in actual work experience, the respective subgroup indicator, and interactions of the covariates with the respective subgroup indicator. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A4 (Full-time subgroup - calculated)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.115,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and parental education (adds controls for low/medium/high parental education). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Parental education [3])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.156,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and parental education (adds controls for low/medium/high parental education). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Parental education [3])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.17,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and parental education (adds controls for low/medium/high parental education). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Parental education [3])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.14,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and parental education (adds controls for low/medium/high parental education). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Parental education [3])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.123,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and a migrant indicator (adds control for indicator variable for first-generation migrants). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Migrant [1])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.175,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and a migrant indicator (adds control for indicator variable for first-generation migrants). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Migrant [1])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.191,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and a migrant indicator (adds control for indicator variable for first-generation migrants). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Migrant [1])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.179,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and a migrant indicator (adds control for indicator variable for first-generation migrants). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Migrant [1])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.114,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in potential work experience (age minus years of schooling minus 6). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Potential experience [2])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.153,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in potential work experience (age minus years of schooling minus 6). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Potential experience [2])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.173,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in potential work experience (age minus years of schooling minus 6). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Potential experience [2])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.158,
+      "standard_error": 0.018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in potential work experience (age minus years of schooling minus 6). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Potential experience [2])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.055,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISCO (adds controls for one-digit occupation categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISCO [10])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.097,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISCO (adds controls for one-digit occupation categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISCO [10])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.099,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISCO (adds controls for one-digit occupation categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISCO [10])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISCO (adds controls for one-digit occupation categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISCO [10])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.107,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISIC (adds controls for one-digit industry categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISIC [22])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.16,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISIC (adds controls for one-digit industry categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISIC [22])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.166,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISIC (adds controls for one-digit industry categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISIC [22])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.17,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and ISIC (adds controls for one-digit industry categories). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (ISIC [22])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.088,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and educational attainment (adds controls for 6 ISCED dummies). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Educational attainment [6])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.118,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and educational attainment (adds controls for 6 ISCED dummies). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Educational attainment [6])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.083,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and educational attainment (adds controls for 6 ISCED dummies). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Educational attainment [6])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.101,
+      "standard_error": 0.018,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender, a quadratic polynomial in actual work experience, and educational attainment (adds controls for 6 ISCED dummies). Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A5 (Educational attainment [6])",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.11,
+      "standard_error": 0.017,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Baseline)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.15,
+      "standard_error": 0.013,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Baseline)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.149,
+      "standard_error": 0.019,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Baseline)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.133,
+      "standard_error": 0.019,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Baseline)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.048,
+      "standard_error": 0.046,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (Med. par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Med. par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.021,
+      "standard_error": 0.017,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (Med. par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Med. par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.148,
+      "standard_error": 0.036,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (Med. par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Med. par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.141,
+      "standard_error": 0.035,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (Med. par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Med. par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.156,
+      "standard_error": 0.064,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (High par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (High par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.106,
+      "standard_error": 0.027,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (High par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (High par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.408,
+      "standard_error": 0.059,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (High par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (High par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.468,
+      "standard_error": 0.063,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Parental education categories (High par. ed.) included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (High par. ed. subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": -0.074,
+      "standard_error": 0.109,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Migrant status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Migrant subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": -0.051,
+      "standard_error": 0.031,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Migrant status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Migrant subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.03,
+      "standard_error": 0.047,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Migrant status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Migrant subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.004,
+      "standard_error": 0.048,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Migrant status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Migrant subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": -0.076,
+      "standard_error": 0.099,
+      "sample_size": 2045,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Full-time work status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Full-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.045,
+      "standard_error": 0.046,
+      "sample_size": 1779,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Full-time work status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Full-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.069,
+      "standard_error": 0.03,
+      "sample_size": 1395,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Full-time work status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Full-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.156,
+      "standard_error": 0.034,
+      "sample_size": 1805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage. Sample: employees aged 35-54. Numeracy score standardized to std. dev. 1 within each country. Experience² divided by 1000. All regressions control for gender, a quadratic polynomial in actual work experience, and other control variables as specified in Table A4. Full-time work status included as control. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A6 (Full-time subgroup)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.097,
+      "standard_error": 0.017,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage measured as decile medians. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly deciles)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.174,
+      "standard_error": 0.012,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage measured as decile medians. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly deciles)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.192,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage measured as decile medians. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly deciles)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.169,
+      "standard_error": 0.017,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage measured as decile medians. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly deciles)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.129,
+      "standard_error": 0.015,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.184,
+      "standard_error": 0.015,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.193,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.192,
+      "standard_error": 0.02,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "hourly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross hourly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Hourly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.128,
+      "standard_error": 0.015,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage excluding bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.175,
+      "standard_error": 0.013,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage excluding bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.173,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage excluding bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.182,
+      "standard_error": 0.02,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage excluding bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; R2 refers to within-country R2. Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.151,
+      "standard_error": 0.017,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.18,
+      "standard_error": 0.013,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.18,
+      "standard_error": 0.017,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.195,
+      "standard_error": 0.02,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 0.109,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses for sample including self-employed. Sample: full-time employees aged 35-54 (Canada includes part-time employees), self-employed included. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus incl. self-employd)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 0.171,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses for sample including self-employed. Sample: full-time employees aged 35-54 (Canada includes part-time employees), self-employed included. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus incl. self-employd)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.195,
+      "standard_error": 0.02,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses for sample including self-employed. Sample: full-time employees aged 35-54 (Canada includes part-time employees), self-employed included. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus incl. self-employd)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 0.177,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: log gross monthly wage including bonuses for sample including self-employed. Sample: full-time employees aged 35-54 (Canada includes part-time employees), self-employed included. All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Monthly + bonus incl. self-employd)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Czech Republic",
+      "year": null,
+      "coefficient": 8.4,
+      "standard_error": 0.994,
+      "sample_size": 1066,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: respondent's position in within-country gross hourly wage distribution. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Position in wage distribution)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Estonia",
+      "year": null,
+      "coefficient": 12.5,
+      "standard_error": 0.68,
+      "sample_size": 1767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: respondent's position in within-country gross hourly wage distribution. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Position in wage distribution)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 8.0,
+      "standard_error": 0.704,
+      "sample_size": 816,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: respondent's position in within-country gross hourly wage distribution. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Position in wage distribution)",
+      "coef_variable_name": "Numeracy"
+    },
+    {
+      "country": "Slovak Republic",
+      "year": null,
+      "coefficient": 9.1,
+      "standard_error": 0.842,
+      "sample_size": 1198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "comment": "Least squares regressions weighted by sampling weights. Dependent variable: respondent's position in within-country gross hourly wage distribution. Sample: full-time employees aged 35-54 (Canada includes part-time employees). All regressions control for gender and a quadratic polynomial in actual work experience. Numeracy score standardized to std. dev. 1 within each country. Pooled specification includes country fixed effects and gives same weight to each country; Robust standard errors in parentheses.",
+      "data_source": "Table A7 (Position in wage distribution)",
+      "coef_variable_name": "Numeracy"
+    }
+  ]
+}

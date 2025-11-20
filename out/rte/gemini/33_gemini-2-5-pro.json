@@ -1,0 +1,228 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.0683,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.0609,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2000,
+      "coefficient": 0.066,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.0544,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.0872,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.0927,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.0879,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, with opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.0843,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.0768,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2000,
+      "coefficient": 0.0821,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.0704,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.1026,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.1062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.1021,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Heckman selection model",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Yearly return to university education, without opportunity cost.",
+      "data_source": "Table 6",
+      "coef_variable_name": "university education"
+    }
+  ]
+}

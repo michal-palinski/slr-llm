@@ -1,0 +1,628 @@
+{
+  "estimates": [
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.031,
+      "standard_error": 0.015,
+      "sample_size": 459,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.024,
+      "standard_error": 0.008,
+      "sample_size": 609,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.047,
+      "standard_error": 0.008,
+      "sample_size": 854,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.046,
+      "standard_error": 0.008,
+      "sample_size": 805,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.039,
+      "standard_error": 0.006,
+      "sample_size": 1237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.042,
+      "standard_error": 0.005,
+      "sample_size": 1339,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.043,
+      "standard_error": 0.004,
+      "sample_size": 1676,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.034,
+      "standard_error": 0.003,
+      "sample_size": 2606,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.064,
+      "standard_error": 0.011,
+      "sample_size": 1228,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1994,
+      "coefficient": 0.059,
+      "standard_error": 0.001,
+      "sample_size": 25565,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "sample_size": 23644,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1996,
+      "coefficient": 0.067,
+      "standard_error": 0.001,
+      "sample_size": 23919,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1997,
+      "coefficient": 0.069,
+      "standard_error": 0.001,
+      "sample_size": 15508,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1998,
+      "coefficient": 0.078,
+      "standard_error": 0.001,
+      "sample_size": 21518,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1999,
+      "coefficient": 0.082,
+      "standard_error": 0.001,
+      "sample_size": 18963,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.085,
+      "standard_error": 0.001,
+      "sample_size": 17486,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.027,
+      "standard_error": 0.011,
+      "sample_size": 459,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.03,
+      "standard_error": 0.009,
+      "sample_size": 609,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.006,
+      "sample_size": 854,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.038,
+      "standard_error": 0.006,
+      "sample_size": 805,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.033,
+      "standard_error": 0.005,
+      "sample_size": 1237,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.034,
+      "standard_error": 0.004,
+      "sample_size": 1339,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.038,
+      "standard_error": 0.003,
+      "sample_size": 1676,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.033,
+      "standard_error": 0.003,
+      "sample_size": 2606,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": null,
+      "coefficient": 0.048,
+      "standard_error": 0.007,
+      "sample_size": 1228,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1994,
+      "coefficient": 0.056,
+      "standard_error": 0.001,
+      "sample_size": 25565,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": 0.065,
+      "standard_error": 0.001,
+      "sample_size": 23644,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1996,
+      "coefficient": 0.068,
+      "standard_error": 0.001,
+      "sample_size": 23919,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1997,
+      "coefficient": 0.065,
+      "standard_error": 0.002,
+      "sample_size": 15508,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1998,
+      "coefficient": 0.075,
+      "standard_error": 0.001,
+      "sample_size": 21518,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1999,
+      "coefficient": 0.079,
+      "standard_error": 0.001,
+      "sample_size": 18963,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.083,
+      "standard_error": 0.001,
+      "sample_size": 17486,
+      "sample": "total",
+      "estimation_method": "LAD",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1994,
+      "coefficient": 0.072,
+      "standard_error": 0.013,
+      "sample_size": 801,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1995,
+      "coefficient": 0.095,
+      "standard_error": 0.013,
+      "sample_size": 789,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1996,
+      "coefficient": 0.137,
+      "standard_error": 0.009,
+      "sample_size": 1310,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1997,
+      "coefficient": 0.132,
+      "standard_error": 0.011,
+      "sample_size": 861,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1998,
+      "coefficient": 0.155,
+      "standard_error": 0.009,
+      "sample_size": 1441,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 1999,
+      "coefficient": 0.137,
+      "standard_error": 0.008,
+      "sample_size": 1492,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2000,
+      "coefficient": 0.127,
+      "standard_error": 0.008,
+      "sample_size": 1548,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-agricultural self-employed",
+      "data_source": "Table 9",
+      "coef_variable_name": "years of schooling"
+    }
+  ]
+}

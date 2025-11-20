@@ -1,0 +1,388 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": 0.0016666666666666666,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.003198030587218173,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.042,
+      "standard_error": 0.0018584070796460177,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.058,
+      "standard_error": 0.003346544362148523,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.028,
+      "standard_error": 0.00211945237312111,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.049,
+      "standard_error": 0.002863744999410222,
+      "sample_size": 1776,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.044,
+      "standard_error": 0.0025068353010241195,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.054,
+      "standard_error": 0.002967032967032967,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.03,
+      "standard_error": 0.0017964071856287425,
+      "sample_size": 4278,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.049,
+      "standard_error": 0.0034101624113475172,
+      "sample_size": 1862,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.048,
+      "standard_error": 0.002023609209535939,
+      "sample_size": 4144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.00354388084562995,
+      "sample_size": 1753,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4a",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.031,
+      "standard_error": 0.002369208779525011,
+      "sample_size": 2131,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.048,
+      "standard_error": 0.0029750787393910687,
+      "sample_size": 1759,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1984,
+      "coefficient": 0.048,
+      "standard_error": 0.002769895512433668,
+      "sample_size": 1992,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1993,
+      "coefficient": 0.05,
+      "standard_error": 0.003134835164835165,
+      "sample_size": 1492,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4b",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": 0.004160309037900874,
+      "sample_size": 460,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.036,
+      "standard_error": 0.005851694915254237,
+      "sample_size": 458,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.024,
+      "standard_error": 0.0019405191405191405,
+      "sample_size": 3818,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.053,
+      "standard_error": 0.003972339350180506,
+      "sample_size": 1404,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.05,
+      "standard_error": 0.004643087179900191,
+      "sample_size": 505,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.05,
+      "standard_error": 0.006477051297134124,
+      "sample_size": 475,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1984,
+      "coefficient": 0.039,
+      "standard_error": 0.002088789237668162,
+      "sample_size": 3639,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.003905801104972376,
+      "sample_size": 1278,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "non-Prague",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Education"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0834,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3378,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 1: Wages from primary place of work after taxes and including foreign denominated currency, in terms of roubles per month",
+      "data_source": "Table III",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3498,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 2: Wages including secondary jobs and goods received, in terms of roubles per month",
+      "data_source": "Table III",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0959,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3610,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 3: Total monthly income including wages, bonuses, profits, pensions and Wages 1 and 2",
+      "data_source": "Table III",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0621,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2649,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 1",
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0647,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2788,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 2",
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0514,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3010,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 3",
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0663,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2006,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 1",
+      "data_source": "Table V",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0862,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2224,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 2",
+      "data_source": "Table V",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0778,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2254,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 3",
+      "data_source": "Table V",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1186,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1473,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 1",
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1212,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1635,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 2",
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1301,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1655,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Wages 3",
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch 1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0412,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3021,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Corrected for sample selection using Heckman method. Wages 1",
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0376,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2304,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Corrected for sample selection using Heckman method. Wages 1",
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1087,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1671,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Corrected for sample selection using Heckman method. Wages 1",
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2393,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0891,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 755,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0516,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1853,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0796,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 796,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch1"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0563,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1479,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0994,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 527,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1166,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1214,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "State sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1702,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 441,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Non-state sector. Wages 1",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    }
+  ]
+}

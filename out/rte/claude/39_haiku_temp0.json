@@ -1,0 +1,256 @@
+{
+  "estimates": [
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0494,
+      "standard_error": 0.0028,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Basic equation specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0513,
+      "standard_error": 0.0027,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Basic equation specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0373,
+      "standard_error": 0.0072,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation specification with credential dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0336,
+      "standard_error": 0.0078,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation specification with credential dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0372,
+      "standard_error": 0.0072,
+      "standard_deviation": null,
+      "n_obs": 2873,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented-experience only specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0334,
+      "standard_error": 0.0078,
+      "standard_deviation": null,
+      "n_obs": 2316,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented-experience only specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0624,
+      "standard_error": 0.0021,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Basic equation specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0781,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Basic equation specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0266,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented equation specification with credential dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented equation specification with credential dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0275,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": 5834,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "men only",
+      "comment": "Augmented-experience only specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Croatia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.0065,
+      "standard_deviation": null,
+      "n_obs": 4263,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "hourly"
+      },
+      "sample": "women only",
+      "comment": "Augmented-experience only specification",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0401,
+      "standard_error": 0.0043,
+      "sample_size": 7343,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0491,
+      "standard_error": 0.006,
+      "sample_size": 3876,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0327,
+      "standard_error": 0.0061,
+      "sample_size": 3467,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0367,
+      "standard_error": 0.0046,
+      "sample_size": 6143,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "urban",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0629,
+      "standard_error": 0.0115,
+      "sample_size": 1200,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "rural",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0425,
+      "standard_error": 0.0048,
+      "sample_size": 5107,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "state-owned",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0419,
+      "standard_error": 0.0081,
+      "sample_size": 2236,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "private",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.028,
+      "standard_error": 0.004,
+      "sample_size": 6351,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "extended specification with job characteristics",
+      "data_source": "Table A2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0232,
+      "standard_error": 0.0049,
+      "sample_size": 5878,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.037,
+      "standard_error": 0.0066,
+      "sample_size": 3233,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0098,
+      "standard_error": 0.0074,
+      "sample_size": 2645,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0206,
+      "standard_error": 0.0053,
+      "sample_size": 4925,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "urban; extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0381,
+      "standard_error": 0.0138,
+      "sample_size": 953,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "rural; extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0227,
+      "standard_error": 0.0054,
+      "sample_size": 4384,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "state-owned; extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0213,
+      "standard_error": 0.009,
+      "sample_size": 2003,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "private; extended specification with job characteristics",
+      "data_source": "Table 6",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0042,
+      "standard_error": 0.0093,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Moscow and St Petersburg",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0415,
+      "standard_error": 0.0152,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Northern and North Western",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0358,
+      "standard_error": 0.0095,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Central and Central Black-Earth",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0589,
+      "standard_error": 0.0108,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Volga-Vyatski and Volga Basin",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0448,
+      "standard_error": 0.0127,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "North Caucasian",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0511,
+      "standard_error": 0.0101,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Ural",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0596,
+      "standard_error": 0.0208,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Western Siberian",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0785,
+      "standard_error": 0.0154,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Eastern Siberian and Far Eastern",
+      "data_source": "Table 7",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0336,
+      "standard_error": 0.0034,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0567,
+      "standard_error": 0.0043,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.0632,
+      "standard_error": 0.0037,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.0328,
+      "standard_error": 0.0044,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.0572,
+      "standard_error": 0.0057,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.037,
+      "standard_error": 0.0058,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0347,
+      "standard_error": 0.0067,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.0498,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 8",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": -0.0047,
+      "standard_error": 0.0909,
+      "sample_size": 7343,
+      "sample": "total",
+      "estimation_method": "IV",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "instrumented with lgsc8 and lgsc11 (policy changes 1959)",
+      "data_source": "Table A3",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0402,
+      "standard_error": 0.0018,
+      "sample_size": 8011,
+      "sample": "total",
+      "estimation_method": "selection-corrected OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 9",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0592,
+      "standard_error": 0.0038,
+      "sample_size": 4132,
+      "sample": "women only",
+      "estimation_method": "selection-corrected OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": null,
+      "coefficient": 0.0263,
+      "standard_error": 0.0029,
+      "sample_size": 3879,
+      "sample": "men only",
+      "estimation_method": "selection-corrected OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 10",
+      "coef_variable_name": "years_of_schooling"
+    }
+  ]
+}

@@ -1,0 +1,1894 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.055,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.091,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.077,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.103,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.149,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.114,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.216,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.125,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.172,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.0,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.099,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.01,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.026,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.126,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.091,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.171,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.175,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.227,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.384,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.258,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.448,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.432,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.455,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6257,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.423,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3584,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.232,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3024,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.476,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3929,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.441,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 4197,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.19,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.079,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.191,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.088,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.181,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.004,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.06,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.178,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.014,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.02,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.048,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.019,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.141,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.187,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.328,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.18,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.359,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.313,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.381,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3137,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.179,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1795,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1481,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.369,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1905,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.38,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2045,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.108,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.181,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.265,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.178,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.165,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.02,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.034,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.005,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.068,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.135,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.081,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.167,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.154,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.18,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.227,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.255,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.437,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.336,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.501,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.561,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.604,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3119,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.687,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1788,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.437,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1542,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.596,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2023,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2000,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.564,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2151,
+      "reference_category": "secondary education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.368,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 19666,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.383,
+      "standard_error": 0.009,
+      "standard_deviation": null,
+      "n_obs": 21114,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.43,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 20787,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.497,
+      "standard_error": 0.011,
+      "standard_deviation": null,
+      "n_obs": 20685,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.55,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 19025,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.527,
+      "standard_error": 0.018,
+      "standard_deviation": null,
+      "n_obs": 7259,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.636,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 26095,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.632,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 26316,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.683,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 26165,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "College degree"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.225,
+      "standard_error": 0.027,
+      "standard_deviation": null,
+      "n_obs": 19666,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.229,
+      "standard_error": 0.025,
+      "standard_deviation": null,
+      "n_obs": 21114,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.27,
+      "standard_error": 0.032,
+      "standard_deviation": null,
+      "n_obs": 20787,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.394,
+      "standard_error": 0.031,
+      "standard_deviation": null,
+      "n_obs": 20685,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.408,
+      "standard_error": 0.034,
+      "standard_deviation": null,
+      "n_obs": 19025,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.334,
+      "standard_error": 0.058,
+      "standard_deviation": null,
+      "n_obs": 7259,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.349,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 26095,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.348,
+      "standard_error": 0.015,
+      "standard_deviation": null,
+      "n_obs": 26316,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.386,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 26165,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "Some college"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.18,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 19666,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.205,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 21114,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.209,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 20787,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.238,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 20685,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.276,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 19025,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.264,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 7259,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.306,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 26095,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.308,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 26316,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.343,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 26165,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "High school"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.132,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 19666,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1988,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.135,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 21114,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.115,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": 20787,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1990,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.106,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 20685,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1991,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.112,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 19025,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.12,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 7259,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "quarterly"
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.149,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 26095,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.151,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 26316,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.165,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 26165,
+      "reference_category": "Primary school",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Data adjusted for change in survey frequency",
+      "data_source": "Table 6",
+      "coef_variable_name": "Basic vocational training"
+    }
+  ]
+}

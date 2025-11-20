@@ -1,0 +1,2644 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.052,
+      "standard_error": 0.00419,
+      "sample_size": 6257,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.073,
+      "standard_error": 0.00646,
+      "sample_size": 3584,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.062,
+      "standard_error": 0.00785,
+      "sample_size": 3024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.084,
+      "standard_error": 0.00549,
+      "sample_size": 3929,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.085,
+      "standard_error": 0.00586,
+      "sample_size": 4197,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.05,
+      "standard_error": 0.00588,
+      "sample_size": 3137,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.055,
+      "standard_error": 0.00965,
+      "sample_size": 1795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "* Foreign ownership variable is not available for 1992, individual private is used instead.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.047,
+      "standard_error": 0.01146,
+      "sample_size": 1481,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.064,
+      "standard_error": 0.00821,
+      "sample_size": 1905,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.07,
+      "standard_error": 0.00864,
+      "sample_size": 2045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.054,
+      "standard_error": 0.00628,
+      "sample_size": 3119,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.091,
+      "standard_error": 0.00875,
+      "sample_size": 1788,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.077,
+      "standard_error": 0.01132,
+      "sample_size": 1542,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.102,
+      "standard_error": 0.0075,
+      "sample_size": 2023,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.103,
+      "standard_error": 0.00817,
+      "sample_size": 2151,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Schooling-years"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.096,
+      "standard_error": 0.02286,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.11,
+      "standard_error": 0.02973,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.106,
+      "standard_error": 0.04077,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.111,
+      "standard_error": 0.02643,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.09,
+      "standard_error": 0.02903,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.044,
+      "standard_error": 0.01189,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.07,
+      "standard_error": 0.0175,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.078,
+      "standard_error": 0.02229,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.08,
+      "standard_error": 0.01455,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.091,
+      "standard_error": 0.01468,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.049,
+      "standard_error": 0.00925,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.082,
+      "standard_error": 0.01519,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.076,
+      "standard_error": 0.0181,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.106,
+      "standard_error": 0.01262,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.101,
+      "standard_error": 0.01423,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.041,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.061,
+      "standard_error": 0.01649,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.052,
+      "standard_error": 0.01926,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.075,
+      "standard_error": 0.01415,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.081,
+      "standard_error": 0.01397,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.016,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.075,
+      "standard_error": 0.02419,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.054,
+      "standard_error": 0.027,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.045,
+      "standard_error": 0.02143,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.09,
+      "standard_error": 0.02308,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.098,
+      "standard_error": 0.03267,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.103,
+      "standard_error": 0.04292,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.094,
+      "standard_error": 0.05529,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.147,
+      "standard_error": 0.04324,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.119,
+      "standard_error": 0.04407,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.041,
+      "standard_error": 0.01708,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.072,
+      "standard_error": 0.02483,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.02955,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.033,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.077,
+      "standard_error": 0.022,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.036,
+      "standard_error": 0.01385,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.083,
+      "standard_error": 0.02371,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.047,
+      "standard_error": 0.02611,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.097,
+      "standard_error": 0.0194,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.081,
+      "standard_error": 0.02077,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.037,
+      "standard_error": 0.0148,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.045,
+      "standard_error": 0.02647,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.035,
+      "standard_error": 0.035,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.031,
+      "standard_error": 0.02214,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.058,
+      "standard_error": 0.0232,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.024,
+      "standard_error": 0.024,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.095,
+      "standard_error": 0.04524,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.09,
+      "standard_error": 0.04286,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.044,
+      "standard_error": 0.03143,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.031,
+      "standard_error": 0.03875,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.111,
+      "standard_error": 0.03469,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.139,
+      "standard_error": 0.04484,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.153,
+      "standard_error": 0.06652,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.077,
+      "standard_error": 0.03667,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.07,
+      "standard_error": 0.03889,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 16-24.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.038,
+      "standard_error": 0.01652,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.067,
+      "standard_error": 0.0231,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.076,
+      "standard_error": 0.03304,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.124,
+      "standard_error": 0.01908,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.106,
+      "standard_error": 0.02078,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 25-34.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.057,
+      "standard_error": 0.01295,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.077,
+      "standard_error": 0.02026,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.103,
+      "standard_error": 0.02512,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.121,
+      "standard_error": 0.01681,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.115,
+      "standard_error": 0.01983,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 35-44.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.047,
+      "standard_error": 0.01382,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.081,
+      "standard_error": 0.02025,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.059,
+      "standard_error": 0.0236,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.1,
+      "standard_error": 0.01786,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.092,
+      "standard_error": 0.01804,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 45-54.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": -0.008,
+      "standard_error": 0.02667,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.085,
+      "standard_error": 0.02931,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.048,
+      "standard_error": 0.03692,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.036,
+      "standard_error": 0.03273,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.155,
+      "standard_error": 0.03298,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Sample restricted to ages 55-64.",
+      "data_source": "Table 5",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": -0.149,
+      "standard_error": 0.03104,
+      "sample_size": 6257,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.114,
+      "standard_error": 0.05182,
+      "sample_size": 3584,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": -0.216,
+      "standard_error": 0.06171,
+      "sample_size": 3024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": -0.125,
+      "standard_error": 0.0431,
+      "sample_size": 3929,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": -0.172,
+      "standard_error": 0.04526,
+      "sample_size": 4197,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.0,
+      "standard_error": null,
+      "sample_size": 6257,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.048,
+      "standard_error": 0.04364,
+      "sample_size": 3584,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": -0.099,
+      "standard_error": 0.0495,
+      "sample_size": 3024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": -0.01,
+      "standard_error": 0.03333,
+      "sample_size": 3929,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.026,
+      "standard_error": 0.03714,
+      "sample_size": 4197,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.057,
+      "standard_error": 0.02591,
+      "sample_size": 6257,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.126,
+      "standard_error": 0.04345,
+      "sample_size": 3584,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.091,
+      "standard_error": 0.04789,
+      "sample_size": 3024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.171,
+      "standard_error": 0.03353,
+      "sample_size": 3929,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.175,
+      "standard_error": 0.035,
+      "sample_size": 4197,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.227,
+      "standard_error": 0.02987,
+      "sample_size": 6257,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.384,
+      "standard_error": 0.04571,
+      "sample_size": 3584,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.258,
+      "standard_error": 0.04962,
+      "sample_size": 3024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.448,
+      "standard_error": 0.03584,
+      "sample_size": 3929,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.432,
+      "standard_error": 0.03789,
+      "sample_size": 4197,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.455,
+      "standard_error": 0.10111,
+      "sample_size": 6257,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.423,
+      "standard_error": 0.12441,
+      "sample_size": 3584,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.232,
+      "standard_error": 0.16571,
+      "sample_size": 3024,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.476,
+      "standard_error": 0.11333,
+      "sample_size": 3929,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.441,
+      "standard_error": 0.13364,
+      "sample_size": 4197,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion. Not included: dummies for the month of the survey, intercept. Reference groups: rural for region, government for ownership.",
+      "data_source": "Appendix A1",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": -0.19,
+      "standard_error": 0.04318,
+      "sample_size": 3137,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.079,
+      "standard_error": 0.07182,
+      "sample_size": 1795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": -0.191,
+      "standard_error": 0.07958,
+      "sample_size": 1481,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": -0.088,
+      "standard_error": 0.05867,
+      "sample_size": 1905,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": -0.181,
+      "standard_error": 0.06033,
+      "sample_size": 2045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": -0.004,
+      "standard_error": 0.04,
+      "sample_size": 3137,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.06,
+      "standard_error": 0.06667,
+      "sample_size": 1795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": -0.178,
+      "standard_error": 0.06846,
+      "sample_size": 1481,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.014,
+      "standard_error": 0.04667,
+      "sample_size": 1905,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": -0.062,
+      "standard_error": 0.05167,
+      "sample_size": 2045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.02,
+      "standard_error": 0.04,
+      "sample_size": 3137,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.048,
+      "standard_error": 0.06857,
+      "sample_size": 1795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.019,
+      "standard_error": 0.06333,
+      "sample_size": 1481,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.141,
+      "standard_error": 0.05423,
+      "sample_size": 1905,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.15,
+      "standard_error": 0.05556,
+      "sample_size": 2045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.187,
+      "standard_error": 0.04349,
+      "sample_size": 3137,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.328,
+      "standard_error": 0.06979,
+      "sample_size": 1795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.18,
+      "standard_error": 0.072,
+      "sample_size": 1481,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.359,
+      "standard_error": 0.05523,
+      "sample_size": 1905,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.313,
+      "standard_error": 0.05589,
+      "sample_size": 2045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.381,
+      "standard_error": 0.1229,
+      "sample_size": 3137,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.179,
+      "standard_error": 0.179,
+      "sample_size": 1795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.028,
+      "standard_error": 0.28,
+      "sample_size": 1481,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.369,
+      "standard_error": 0.16043,
+      "sample_size": 1905,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.38,
+      "standard_error": 0.2375,
+      "sample_size": 2045,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A2",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": -0.108,
+      "standard_error": 0.04696,
+      "sample_size": 3119,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.181,
+      "standard_error": 0.0724,
+      "sample_size": 1788,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": -0.265,
+      "standard_error": 0.09815,
+      "sample_size": 1542,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": -0.178,
+      "standard_error": 0.06593,
+      "sample_size": 2023,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": -0.165,
+      "standard_error": 0.07174,
+      "sample_size": 2151,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Incomplete secondary"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": -0.02,
+      "standard_error": 0.05,
+      "sample_size": 3119,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": -0.034,
+      "standard_error": 0.068,
+      "sample_size": 1788,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": -0.005,
+      "standard_error": 0.05,
+      "sample_size": 1542,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": -0.068,
+      "standard_error": 0.04857,
+      "sample_size": 2023,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.135,
+      "standard_error": 0.054,
+      "sample_size": 2151,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Vocational"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.081,
+      "standard_error": 0.03522,
+      "sample_size": 3119,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.167,
+      "standard_error": 0.05567,
+      "sample_size": 1788,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.154,
+      "standard_error": 0.06417,
+      "sample_size": 1542,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.18,
+      "standard_error": 0.04286,
+      "sample_size": 2023,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.227,
+      "standard_error": 0.04633,
+      "sample_size": 2151,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Specialized"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.255,
+      "standard_error": 0.04113,
+      "sample_size": 3119,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.437,
+      "standard_error": 0.06069,
+      "sample_size": 1788,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.336,
+      "standard_error": 0.07,
+      "sample_size": 1542,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.501,
+      "standard_error": 0.04726,
+      "sample_size": 2023,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.561,
+      "standard_error": 0.05243,
+      "sample_size": 2151,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "University degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.604,
+      "standard_error": 0.17765,
+      "sample_size": 3119,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.687,
+      "standard_error": 0.17175,
+      "sample_size": 1788,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.437,
+      "standard_error": 0.24278,
+      "sample_size": 1542,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.596,
+      "standard_error": 0.15684,
+      "sample_size": 2023,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.564,
+      "standard_error": 0.16114,
+      "sample_size": 2151,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Reference group is secondary school completion.",
+      "data_source": "Appendix A3",
+      "coef_variable_name": "Graduate degree"
+    }
+  ]
+}

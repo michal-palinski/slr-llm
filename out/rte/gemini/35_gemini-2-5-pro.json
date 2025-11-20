@@ -1,0 +1,388 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.048,
+      "standard_error": 0.004,
+      "sample_size": 4059,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.043,
+      "standard_error": 0.004,
+      "sample_size": 2158,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1995,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": 1901,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.002,
+      "standard_error": 0.004,
+      "sample_size": 2198,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.008,
+      "standard_error": 0.006,
+      "sample_size": 1213,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": -0.003,
+      "standard_error": 0.004,
+      "sample_size": 985,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.053,
+      "standard_error": 0.003,
+      "sample_size": 1750,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.053,
+      "standard_error": 0.003,
+      "sample_size": 884,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2001,
+      "coefficient": 0.055,
+      "standard_error": 0.004,
+      "sample_size": 866,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.062,
+      "standard_error": 0.005,
+      "sample_size": 2083,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.054,
+      "standard_error": 0.007,
+      "sample_size": 1302,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.068,
+      "standard_error": 0.005,
+      "sample_size": 781,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.02,
+      "standard_error": 0.006,
+      "sample_size": 4773,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.011,
+      "standard_error": 0.008,
+      "sample_size": 2629,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Serbia",
+      "year": 2000,
+      "coefficient": 0.034,
+      "standard_error": 0.008,
+      "sample_size": 2144,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.071,
+      "standard_error": 0.007,
+      "sample_size": 2191,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.066,
+      "standard_error": 0.009,
+      "sample_size": 1257,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Serbia",
+      "year": 2002,
+      "coefficient": 0.08,
+      "standard_error": 0.009,
+      "sample_size": 934,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.094,
+      "standard_error": 0.008,
+      "sample_size": 6513,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.08,
+      "standard_error": 0.007,
+      "sample_size": 4053,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.111,
+      "standard_error": 0.011,
+      "sample_size": 2460,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.109,
+      "standard_error": 0.009,
+      "sample_size": 4975,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Achieved years of education"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.091,
+      "standard_error": 0.006,
+      "sample_size": 2926,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: male"
+    },
+    {
+      "country": "Serbia",
+      "year": 2007,
+      "coefficient": 0.125,
+      "standard_error": 0.008,
+      "sample_size": 2049,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "Each regression includes controls for age and age^2 (proxies of quadratic experience or potential experience indicators), as well as gender and urban/rural indicators. Standard errors are clustered at the regional level within each survey. Significance: *** P < 0.01.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education: female"
+    }
+  ]
+}

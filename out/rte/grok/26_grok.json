@@ -1,0 +1,116 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": null,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 9237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.019,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.024,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 3",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.045,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 3",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.018,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS with firm fixed effects",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 4",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS with firm fixed effects",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 4",
+      "coef_variable_name": "Education (years)"
+    }
+  ]
+}

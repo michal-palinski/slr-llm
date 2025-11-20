@@ -1,0 +1,256 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.59,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1097,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Latvians only; Higher Education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Higher_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.17,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1097,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Latvians only; Secondary Education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.029,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1097,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Latvians only; Vocational Education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.29,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 564,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Russians only; Higher Education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Higher_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.023,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 564,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Russians only; Secondary Education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.052,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 564,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Russians only; Vocational Education",
+      "data_source": "Table 5",
+      "coef_variable_name": "Vocational_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.54,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 914,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Men only; Higher Education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.23,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 914,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Men only; Secondary Education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 914,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Men only; Vocational Education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.46,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 933,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Women only; Higher Education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Higher_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 933,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Women only; Secondary Education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Secondary_Education"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1997,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.15,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 933,
+      "reference_category": "Primary Education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Women only; Vocational Education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Vocational_Education"
+    }
+  ]
+}

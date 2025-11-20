@@ -1,0 +1,1348 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.2274,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.1553,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.1293,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.1987,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1367,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.2189,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.2571,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.2506,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.2105,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.1623,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.2154,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.2568,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.2956,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to tertiary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": 0.0004,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": -0.0468,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.0595,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": -0.1419,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": -0.2563,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1087,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant (p-value = 0.056).",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.0488,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.0249,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.0348,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.0085,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.1396,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.1071,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.0685,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant (p-value = 0.076).",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.0083,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and tertiary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 1)"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.0773,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": -0.0767,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": -0.1338,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": -0.0888,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": -0.0271,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": -0.0881,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": -0.0913,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": -0.1287,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": -0.0746,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Not statistically significant (p-value = 0.052).",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": -0.0319,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": -0.0728,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Not statistically significant (p-value = 0.080).",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": -0.1072,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": -0.0868,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": -0.0153,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to basic vocational education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 3"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.0097,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.0141,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.0537,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": -0.0066,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": -0.1399,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": -0.0238,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.0574,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.0911,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": -0.0172,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": -0.047,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": -0.0924,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": -0.0836,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": -0.0269,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": -0.0763,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and basic vocational education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Not statistically significant (p-value = 0.093).",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 3)"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.0347,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Not statistically significant (p-value = 0.064).",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": -0.0855,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": -0.1565,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": -0.0801,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.0245,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": -0.1502,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. The note indicates * for p < 0.05.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": -0.1168,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Not statistically significant (p-value = 0.079).",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": -0.0053,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": -0.0012,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": -0.0106,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": -0.1287,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Not statistically significant (p-value = 0.072).",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": -0.0612,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": -0.0678,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": -0.0522,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Return to primary education (relative to secondary) for men (reference group). The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 4"
+    },
+    {
+      "country": "Poland",
+      "year": null,
+      "coefficient": -0.0931,
+      "standard_error": null,
+      "sample_size": 18619,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": -0.1558,
+      "standard_error": null,
+      "sample_size": 1001,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": -0.0124,
+      "standard_error": null,
+      "sample_size": 1045,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": -0.0294,
+      "standard_error": null,
+      "sample_size": 1051,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": -0.3705,
+      "standard_error": null,
+      "sample_size": 1006,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": -0.128,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.0685,
+      "standard_error": null,
+      "sample_size": 1103,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": -0.0151,
+      "standard_error": null,
+      "sample_size": 1106,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": -0.1404,
+      "standard_error": null,
+      "sample_size": 1430,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": -0.0296,
+      "standard_error": null,
+      "sample_size": 1405,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": -0.1228,
+      "standard_error": null,
+      "sample_size": 1145,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": -0.2622,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": -0.083,
+      "standard_error": null,
+      "sample_size": 2505,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. Coefficient is not statistically significant.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": -0.2307,
+      "standard_error": null,
+      "sample_size": 2214,
+      "sample": "total",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": "Interaction term for female and primary education. This is the additional return for women on top of the base return for men. The dependent variable is the log of net yearly income. The note indicates ** for p < 0.01.",
+      "data_source": "Table A2",
+      "coef_variable_name": "SEX x (EDU = 4)"
+    }
+  ]
+}

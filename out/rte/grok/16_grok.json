@@ -1,0 +1,244 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.0834,
+      "standard_error": 0.006246637,
+      "sample_size": 3378,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table III",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0621,
+      "standard_error": 0.007011061,
+      "sample_size": 2649,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table IV",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0663,
+      "standard_error": 0.008404689,
+      "sample_size": 2006,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table V",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.1186,
+      "standard_error": 0.011537768,
+      "sample_size": 1473,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table VI",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0412,
+      "standard_error": 0.008008599,
+      "sample_size": 3021,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0376,
+      "standard_error": 0.010098706,
+      "sample_size": 2304,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.1087,
+      "standard_error": 0.013610364,
+      "sample_size": 1671,
+      "sample": "total",
+      "estimation_method": "Heckman",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table VII",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.082,
+      "standard_error": 0.007217599,
+      "sample_size": 2393,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.0891,
+      "standard_error": 0.015236954,
+      "sample_size": 755,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "non-state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0516,
+      "standard_error": 0.007973577,
+      "sample_size": 1853,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.0796,
+      "standard_error": 0.014770626,
+      "sample_size": 796,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "non-state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0563,
+      "standard_error": 0.009727537,
+      "sample_size": 1479,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.0994,
+      "standard_error": 0.019467646,
+      "sample_size": 527,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "non-state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.1166,
+      "standard_error": 0.012548,
+      "sample_size": 1214,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.1702,
+      "standard_error": 0.022616,
+      "sample_size": 441,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "non-state sector",
+      "data_source": "Table IX",
+      "coef_variable_name": "Sch"
+    }
+  ]
+}

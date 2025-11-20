@@ -1,0 +1,100 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "sample_size": 5424,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification 2. Basic Mincer earnings regression from a pooled sample covering 1997-2002. Controls include region and year dummies. Standard errors are corrected for firm clustering.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "sample_size": 5424,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Specification 3. Regression-adjusted difference-in-difference model from a pooled sample covering 1997-2002. Controls include region and year dummies. Standard errors are corrected for firm clustering.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.025,
+      "standard_error": 0.01,
+      "sample_size": 4482,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Pooled sample (1997-2002). Difference-in-difference specification with full controls. Controls include sector, region, and year dummies. Standard errors are corrected for firm clustering.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.036,
+      "standard_error": 0.014,
+      "sample_size": 868,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-section for 1997 with full controls. Notes state that sector, region, and year dummies are included. Standard errors are corrected for firm clustering.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.011,
+      "standard_error": 0.014,
+      "sample_size": 718,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Cross-section for 2002 with full controls. Notes state that sector, region, and year dummies are included. Standard errors are corrected for firm clustering.",
+      "data_source": "Table 10",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": -0.011,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "Worker-Firm Fixed Effects",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": "Interaction term from a wage interactions regression on a pooled sample covering 1997-2002. The specification includes year dummies and worker-firm fixed effects. Standard errors are corrected for firm clustering.",
+      "data_source": "Table 11",
+      "coef_variable_name": "Privatized * Education"
+    }
+  ]
+}

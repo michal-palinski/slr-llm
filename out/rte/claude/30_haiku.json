@@ -1,0 +1,1243 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.039,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 1.02",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.081,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 2.18",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.105,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 2.74",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.186,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 6327,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 4.51",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.115,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 1.55",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.217,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 4.62",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.311,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 6.49",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.48,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5852,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 9.59",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.102,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 2.09",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.184,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 3.89",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.33,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 6.85",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.542,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5666,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 10.9",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.146,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 2.84",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.234,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 4.71",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.367,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 7.26",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.631,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5809,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 12.1",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.14,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 2.50",
+      "data_source": "Table 4",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.25,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 4.60",
+      "data_source": "Table 4",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.373,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 6.77",
+      "data_source": "Table 4",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.66,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5503,
+      "reference_category": "primary education (incomplete elementary)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "t-statistic = 11.7",
+      "data_source": "Table 4",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.011,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 0.89",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.308,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 1.63",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.361,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 1.90",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.352,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 1.83",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.001,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 0.06",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.198,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 1.12",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.256,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 1.51",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.536,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 0-10 years; t-statistic = 3.10",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.011,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 0.70",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.136,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 0.87",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.136,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 0.87",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 0.34",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.336,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 0.96",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.509,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 1.45",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.789,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 11-20 years; t-statistic = 2.24",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.139,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 1.70",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.134,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 1.73",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.131,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 1.64",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.265,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 3.19",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.188,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 1.38",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.188,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 1.38",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.328,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 2.39",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.632,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 21-30 years; t-statistic = 4.57",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.058,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 0.94",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.041,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 0.66",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.099,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 1.56",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.286,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 3.79",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.276,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 3.15",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.276,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 3.15",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.415,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 4.43",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.732,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 31-40 years; t-statistic = 7.65",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.025,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 0.34",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.056,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 0.67",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.088,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 0.92",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.182,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 1.38",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.192,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 1.72",
+      "data_source": "Table 5",
+      "coef_variable_name": "Elementary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.284,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 2.52",
+      "data_source": "Table 5",
+      "coef_variable_name": "Secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.427,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 3.66",
+      "data_source": "Table 5",
+      "coef_variable_name": "Special secondary"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.76,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Experience cohort 41+ years; t-statistic = 5.56",
+      "data_source": "Table 5",
+      "coef_variable_name": "University"
+    }
+  ]
+}

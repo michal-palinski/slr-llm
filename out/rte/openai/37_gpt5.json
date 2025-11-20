@@ -1,0 +1,194 @@
+{
+  "estimates": [
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 2009,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.11297,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 16570,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Limited Mincerian model (OLS) using HBS 2009 data.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 2009,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.107939,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 9500,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Limited Mincerian model (OLS) using HBS 2009 data.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 2009,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.130083,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 7070,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Limited Mincerian model (OLS) using HBS 2009 data.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": "OLS",
+      "year": 2009,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081652,
+      "standard_error": 0.001537,
+      "standard_deviation": null,
+      "n_obs": 16570,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Extended Mincerian model (OLS) including additional controls; dependent variable is log net income (lnVEN).",
+      "data_source": "Table 5",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.0019,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Coefficient reported from Pauna (2009) as compiled in this paper.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0061,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Coefficient reported from Pauna (2009) as compiled in this paper.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.059572,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Gender-specific estimate reported from Pauna (2009) as reproduced in this paper (limited Mincerian model).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071893,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Gender-specific estimate reported from Pauna (2009) as reproduced in this paper (limited Mincerian model).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083016,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Gender-specific estimate reported from Pauna (2009) as reproduced in this paper (limited Mincerian model).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Romania",
+      "estimation_method": null,
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097562,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Gender-specific estimate reported from Pauna (2009) as reproduced in this paper (limited Mincerian model).",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of education"
+    }
+  ]
+}

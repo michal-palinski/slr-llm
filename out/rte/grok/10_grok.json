@@ -1,0 +1,196 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.031,
+      "standard_error": 0.0061,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3A",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.066,
+      "standard_error": 0.0063,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3A",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.067,
+      "standard_error": 0.0072,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3A",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.054,
+      "standard_error": 0.0062,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3B",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.074,
+      "standard_error": 0.0056,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3B",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.096,
+      "standard_error": 0.0063,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 3B",
+      "coef_variable_name": "Years of education"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.083,
+      "standard_error": 0.0426,
+      "sample_size": 900,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Omitted category: specialized secondary education",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.161,
+      "standard_error": 0.0405,
+      "sample_size": 2984,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Omitted category: specialized secondary education",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.216,
+      "standard_error": 0.0445,
+      "sample_size": 2198,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Omitted category: specialized secondary education",
+      "data_source": "Table 3A",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.206,
+      "standard_error": 0.0351,
+      "sample_size": 819,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Omitted category: specialized secondary education",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.254,
+      "standard_error": 0.0279,
+      "sample_size": 3702,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Omitted category: specialized secondary education",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.301,
+      "standard_error": 0.0311,
+      "sample_size": 2718,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Omitted category: specialized secondary education",
+      "data_source": "Table 3B",
+      "coef_variable_name": "University"
+    }
+  ]
+}

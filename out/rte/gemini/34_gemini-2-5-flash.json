@@ -1,0 +1,1444 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0391,
+      "standard_error": 0.006,
+      "sample_size": 1298,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0408,
+      "standard_error": 0.0067,
+      "sample_size": 1298,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0478,
+      "standard_error": 0.0063,
+      "sample_size": 1298,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0531,
+      "standard_error": 0.0078,
+      "sample_size": 1298,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.06,
+      "standard_error": 0.0081,
+      "sample_size": 1298,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0328,
+      "standard_error": 0.0079,
+      "sample_size": 1296,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0287,
+      "standard_error": 0.0079,
+      "sample_size": 1296,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0419,
+      "standard_error": 0.0089,
+      "sample_size": 1296,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0492,
+      "standard_error": 0.0097,
+      "sample_size": 1296,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0578,
+      "standard_error": 0.0092,
+      "sample_size": 1296,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0455,
+      "standard_error": 0.0225,
+      "sample_size": 1060,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0388,
+      "standard_error": 0.0123,
+      "sample_size": 1060,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0376,
+      "standard_error": 0.0187,
+      "sample_size": 1060,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0693,
+      "standard_error": 0.0174,
+      "sample_size": 1060,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0607,
+      "standard_error": 0.0248,
+      "sample_size": 1060,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th F (1, 1284) = 4.16***, and the F-test for the equality of all quantiles F(4, 1284) = 1.02** hence we reject the assumption that unadjusted QR estimates are equal based on their F-statistics and p-values from equality testing. (iv) Durbin-Wu-Hausman (DWH) p-value = 0.18282 and we do not reject the null hypothesis.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0498,
+      "standard_error": 0.006,
+      "sample_size": 1187,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0516,
+      "standard_error": 0.0042,
+      "sample_size": 1187,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0631,
+      "standard_error": 0.0049,
+      "sample_size": 1187,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.066,
+      "standard_error": 0.0058,
+      "sample_size": 1187,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0736,
+      "standard_error": 0.0097,
+      "sample_size": 1187,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0683,
+      "standard_error": 0.0153,
+      "sample_size": 1186,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0488,
+      "standard_error": 0.01,
+      "sample_size": 1186,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0684,
+      "standard_error": 0.0136,
+      "sample_size": 1186,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0706,
+      "standard_error": 0.0143,
+      "sample_size": 1186,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0816,
+      "standard_error": 0.0244,
+      "sample_size": 1186,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0645,
+      "standard_error": 0.0123,
+      "sample_size": 548,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0615,
+      "standard_error": 0.0072,
+      "sample_size": 548,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0718,
+      "standard_error": 0.011,
+      "sample_size": 548,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.0954,
+      "standard_error": 0.0174,
+      "sample_size": 548,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.1515,
+      "standard_error": 0.029,
+      "sample_size": 548,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001;; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, job tenure dummies, marital status dummies, Bulgarian ethnicity, urban settlement, public sector, good health status and being with managerial duties. The full results are available on request. (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1, 1173) = 4.07**, and the F-test for the equality of all quantiles F (4, 1173) = 1.71**; (iv) Durbin-Wu-Hausman (DWH) p-value = 0.00011 and we reject the null hypothesis.",
+      "data_source": "Table 6",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.093,
+      "standard_error": 0.0048,
+      "sample_size": 21373,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0787,
+      "standard_error": 0.0036,
+      "sample_size": 21373,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0673,
+      "standard_error": 0.0028,
+      "sample_size": 21373,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0624,
+      "standard_error": 0.0031,
+      "sample_size": 21373,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0593,
+      "standard_error": 0.0038,
+      "sample_size": 21373,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.1198,
+      "standard_error": 0.0069,
+      "sample_size": 19486,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0884,
+      "standard_error": 0.0049,
+      "sample_size": 19486,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0742,
+      "standard_error": 0.0037,
+      "sample_size": 19486,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0654,
+      "standard_error": 0.0045,
+      "sample_size": 19486,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0599,
+      "standard_error": 0.0051,
+      "sample_size": 19486,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0931,
+      "standard_error": 0.0235,
+      "sample_size": 7442,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0821,
+      "standard_error": 0.0129,
+      "sample_size": 7442,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0781,
+      "standard_error": 0.0079,
+      "sample_size": 7442,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0488,
+      "standard_error": 0.014,
+      "sample_size": 7442,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": -0.0008,
+      "standard_error": 0.0132,
+      "sample_size": 7442,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 21352) = 30.87***, and the F-test for the equality of all quantiles F(4, 21352) = 8.69*** (iv) The DWH test is 2.8023 and p-value 0.0941 and we do not reject the null hypothesis.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0896,
+      "standard_error": 0.0036,
+      "sample_size": 23965,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0895,
+      "standard_error": 0.0025,
+      "sample_size": 23965,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0831,
+      "standard_error": 0.0026,
+      "sample_size": 23965,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0724,
+      "standard_error": 0.0027,
+      "sample_size": 23965,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0667,
+      "standard_error": 0.004,
+      "sample_size": 23965,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0599,
+      "standard_error": 0.0087,
+      "sample_size": 23711,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0628,
+      "standard_error": 0.0069,
+      "sample_size": 23711,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0553,
+      "standard_error": 0.0069,
+      "sample_size": 23711,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0481,
+      "standard_error": 0.008,
+      "sample_size": 23711,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0445,
+      "standard_error": 0.0098,
+      "sample_size": 23711,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.096,
+      "standard_error": 0.0181,
+      "sample_size": 6592,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0854,
+      "standard_error": 0.0123,
+      "sample_size": 6592,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0963,
+      "standard_error": 0.0093,
+      "sample_size": 6592,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.131,
+      "standard_error": 0.024,
+      "sample_size": 6592,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2003,
+      "coefficient": 0.0905,
+      "standard_error": 0.03,
+      "sample_size": 6592,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses*p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and experience squared, dummies for tenure, regional dummies, arrears effect, part time work status, good health status, government sector and being with managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F(1, 23944) = 21.27***, and the F-test for the equality of all quantiles is F(4, 23944) = 8.19***; (iv) The DWH test (27.37 and p-value 0.000) shows strong rejection of the null hypothesis that female education variable is exogenous. We conclude that it is endogenous and that there is a difference between endogeneity adjusted and unadjusted QR estimates.",
+      "data_source": "Table 8",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0512,
+      "standard_error": 0.0157,
+      "sample_size": 1466,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0558,
+      "standard_error": 0.0079,
+      "sample_size": 1466,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0624,
+      "standard_error": 0.0064,
+      "sample_size": 1466,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0541,
+      "standard_error": 0.0097,
+      "sample_size": 1466,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0598,
+      "standard_error": 0.0242,
+      "sample_size": 1466,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0769,
+      "standard_error": 0.0327,
+      "sample_size": 455,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0792,
+      "standard_error": 0.0315,
+      "sample_size": 455,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0706,
+      "standard_error": 0.0274,
+      "sample_size": 455,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0678,
+      "standard_error": 0.0312,
+      "sample_size": 455,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": -0.0207,
+      "standard_error": 0.0644,
+      "sample_size": 455,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0387,
+      "standard_error": 0.0377,
+      "sample_size": 1394,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.056,
+      "standard_error": 0.0251,
+      "sample_size": 1394,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0487,
+      "standard_error": 0.0242,
+      "sample_size": 1394,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0781,
+      "standard_error": 0.0404,
+      "sample_size": 1394,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0969,
+      "standard_error": 0.0312,
+      "sample_size": 1394,
+      "sample": "men only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses *p < 0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of unadjusted QR coefficients at 90th and 10th is F (1,1451) = 0.12, and the F-test for the equality of all quantiles is F(4,1451) = 0.21. (iv) The DWH test (0.00013, p-value 0.99102);",
+      "data_source": "Table 11",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0715,
+      "standard_error": 0.0146,
+      "sample_size": 984,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0853,
+      "standard_error": 0.0138,
+      "sample_size": 984,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1049,
+      "standard_error": 0.011,
+      "sample_size": 984,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1034,
+      "standard_error": 0.0123,
+      "sample_size": 984,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.131,
+      "standard_error": 0.0222,
+      "sample_size": 984,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Unadjusted)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0072,
+      "standard_error": 0.1208,
+      "sample_size": 136,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1016,
+      "standard_error": 0.0358,
+      "sample_size": 136,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0693,
+      "standard_error": 0.0194,
+      "sample_size": 136,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1203,
+      "standard_error": 0.0174,
+      "sample_size": 136,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1697,
+      "standard_error": 0.0597,
+      "sample_size": 136,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Sample Selection Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.036,
+      "standard_error": 0.0449,
+      "sample_size": 925,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.10. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.0502,
+      "standard_error": 0.0338,
+      "sample_size": 925,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.25. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1568,
+      "standard_error": 0.0233,
+      "sample_size": 925,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.50. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1042,
+      "standard_error": 0.0118,
+      "sample_size": 925,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.75. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    },
+    {
+      "country": "Serbia",
+      "year": 2003,
+      "coefficient": 0.1162,
+      "standard_error": 0.023,
+      "sample_size": 925,
+      "sample": "women only",
+      "estimation_method": "Quantile Regression (Endogeneity Corrected)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "Quantile: 0.90. Notes: (i) Bootstrapped errors in parentheses p<0.05, **p < 0.01, *** p < 0.001; (ii) The estimated adjusted and unadjusted QR includes control variables for potential experience and exp squared, regional variables, marital status, rural residence, public sector and working as a managerial responsibilities. The full results are available on request; (iii) The F-test for the equality of coefficients at 90th and 10th is F (1,969) = 5.15***, and the F-test for the equality of all quantiles is F(4,969) = 1.78* (iv) The DWH test (6.69350, p-value 0.00968), we reject the null at conventional level of significance.",
+      "data_source": "Table 12",
+      "coef_variable_name": "Schooling"
+    }
+  ]
+}

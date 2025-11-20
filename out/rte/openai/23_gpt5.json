@@ -1,0 +1,99 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 5424,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Mincer specification with controls for experience, experience squared, gender; region and year dummies. Dependent variable: contractual wage after taxes deflated to Dec 2002 UAH. ULMS 1997–2002 pooled.",
+      "data_source": "Table 8, Specification 2",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.008,
+      "standard_deviation": null,
+      "n_obs": 5424,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Regression-adjusted difference-in-differences including privatization indicators plus Mincer controls (experience, experience squared, gender, education) and region/year dummies. Dependent variable is contractual wage after taxes, deflated to Dec 2002 UAH. ULMS 1997–2002 pooled.",
+      "data_source": "Table 8, Specification 3",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.025,
+      "standard_error": 0.01,
+      "standard_deviation": null,
+      "n_obs": 4482,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Pooled cross-year regression with full controls: experience, experience squared, education, gender, tenure, occupation dummies, computer use, marital status, firm size; plus sector, region, and year dummies. Contractual wage after taxes, deflated to Dec 2002 UAH. ULMS 1997–2002 pooled.",
+      "data_source": "Table 10, Pooled",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 1997,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.036,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 868,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Cross-section for 1997 with full controls (experience, experience squared, education, gender, tenure, occupation, computer use, marital status, firm size) and sector and region dummies. Contractual wage after taxes, deflated to Dec 2002 UAH.",
+      "data_source": "Table 10, 1997 column",
+      "coef_variable_name": "Education"
+    },
+    {
+      "country": "Ukraine",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.011,
+      "standard_error": 0.014,
+      "standard_deviation": null,
+      "n_obs": 718,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Cross-section for 2002 with full controls (experience, experience squared, education, gender, tenure, occupation, computer use, marital status, firm size) and sector and region dummies. Contractual wage after taxes, deflated to Dec 2002 UAH.",
+      "data_source": "Table 10, 2002 column",
+      "coef_variable_name": "Education"
+    }
+  ]
+}

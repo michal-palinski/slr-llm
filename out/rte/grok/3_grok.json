@@ -1,0 +1,20 @@
+{
+  "estimates": [
+    {
+      "country": "Ukraine",
+      "year": null,
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "sample_size": 895,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "comment": "",
+      "data_source": "Table 6",
+      "coef_variable_name": "Years schooling"
+    }
+  ]
+}

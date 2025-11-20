@@ -1,0 +1,420 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.1553,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.1085,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.1293,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.1888,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.1987,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2003,
+      "coefficient": 0.0568,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2004,
+      "coefficient": 0.0321,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.1367,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2005,
+      "coefficient": 0.2454,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.2189,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2006,
+      "coefficient": 0.2677,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.2571,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.282,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.2506,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2008,
+      "coefficient": 0.2854,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.2105,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2009,
+      "coefficient": 0.219,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.1623,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2010,
+      "coefficient": 0.3019,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.2154,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2011,
+      "coefficient": 0.3225,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.2568,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2012,
+      "coefficient": 0.3253,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.2956,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    },
+    {
+      "country": "Poland",
+      "year": 2013,
+      "coefficient": 0.3039,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": "Heckman selection",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": null
+      },
+      "comment": null,
+      "data_source": "Table A2",
+      "coef_variable_name": "EDU = 1"
+    }
+  ]
+}

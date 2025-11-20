@@ -1,0 +1,324 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 9237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 1 from Table 2. Baseline Mincerian earnings equation for the pooled 1989-1992 sample. The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1990,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 9237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 1 from Table 2. Baseline Mincerian earnings equation for the pooled 1989-1992 sample. The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 9237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 1 from Table 2. Baseline Mincerian earnings equation for the pooled 1989-1992 sample. The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 9237,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 1 from Table 2. Baseline Mincerian earnings equation for the pooled 1989-1992 sample. The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.019,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 2a from Table 2. Baseline Mincerian earnings equation for the 1989-1990 sample (plan period). The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1990,
+      "coefficient": 0.019,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 2a from Table 2. Baseline Mincerian earnings equation for the 1989-1990 sample (plan period). The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 2b from Table 2. Baseline Mincerian earnings equation for the 1991-1992 sample (early transition period). The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.054,
+      "standard_error": 0.004,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 2b from Table 2. Baseline Mincerian earnings equation for the 1991-1992 sample (early transition period). The notes state standard errors are robust to heteroskedasticity and cluster-corrected at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 2",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.024,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 3a from Table 3. Fully augmented Mincerian specification for the 1989-1990 sample (plan period) without firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1990,
+      "coefficient": 0.024,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 3a from Table 3. Fully augmented Mincerian specification for the 1989-1990 sample (plan period) without firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.045,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 3b from Table 3. Fully augmented Mincerian specification for the 1991-1992 sample (early transition period) without firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.045,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 3b from Table 3. Fully augmented Mincerian specification for the 1991-1992 sample (early transition period) without firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.018,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "Firm Fixed Effects",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 4a from Table 4. Fully augmented Mincerian specification for the 1989-1990 sample (plan period) with firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1990,
+      "coefficient": 0.018,
+      "standard_error": 0.004,
+      "sample_size": 3998,
+      "sample": "total",
+      "estimation_method": "Firm Fixed Effects",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 4a from Table 4. Fully augmented Mincerian specification for the 1989-1990 sample (plan period) with firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "Firm Fixed Effects",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 4b from Table 4. Fully augmented Mincerian specification for the 1991-1992 sample (early transition period) with firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.039,
+      "standard_error": 0.003,
+      "sample_size": 5239,
+      "sample": "total",
+      "estimation_method": "Firm Fixed Effects",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Model 4b from Table 4. Fully augmented Mincerian specification for the 1991-1992 sample (early transition period) with firm-fixed effects. The notes state standard errors are clustered at the person level. The coefficient is significant at the 1% level.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Education (years)"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1989,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "From footnote 15 on page 10. The paper states: 'We also estimated this baseline model for the whole period adding employer-specific experience and its square to capture tenure with that employer. Reassuringly, the addition of these variables has no marked effect on returns to education, which are estimated at 3.8% for each year of education.' The specification is an extension of the baseline model from Table 2.",
+      "data_source": "Page 10, Footnote 15",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1990,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "From footnote 15 on page 10. The paper states: 'We also estimated this baseline model for the whole period adding employer-specific experience and its square to capture tenure with that employer. Reassuringly, the addition of these variables has no marked effect on returns to education, which are estimated at 3.8% for each year of education.' The specification is an extension of the baseline model from Table 2.",
+      "data_source": "Page 10, Footnote 15",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1991,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "From footnote 15 on page 10. The paper states: 'We also estimated this baseline model for the whole period adding employer-specific experience and its square to capture tenure with that employer. Reassuringly, the addition of these variables has no marked effect on returns to education, which are estimated at 3.8% for each year of education.' The specification is an extension of the baseline model from Table 2.",
+      "data_source": "Page 10, Footnote 15",
+      "coef_variable_name": "education"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "From footnote 15 on page 10. The paper states: 'We also estimated this baseline model for the whole period adding employer-specific experience and its square to capture tenure with that employer. Reassuringly, the addition of these variables has no marked effect on returns to education, which are estimated at 3.8% for each year of education.' The specification is an extension of the baseline model from Table 2.",
+      "data_source": "Page 10, Footnote 15",
+      "coef_variable_name": "education"
+    }
+  ]
+}

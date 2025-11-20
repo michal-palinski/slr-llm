@@ -1,0 +1,886 @@
+{
+  "estimates": [
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.038,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5663,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; technical school return not available",
+      "data_source": "Table 2",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 5663,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.103,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2843,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; technical school return",
+      "data_source": "Table 2",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.133,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2843,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.059,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2333,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; technical school return",
+      "data_source": "Table 2",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.097,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2333,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.046,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1921,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; technical school return",
+      "data_source": "Table 2",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.087,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1921,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.064,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1736,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.072,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1288,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation from Social Stratification Survey; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.105,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 13963,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation from Labour Force Survey; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.097,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 23231,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation from Labour Force Survey; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.09,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15615,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation from Labour Force Survey; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.104,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15546,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation from Labour Force Survey; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 15788,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation from Labour Force Survey; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.013,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2111,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.055,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 3016,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1023,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.05,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1857,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Basic Mincerian equation; university qualification",
+      "data_source": "Table 2",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; technical school",
+      "data_source": "Table 3",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; technical school",
+      "data_source": "Table 3",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.097,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.035,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; technical school",
+      "data_source": "Table 3",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.057,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.028,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; technical school",
+      "data_source": "Table 3",
+      "coef_variable_name": "technical_school"
+    },
+    {
+      "country": "Russia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation with gender, regions, hours, occupations, supervisor controls; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.049,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Social Stratification Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.03,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary schooling (8 years or less)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Hungarian Household Panel Survey; high school (12 years); divided by 4 for per-annum effect",
+      "data_source": "Table 3",
+      "coef_variable_name": "high_school"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.045,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary schooling (8 years or less)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Hungarian Household Panel Survey; university; divided by 9 for per-annum effect",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.063,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary schooling (8 years or less)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Hungarian Household Panel Survey; high school (12 years); divided by 4 for per-annum effect",
+      "data_source": "Table 3",
+      "coef_variable_name": "high_school"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.069,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "primary schooling (8 years or less)",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Hungarian Household Panel Survey; university; divided by 9 for per-annum effect",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.086,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Social Stratification Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.084,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Labour Force Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.077,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Labour Force Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1994,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.076,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Labour Force Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.078,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Labour Force Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1996,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.077,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation from Labour Force Survey; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.015,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Czech Republic",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.038,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1984,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.023,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Slovakia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.042,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "completed secondary education",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Augmented equation; university",
+      "data_source": "Table 3",
+      "coef_variable_name": "university"
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3514,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2229,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education (ED3)",
+      "data_source": "Table 1",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0994,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 2229,
+      "reference_category": "higher than elementary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Losses due to quitting education after graduating elementary school (ED1)",
+      "data_source": "Table 1",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2946,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 296,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Latgale region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3583,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 235,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Zemgale region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4283,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 224,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Kurzeme region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3508,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 204,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Vidzeme region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3478,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 252,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Riga",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0913,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 296,
+      "reference_category": "higher than elementary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Losses due to quitting education after graduating elementary school in Latgale region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.1714,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 235,
+      "reference_category": "higher than elementary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Losses due to quitting education after graduating elementary school in Zemgale region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0544,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 224,
+      "reference_category": "higher than elementary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Losses due to quitting education after graduating elementary school in Kurzeme region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0909,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 204,
+      "reference_category": "higher than elementary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Losses due to quitting education after graduating elementary school in Vidzeme region",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.0663,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 252,
+      "reference_category": "higher than elementary education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Losses due to quitting education after graduating elementary school in Riga",
+      "data_source": "Table 3",
+      "coef_variable_name": "ED1"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5165,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Agriculture, Forestry and Fishery sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3181,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Energy industry sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3287,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Trade, Accommodation and Food services sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2412,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Transport and Information services sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3257,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Finance, Insurance, Science and Administrative services sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4262,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Real estate sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4036,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Public administration and Defence sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4241,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Education sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.5456,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Health and Social care sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2486,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Returns to higher education in Other sector",
+      "data_source": "Table 4",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4093,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to higher education for women in Riga",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2577,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to higher education for men in Riga",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3215,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to higher education for women in Vidzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4118,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to higher education for men in Vidzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.407,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to higher education for women in Kurzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.4679,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to higher education for men in Kurzeme",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3893,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to higher education for women in Zemgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2917,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to higher education for men in Zemgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2884,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to higher education for women in Latgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3137,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to higher education for men in Latgale",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3713,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "women only",
+      "comment": "Returns to higher education for women overall in Latvia",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    },
+    {
+      "country": "Latvia",
+      "estimation_method": "OLS",
+      "year": 2011,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.3308,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "lower than higher education",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Returns to higher education for men overall in Latvia",
+      "data_source": "Table 5",
+      "coef_variable_name": "ED3"
+    }
+  ]
+}

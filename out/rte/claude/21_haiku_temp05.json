@@ -1,0 +1,2650 @@
+{
+  "estimates": [
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": 149274,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": 383720,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.0009,
+      "standard_deviation": null,
+      "n_obs": 48261,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.098,
+      "standard_error": 0.0009,
+      "standard_deviation": null,
+      "n_obs": 371882,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.104,
+      "standard_error": 0.0012,
+      "standard_deviation": null,
+      "n_obs": 334207,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.108,
+      "standard_error": 0.0012,
+      "standard_deviation": null,
+      "n_obs": 346217,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.107,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": 431391,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates using DiNardo, Fortin, and Lemieux (1996) reweighting method",
+      "data_source": "Table 1, Panel A",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": 149274,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": 383720,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": 48261,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.112,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": 371882,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.117,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": 334207,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.126,
+      "standard_error": 0.0006,
+      "standard_deviation": null,
+      "n_obs": 346217,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.136,
+      "standard_error": 0.0005,
+      "standard_deviation": null,
+      "n_obs": 431391,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Uncorrected estimates; sample consists of all firms with 50 or more employees",
+      "data_source": "Table 1, Panel B",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.0011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.0015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.095,
+      "standard_error": 0.0024,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.114,
+      "standard_error": 0.0026,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.107,
+      "standard_error": 0.0023,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Industry sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.0013,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.0023,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.068,
+      "standard_error": 0.0044,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.0045,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.0075,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.063,
+      "standard_error": 0.0071,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.032,
+      "standard_error": 0.007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Construction sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.052,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.041,
+      "standard_error": 0.0014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.053,
+      "standard_error": 0.0029,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": 0.0029,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.065,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.0037,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": 0.0051,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Agriculture sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.0045,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.0057,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.098,
+      "standard_error": 0.0082,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.115,
+      "standard_error": 0.0068,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.125,
+      "standard_error": 0.0088,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.12,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.112,
+      "standard_error": 0.0036,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Transport and communications sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.071,
+      "standard_error": 0.0014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.086,
+      "standard_error": 0.0035,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.106,
+      "standard_error": 0.0038,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.136,
+      "standard_error": 0.0042,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.085,
+      "standard_error": 0.0036,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.096,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Trade sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.064,
+      "standard_error": 0.0015,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.002,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.088,
+      "standard_error": 0.0033,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.105,
+      "standard_error": 0.0029,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.126,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.112,
+      "standard_error": 0.003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.122,
+      "standard_error": 0.0028,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Services sector (excluding public services)",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.058,
+      "standard_error": 0.0006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.08,
+      "standard_error": 0.0003,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.0025,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.097,
+      "standard_error": 0.0014,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.083,
+      "standard_error": 0.0012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.0009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.079,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Health and social services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.078,
+      "standard_error": 0.0006,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.108,
+      "standard_error": 0.0005,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.102,
+      "standard_error": 0.0011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.115,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.113,
+      "standard_error": 0.0011,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.11,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.11,
+      "standard_error": 0.0007,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "agriculture",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected estimates for Public services sector",
+      "data_source": "Table 2",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.085,
+      "standard_error": 0.0049,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.025,
+      "standard_error": 0.0058,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.068,
+      "standard_error": 0.0114,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.074,
+      "standard_error": 0.0127,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": 0.0192,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.166,
+      "standard_error": 0.0182,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.048,
+      "standard_error": 0.0161,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Primary education",
+      "data_source": "Table 3",
+      "coef_variable_name": "primary_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.209,
+      "standard_error": 0.0053,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.087,
+      "standard_error": 0.0063,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.226,
+      "standard_error": 0.0156,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.209,
+      "standard_error": 0.0132,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.222,
+      "standard_error": 0.0203,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.296,
+      "standard_error": 0.0189,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.163,
+      "standard_error": 0.0169,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, vocational education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_vocational_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.381,
+      "standard_error": 0.0054,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.388,
+      "standard_error": 0.0063,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.207,
+      "standard_error": 0.0126,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.519,
+      "standard_error": 0.0136,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.546,
+      "standard_error": 0.0201,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.552,
+      "standard_error": 0.0184,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.421,
+      "standard_error": 0.0162,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, technical education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_technical_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.303,
+      "standard_error": 0.0059,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.259,
+      "standard_error": 0.0064,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.464,
+      "standard_error": 0.0122,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.475,
+      "standard_error": 0.0141,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.507,
+      "standard_error": 0.0202,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.514,
+      "standard_error": 0.0184,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.391,
+      "standard_error": 0.016,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for Secondary, general education",
+      "data_source": "Table 3",
+      "coef_variable_name": "secondary_general_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.554,
+      "standard_error": 0.0068,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.531,
+      "standard_error": 0.0063,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.765,
+      "standard_error": 0.0128,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.835,
+      "standard_error": 0.0136,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.869,
+      "standard_error": 0.0199,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.989,
+      "standard_error": 0.0185,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.939,
+      "standard_error": 0.0163,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for College education",
+      "data_source": "Table 3",
+      "coef_variable_name": "college_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.72,
+      "standard_error": 0.0057,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.741,
+      "standard_error": 0.0067,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.981,
+      "standard_error": 0.0145,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.055,
+      "standard_error": 0.0153,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.166,
+      "standard_error": 0.0218,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.26,
+      "standard_error": 0.0191,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 1.195,
+      "standard_error": 0.0166,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected wage premium for University education",
+      "data_source": "Table 3",
+      "coef_variable_name": "university_education"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.038,
+      "standard_error": 0.004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.051,
+      "standard_error": 0.0062,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": 0.0112,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.075,
+      "standard_error": 0.0114,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.04,
+      "standard_error": 0.0152,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.074,
+      "standard_error": 0.0167,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.0165,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged 20 years or younger",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1986,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.061,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.073,
+      "standard_error": 0.0004,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1992,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.082,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1995,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.099,
+      "standard_error": 0.0009,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.105,
+      "standard_error": 0.0012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.108,
+      "standard_error": 0.0012,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Hungary",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.107,
+      "standard_error": 0.001,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "less than primary schooling",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": "monthly"
+      },
+      "sample": "total",
+      "comment": "Selection-corrected returns to education for workers aged more than 20 years",
+      "data_source": "Table 4",
+      "coef_variable_name": "years_of_schooling"
+    }
+  ]
+}

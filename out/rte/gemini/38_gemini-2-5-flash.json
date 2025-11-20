@@ -1,0 +1,724 @@
+{
+  "estimates": [
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.111,
+      "standard_error": 0.003,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.089,
+      "standard_error": 0.003,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.103,
+      "standard_error": 0.002,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.077,
+      "standard_error": 0.003,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.407,
+      "standard_error": 0.017,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.393,
+      "standard_error": 0.014,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.378,
+      "standard_error": 0.013,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.351,
+      "standard_error": 0.012,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.302,
+      "standard_error": 0.01,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.357,
+      "standard_error": 0.012,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.263,
+      "standard_error": 0.007,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.284,
+      "standard_error": 0.01,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.5,
+      "standard_error": 0.016,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.498,
+      "standard_error": 0.026,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.494,
+      "standard_error": 0.015,
+      "sample_size": 484126,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.454,
+      "standard_error": 0.022,
+      "sample_size": 321641,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 3",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.09,
+      "standard_error": 0.004,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.105,
+      "standard_error": 0.004,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.1,
+      "standard_error": 0.003,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.087,
+      "standard_error": 0.002,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.087,
+      "standard_error": 0.002,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Years of Schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.316,
+      "standard_error": 0.02,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.362,
+      "standard_error": 0.022,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.395,
+      "standard_error": 0.016,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.405,
+      "standard_error": 0.012,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.407,
+      "standard_error": 0.012,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.21,
+      "standard_error": 0.011,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.243,
+      "standard_error": 0.009,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.282,
+      "standard_error": 0.01,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.315,
+      "standard_error": 0.009,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.343,
+      "standard_error": 0.009,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.448,
+      "standard_error": 0.026,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.535,
+      "standard_error": 0.027,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.511,
+      "standard_error": 0.025,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.468,
+      "standard_error": 0.024,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.431,
+      "standard_error": 0.021,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "All firm and worker control variables are included. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 4",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": -0.427,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2000,
+      "coefficient": -0.37,
+      "standard_error": 0.009,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.36,
+      "standard_error": 0.01,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Primary education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": -0.271,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2000,
+      "coefficient": -0.279,
+      "standard_error": 0.008,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": -0.272,
+      "standard_error": 0.006,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Apprenticeship, no GCE (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1998,
+      "coefficient": 0.409,
+      "standard_error": 0.03,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2000,
+      "coefficient": 0.481,
+      "standard_error": 0.02,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.482,
+      "standard_error": 0.014,
+      "sample_size": 805767,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "hourly"
+      },
+      "comment": "The estimates are based on all workers and condition on all controls and the female dummy. All OLS coefficient estimates are highly statistically significant based on standard errors (in parentheses) allowing for clustering of unobservables within firms. Firm control variables are total employment and its square, industry, ownership and regional dummies.",
+      "data_source": "Table 5",
+      "coef_variable_name": "University education (relative to Secondary education with GCE)"
+    }
+  ]
+}

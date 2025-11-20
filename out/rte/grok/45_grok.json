@@ -1,0 +1,36 @@
+{
+  "estimates": [
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.043,
+      "standard_error": 0.01,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "Dsecondary education"
+    },
+    {
+      "country": "Latvia",
+      "year": 2010,
+      "coefficient": 0.405,
+      "standard_error": 0.016,
+      "sample_size": 6148,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": "net",
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "Dhigher education"
+    }
+  ]
+}

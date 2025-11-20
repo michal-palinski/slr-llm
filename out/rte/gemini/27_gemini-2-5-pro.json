@@ -1,0 +1,4036 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1999,
+      "coefficient": 0.05,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.049,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.072,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.052,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.055,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1999,
+      "coefficient": 0.05,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.05,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.074,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.053,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.035,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1999,
+      "coefficient": 0.036,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.028,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.057,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2007,
+      "coefficient": 0.032,
+      "standard_error": 0.019,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1994,
+      "coefficient": 0.036,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1995,
+      "coefficient": 0.044,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1997,
+      "coefficient": 0.076,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.054,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2001,
+      "coefficient": 0.087,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.066,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2007,
+      "coefficient": 0.069,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1994,
+      "coefficient": 0.042,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1995,
+      "coefficient": 0.042,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1997,
+      "coefficient": 0.082,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.051,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2001,
+      "coefficient": 0.086,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.062,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2007,
+      "coefficient": 0.069,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1994,
+      "coefficient": 0.028,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1995,
+      "coefficient": 0.033,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1996,
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1997,
+      "coefficient": 0.066,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.03,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2001,
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.034,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2007,
+      "coefficient": 0.033,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1995,
+      "coefficient": 0.067,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1996,
+      "coefficient": 0.047,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1998,
+      "coefficient": 0.053,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1999,
+      "coefficient": 0.086,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2001,
+      "coefficient": 0.08,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2002,
+      "coefficient": 0.078,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1995,
+      "coefficient": 0.068,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1996,
+      "coefficient": 0.046,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1998,
+      "coefficient": 0.052,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1999,
+      "coefficient": 0.08,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.063,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2001,
+      "coefficient": 0.083,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2002,
+      "coefficient": 0.075,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1995,
+      "coefficient": 0.043,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1996,
+      "coefficient": 0.028,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1998,
+      "coefficient": 0.03,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1999,
+      "coefficient": 0.05,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.039,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2001,
+      "coefficient": 0.057,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2002,
+      "coefficient": 0.025,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2007,
+      "coefficient": 0.017,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.08,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.079,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1997,
+      "coefficient": 0.065,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.081,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.079,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.092,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.106,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.098,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.079,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1997,
+      "coefficient": 0.064,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.081,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.079,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.09,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.098,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.041,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.063,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1997,
+      "coefficient": 0.053,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.068,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.028,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.071,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2007,
+      "coefficient": 0.047,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.054,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.083,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1997,
+      "coefficient": 0.072,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 0.084,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.083,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2001,
+      "coefficient": 0.084,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.074,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2007,
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.054,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.084,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1997,
+      "coefficient": 0.066,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 0.091,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.081,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2001,
+      "coefficient": 0.081,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2007,
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.041,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.06,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.03,
+      "standard_error": 0.014,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1997,
+      "coefficient": 0.046,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 0.068,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.056,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2001,
+      "coefficient": 0.041,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2007,
+      "coefficient": 0.056,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1994,
+      "coefficient": 0.061,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1998,
+      "coefficient": 0.066,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.059,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2002,
+      "coefficient": 0.061,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.073,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.058,
+      "standard_error": 0.006,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2002,
+      "coefficient": 0.06,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.073,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.028,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2002,
+      "coefficient": 0.029,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2007,
+      "coefficient": 0.062,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1995,
+      "coefficient": 0.095,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1996,
+      "coefficient": 0.117,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1997,
+      "coefficient": 0.099,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.089,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2000,
+      "coefficient": 0.081,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2002,
+      "coefficient": 0.082,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2007,
+      "coefficient": 0.083,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1995,
+      "coefficient": 0.098,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1996,
+      "coefficient": 0.113,
+      "standard_error": 0.008,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1997,
+      "coefficient": 0.093,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.089,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2000,
+      "coefficient": 0.082,
+      "standard_error": 0.007,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2002,
+      "coefficient": 0.075,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2007,
+      "coefficient": 0.083,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1995,
+      "coefficient": 0.077,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1996,
+      "coefficient": 0.077,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1997,
+      "coefficient": 0.056,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.042,
+      "standard_error": 0.01,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2000,
+      "coefficient": 0.057,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2002,
+      "coefficient": 0.04,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2007,
+      "coefficient": 0.062,
+      "standard_error": 0.013,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2008,
+      "coefficient": 0.052,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2008,
+      "coefficient": 0.049,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Basic Balanced. Sample restricted to individuals with complete data for the richer specification. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2008,
+      "coefficient": 0.024,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Specification: Richer. Includes controls for urban, married, occupation, public employee, full-time, trade union, family members, spouse working full-time. Source: Estimates for 1994-2002 are from Flabbi et al. (2008); estimates for 2007 and for Ukraine are by authors.",
+      "data_source": "Table 2a",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.026,
+      "standard_error": 0.01166,
+      "sample_size": 3558,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for the full sample.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.044,
+      "standard_error": 0.00748,
+      "sample_size": 3558,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for the full sample.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.058,
+      "standard_error": 0.00529,
+      "sample_size": 3558,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for the full sample.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.01,
+      "standard_error": 0.00952,
+      "sample_size": 2332,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for sample of people earning more than the minimum wage.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.022,
+      "standard_error": 0.00698,
+      "sample_size": 2332,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for sample of people earning more than the minimum wage.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.031,
+      "standard_error": 0.00431,
+      "sample_size": 2332,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for sample of people earning more than the minimum wage.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": -0.014,
+      "standard_error": 0.01217,
+      "sample_size": 3179,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for the full sample.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.0,
+      "standard_error": 0.0,
+      "sample_size": 3179,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for the full sample.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.056,
+      "standard_error": 0.00645,
+      "sample_size": 3179,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for the full sample.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.001,
+      "standard_error": 0.00833,
+      "sample_size": 2786,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for sample of people earning more than the minimum wage.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Vocational Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.013,
+      "standard_error": 0.00631,
+      "sample_size": 2786,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for sample of people earning more than the minimum wage.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Professional Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.049,
+      "standard_error": 0.00445,
+      "sample_size": 2786,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The paper states 'Robust standard errors are reported', but the values in parentheses appear to be t-statistics, from which the standard error has been calculated. Results for sample of people earning more than the minimum wage.",
+      "data_source": "Table 3",
+      "coef_variable_name": "Years of Academic Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.057,
+      "standard_error": 0.0077,
+      "sample_size": 1778,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The values in parentheses appear to be t-statistics, from which the standard error has been calculated.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.054,
+      "standard_error": 0.0134,
+      "sample_size": 745,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The values in parentheses appear to be t-statistics, from which the standard error has been calculated.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.059,
+      "standard_error": 0.00915,
+      "sample_size": 1033,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The values in parentheses appear to be t-statistics, from which the standard error has been calculated.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.061,
+      "standard_error": 0.0082,
+      "sample_size": 1857,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The values in parentheses appear to be t-statistics, from which the standard error has been calculated.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.045,
+      "standard_error": 0.01485,
+      "sample_size": 795,
+      "sample": "men only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The values in parentheses appear to be t-statistics, from which the standard error has been calculated.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.074,
+      "standard_error": 0.00945,
+      "sample_size": 1062,
+      "sample": "women only",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "The values in parentheses appear to be t-statistics, from which the standard error has been calculated.",
+      "data_source": "Table 4",
+      "coef_variable_name": "Adjusted Years of Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.108,
+      "standard_error": 0.03051,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "This is the return to education for the agricultural sector (base category). The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns in the agricultural sector"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.064,
+      "standard_error": 0.03422,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and industry sector dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Extra returns in industry"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.076,
+      "standard_error": 0.03393,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and services sector dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Extra returns in services"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.03,
+      "standard_error": 0.03191,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and social sector dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Extra returns in the social sector"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.051,
+      "standard_error": 0.01016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "This is the return to education for the agricultural sector (base category). The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Returns in the agricultural sector"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.012,
+      "standard_error": 0.00615,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and industry sector dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Extra returns in industry"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.018,
+      "standard_error": 0.00456,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and services sector dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Extra returns in services"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.012,
+      "standard_error": 0.00504,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and social sector dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 5",
+      "coef_variable_name": "Extra returns in the social sector"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.049,
+      "standard_error": 0.00951,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Return to education for the 'good match' group (omitted category). The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted years of education (good match)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.134,
+      "standard_error": 0.47857,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and under-education dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Extra Returns if Under-Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.29,
+      "standard_error": 0.23577,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and over-education dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Extra Returns if Over-Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": -0.409,
+      "standard_error": 0.26732,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and 'wrong field' dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Extra Returns for Right Level but Wrong Field"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.06,
+      "standard_error": 0.01145,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Return to education for the 'good match' group (omitted category). The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Adjusted years of education (good match)"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.432,
+      "standard_error": 0.43636,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and under-education dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Extra Returns if Under-Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": 0.148,
+      "standard_error": 0.23492,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and over-education dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Extra Returns if Over-Education"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2007,
+      "coefficient": -0.185,
+      "standard_error": 0.29365,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": "Interaction term between years of education and 'wrong field' dummy. The values in parentheses appear to be t-statistics, from which the standard error has been calculated. Adjusted years of education are used.",
+      "data_source": "Table 7",
+      "coef_variable_name": "Extra Returns for Right Level but Wrong Field"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2003,
+      "coefficient": 0.04,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank, Gorodnichenko and Sabirianova Peter (2005) from ULMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2002,
+      "coefficient": 0.045,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from ULMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 2000,
+      "coefficient": 0.037,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from ULMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1998,
+      "coefficient": 0.039,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from ULMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1997,
+      "coefficient": 0.037,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from ULMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Ukraine",
+      "year": 1991,
+      "coefficient": 0.039,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from ULMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.068,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.051,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.052,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.05,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.034,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.076,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.077,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.056,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.074,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "women only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank (2003) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.092,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.093,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1998,
+      "coefficient": 0.091,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1990,
+      "coefficient": 0.039,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1985,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Gorodnichenko and Sabirianova Peter (2005) from RLMS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2002,
+      "coefficient": 0.074,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2001,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 2000,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1999,
+      "coefficient": 0.084,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1997,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1996,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1995,
+      "coefficient": 0.083,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1994,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1993,
+      "coefficient": 0.043,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1992,
+      "coefficient": 0.038,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Russia",
+      "year": 1991,
+      "coefficient": 0.028,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.066,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2002,
+      "coefficient": 0.066,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 2001,
+      "coefficient": 0.087,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Czech Republic",
+      "year": 1999,
+      "coefficient": 0.054,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2002,
+      "coefficient": 0.106,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 2001,
+      "coefficient": 0.092,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1999,
+      "coefficient": 0.079,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1998,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1997,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1996,
+      "coefficient": 0.07,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1995,
+      "coefficient": 0.079,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1994,
+      "coefficient": 0.08,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1993,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1992,
+      "coefficient": 0.071,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Poland",
+      "year": 1991,
+      "coefficient": 0.06,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Romania",
+      "year": 2003,
+      "coefficient": 0.042,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2002,
+      "coefficient": 0.111,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2002,
+      "coefficient": 0.111,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 2001,
+      "coefficient": 0.09,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Hungary",
+      "year": 1999,
+      "coefficient": 0.109,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2002,
+      "coefficient": 0.082,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 2000,
+      "coefficient": 0.081,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovenia",
+      "year": 1998,
+      "coefficient": 0.089,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2002,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 2002,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1999,
+      "coefficient": 0.059,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1998,
+      "coefficient": 0.066,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Slovakia",
+      "year": 1995,
+      "coefficient": 0.061,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2003,
+      "coefficient": 0.067,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.072,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2002,
+      "coefficient": 0.078,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2002,
+      "coefficient": 0.078,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2001,
+      "coefficient": 0.08,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 2000,
+      "coefficient": 0.065,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Latvia",
+      "year": 1999,
+      "coefficient": 0.086,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Flabbi, Paternostro, and Tiongson (2008) from ISSP dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 2002,
+      "coefficient": 0.003,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: World Bank.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 2004,
+      "coefficient": 0.062,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Vujčić and Šošić (2009) from LFS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    },
+    {
+      "country": "Croatia",
+      "year": 1996,
+      "coefficient": 0.049,
+      "standard_error": null,
+      "sample_size": null,
+      "sample": "men only",
+      "estimation_method": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "comment": "Source: Vujčić and Šošić (2009) from LFS dataset.",
+      "data_source": "Table Ia",
+      "coef_variable_name": "years of schooling"
+    }
+  ]
+}

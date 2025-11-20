@@ -1,0 +1,118 @@
+{
+  "estimates": [
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.015,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1888,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 3 reports coefficient EDU = 0.015 with t-ratio = 2.508 (denoted **, two-tailed 5% level). EDU coding: 0=no education; 3=basic; 8=primary; 11=secondary; 12=specialized secondary; 13=vocational higher; 14=higher; 16=academic degree. Dependent variable = ln(WAGE) (natural log of monthly labour income).",
+      "data_source": "Table 3",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1989,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.001,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 727,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 3 reports coefficient EDU = 0.001 with t-ratio = 0.090 (no significance stars). EDU coding: 0=no education; 3=basic; 8=primary; 11=secondary; 12=specialized secondary; 13=vocational higher; 14=higher; 16=academic degree. Dependent variable = ln(WAGE) (natural log of monthly labour income).",
+      "data_source": "Table 3",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.054,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1600,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 4 reports coefficient EDU = 0.054 with t-ratio = 7.127 (denoted ***, two-tailed 1% level). EDU coding: 0=no education; 3=basic; 8=primary; 11=secondary; 12=specialized secondary; 13=vocational higher; 14=higher; 16=academic degree. Dependent variable = ln(WAGE) (natural log of monthly labour income).",
+      "data_source": "Table 4",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.047,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 614,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 4 reports coefficient EDU = 0.047 with t-ratio = 3.542 (denoted ***, two-tailed 1% level for this coefficient as presented). EDU coding: 0=no education; 3=basic; 8=primary; 11=secondary; 12=specialized secondary; 13=vocational higher; 14=higher; 16=academic degree. Dependent variable = ln(WAGE) (natural log of monthly labour income).",
+      "data_source": "Table 4",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.069,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 264,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 5 reports coefficient EDU = 0.069 with t-ratio = 2.849 (denoted ***, two-tailed 1% level as presented). This column is for ethnic Russians born in Estonia. EDU coding: 0=no education; 3=basic; 8=primary; 11=secondary; 12=specialized secondary; 13=vocational higher; 14=higher; 16=academic degree. Dependent variable = ln(WAGE) (natural log of monthly labour income).",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    },
+    {
+      "country": "Estonia",
+      "estimation_method": "OLS",
+      "year": 1994,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.033,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 350,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "sample": "men only",
+      "comment": "Table 5 reports coefficient EDU = 0.033 with t-ratio = 1.962 (denoted ** in the table presentation). This column is for ethnic Russians born outside Estonia. EDU coding: 0=no education; 3=basic; 8=primary; 11=secondary; 12=specialized secondary; 13=vocational higher; 14=higher; 16=academic degree. Dependent variable = ln(WAGE) (natural log of monthly labour income).",
+      "data_source": "Table 5",
+      "coef_variable_name": "EDU"
+    }
+  ]
+}

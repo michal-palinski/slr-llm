@@ -1,0 +1,289 @@
+{
+  "estimates": [
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.047,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1993,
+      "coefficient": 0.052,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.053,
+      "standard_error": 0.010,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1998,
+      "coefficient": 0.050,
+      "standard_error": 0.010,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.049,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.072,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.048,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic balanced spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1993,
+      "coefficient": 0.056,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic balanced spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.055,
+      "standard_error": 0.010,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic balanced spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1998,
+      "coefficient": 0.050,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic balanced spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.050,
+      "standard_error": 0.009,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic balanced spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.074,
+      "standard_error": 0.011,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Basic balanced spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1992,
+      "coefficient": 0.034,
+      "standard_error": 0.012,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Richer spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1993,
+      "coefficient": 0.036,
+      "standard_error": 0.010,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Richer spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1997,
+      "coefficient": 0.035,
+      "standard_error": 0.015,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Richer spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 1998,
+      "coefficient": 0.036,
+      "standard_error": 0.017,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Richer spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2000,
+      "coefficient": 0.028,
+      "standard_error": 0.010,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Richer spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+      "coef_variable_name": "years_of_schooling"
+    },
+    {
+      "country": "Bulgaria",
+      "year": 2002,
+      "coefficient": 0.057,
+      "standard_error": 0.016,
+      "sample_size": null,
+      "sample": "total",
+      "estimation_method": "OLS (Richer spec)",
+      "depvar_characteristics": {
+        "level": null,
+        "unit": "monthly"
+      },
+      "comment": null,
+      "data_source": "Table 1",
+  }

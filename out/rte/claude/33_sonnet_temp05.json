@@ -1,0 +1,726 @@
+{
+  "estimates": [
+    {
+      "country": "Poland",
+      "estimation_method": "ML",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.095,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Private rate of return to higher education in Poland is roughly 9.5%, and it is among the highest in Europe.",
+      "data_source": "Abstract",
+      "coef_variable_name": "higher education"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0683,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0609,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0544,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0872,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0927,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0879,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "With opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.3416,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.3046,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.33,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.272,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.436,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.4635,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.4397,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0843,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0768,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0821,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0704,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1026,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1062,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.1021,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1998,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.4213,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 1999,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.3842,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2000,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.4103,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2001,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.3519,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2002,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.5129,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2003,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.5308,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.5104,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": "real",
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "In 2004 prices, without opportunity cost",
+      "data_source": "Table 4",
+      "coef_variable_name": "university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2015,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "gender"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0587,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "age"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.0007,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "age^2"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.0254,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "age*university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.0002,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "(age^2)*university"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.2811,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "management position"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.1938,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "administrative position"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.101,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": null,
+      "data_source": "Table 3",
+      "coef_variable_name": "family"
+    },
+    {
+      "country": "Poland",
+      "estimation_method": "OLS",
+      "year": 2004,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.067,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 35000,
+      "reference_category": null,
+      "depvar_characteristics": {
+        "level": null,
+        "unit": null
+      },
+      "sample": "total",
+      "comment": "Estimate of private rate of return in Poland is roughly 9.5%",
+      "data_source": "Text, page 8",
+      "coef_variable_name": "higher education"
+    }
+  ]
+}

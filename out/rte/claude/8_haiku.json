@@ -1,0 +1,1012 @@
+{
+  "estimates": [
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.191,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education (more than 12 years of schooling) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.12,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary education (8 years) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.137,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education (more than 12 years of schooling) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.166,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary education (8 years) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.111,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education (more than 12 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.089,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary education (8 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.065,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education (more than 12 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.092,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary education (8 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.178,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education (more than 12 years of schooling) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.091,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary education (8 years) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.095,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education (more than 12 years of schooling) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.172,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary education (8 years) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.125,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education (more than 12 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.064,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary education (8 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.069,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education (more than 12 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.109,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary education (8 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.283,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education (more than 12 years of schooling) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.26,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary education (8 years or less) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.207,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education (more than 12 years of schooling) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.144,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary education (8 years or less) relative to middle education",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education (more than 12 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.225,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary education (8 years or less) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Male_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.153,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education (more than 12 years) relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.002,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary education (8 years or less) relative to middle education; with occupation and industry dummies; not statistically significant",
+      "data_source": "Table 3",
+      "coef_variable_name": "Female_Elementary"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.111,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education (elementary or less merged with middle)",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education relative to elementary or less; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.134,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary or less education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Male_ElementaryOrLess"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.064,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1978,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.104,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1169,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary or less education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Female_ElementaryOrLess"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.124,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.078,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary or less education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Male_ElementaryOrLess"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.068,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1983,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.118,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 1360,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary or less education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Female_ElementaryOrLess"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.21,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "High education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Male_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": -0.225,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Elementary or less education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Male_ElementaryOrLess"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.153,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "High education relative to middle education; with occupation and industry dummies",
+      "data_source": "Table 4",
+      "coef_variable_name": "Female_High"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "OLS"
+      ],
+      "year": 1993,
+      "estimation_type": "wage premium to education level",
+      "coefficient": 0.002,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": 764,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Elementary or less education relative to middle education; with occupation and industry dummies; not statistically significant",
+      "data_source": "Table 4",
+      "coef_variable_name": "Female_ElementaryOrLess"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1978,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.143,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Elementary or less education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return; Middle education relative to elementary or less (approximately 2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Male_Middle_ElementaryOrLess_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1978,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.117,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return; High education relative to middle education (approximately 0-2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Male_High_Middle_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1978,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.11,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Elementary or less education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return; Middle education relative to elementary or less (approximately 2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Female_Middle_ElementaryOrLess_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1978,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.066,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return; High education relative to middle education (approximately 0-2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Female_High_Middle_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1983,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.081,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Elementary or less education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return; Middle education relative to elementary or less (approximately 2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Male_Middle_ElementaryOrLess_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1983,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.132,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return; High education relative to middle education (approximately 0-2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Male_High_Middle_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1983,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.125,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Elementary or less education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return; Middle education relative to elementary or less (approximately 2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Female_Middle_ElementaryOrLess_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1983,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.07,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return; High education relative to middle education (approximately 0-2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Female_High_Middle_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.252,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Elementary or less education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return; Middle education relative to elementary or less (approximately 2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Male_Middle_ElementaryOrLess_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.234,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "men only",
+      "comment": "Internal rate of return; High education relative to middle education (approximately 0-2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Male_High_Middle_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": -0.002,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Elementary or less education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return; Middle education relative to elementary or less (approximately 2 additional years of schooling); essentially zero",
+      "data_source": "Table 5",
+      "coef_variable_name": "Female_Middle_ElementaryOrLess_IRR"
+    },
+    {
+      "country": "Slovenia",
+      "estimation_method": [
+        "wage differentials model"
+      ],
+      "year": 1993,
+      "estimation_type": "return to additional year of schooling",
+      "coefficient": 0.165,
+      "standard_error": null,
+      "standard_deviation": null,
+      "n_obs": null,
+      "reference_category": "Middle education",
+      "depvar_characteristics": {
+        "level": "gross",
+        "unit": null
+      },
+      "sample": "women only",
+      "comment": "Internal rate of return; High education relative to middle education (approximately 0-2 additional years of schooling)",
+      "data_source": "Table 5",
+      "coef_variable_name": "Female_High_Middle_IRR"
+    }
+  ]
+}
